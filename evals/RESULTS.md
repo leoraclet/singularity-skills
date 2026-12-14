@@ -31,3 +31,14 @@ were shuffled into X/Y and graded blind against `EXPECTED.md` (must-include item
 
 Reading: biggest gains on France-specific procedures (quotes, drone rules); generic-knowledge
 cases tie. Single run per arm and one model, so treat differences of 0.5 as noise.
+
+## 2026-12-14: Sonnet, A/B on thinking-mode skills (blind grading)
+
+| Case | Baseline | With skill | Notes |
+|---|---|---|---|
+| standard-api-pagination-en | 3.5/6 | **6/6** | With `best-practice-first`: anchored on conventions, cited 5 real references (JSON:API cursor profile, RFC 8288, exemplar APIs); baseline gave a sound design but named no standard |
+| novel-beehive-swarm-en | 4/6 | **4.5/6** | With skill: options from safe to bold with confidence levels and real cited studies; but triaged as (b) and searched papers only (no forums/OSS/patents), and both arms mis-described a vibration study as acoustic |
+
+Skill changes from this run: `approach-triage` now says class (b) narrows scope, not depth (full
+≥5-source exploration of the gap); `exploratory-innovation` adds a source check (what a study
+actually measured) before citing it. Not re-run after the change.

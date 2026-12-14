@@ -228,6 +228,25 @@
   "fixes": "Added hazard/limits and tested-standards rule (no implied certification)",
   "open_issues": ""
  },
+ "approach-triage": {
+  "date": "2026-12-14",
+  "references": [
+   "Snowden & Boone, Cynefin framework (HBR 2007)",
+   "Wardley mapping (component evolution)",
+   "Polya, How to Solve It",
+   "Feynman, Cargo Cult Science"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "Replaced draft OAuth 2.1 example with OAuth 2.0/OIDC; removed over-generic trigger words ('should', 'too') that stole BM25 hits from other skills.",
+  "open_issues": "Search budgets (2/5/10 min) and the 'need >=2 signals' threshold are practitioner heuristics, not from a cited study. No L4 behaviour eval yet."
+ },
  "arduino-development": {
   "date": "2026-11-30",
   "references": [
@@ -452,6 +471,27 @@
    "claims_checked": 6,
    "errors_found_and_fixed": 1
   }
+ },
+ "best-practice-first": {
+  "date": "2026-12-14",
+  "references": [
+   "IETF RFC 9457 / RFC 9110",
+   "NIST SP 800-63B",
+   "OWASP ASVS",
+   "ISO/IEC/IEEE 26514, IEC/IEEE 82079-1",
+   "Stack Overflow Developer Survey",
+   "Gawande, The Checklist Manifesto"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Corrected deviation example from obsoleted RFC 7807 to RFC 9457; added source-conflict resolution table.",
+  "open_issues": "Domain example chains are short pointers; standard editions (IPC-2152, 26514) should be re-checked at next audit. ISO, W3C, Legifrance pages bot-blocked to curl (confirmed via Wayback 200)."
  },
  "blender": {
   "references": [
@@ -1867,6 +1907,26 @@
   },
   "fixes": "Added Gentner 1983 and Mayer to resources to trace analogy and diagram rules",
   "open_issues": ""
+ },
+ "exploratory-innovation": {
+  "date": "2026-12-14",
+  "references": [
+   "ISO 56002:2019 / ISO 56001:2024",
+   "EPO patent searching guidance",
+   "Altshuller / TRIZ (Altshuller Institute, MATRIZ)",
+   "Design Council Double Diamond",
+   "Polya, How to Solve It"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 1,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added worked generation example and 'what would have to be true' step; stated absolute-novelty risk of public disclosure (EPC) with link to intellectual-property-france.",
+  "open_issues": "ISO 56002:2019 status vs ISO 56001:2024 marked 'verify current' (ISO site bot-blocked; titles confirmed via Wayback). TRIZ Journal returned 500 to curl (Wayback 200). Thresholds (>=5 source types, 15-30 raw ideas) are heuristics."
  },
  "family-succession-france": {
   "date": "2026-11-30",

@@ -64,6 +64,8 @@ with evidence, then do it their way well. Record the chosen path, the rejected o
 | Abstract options the user can't picture | Add a concrete artifact per option |
 | Exploring a trivial, reversible choice | Just decide and state it |
 
+Not sure whether a standard answer exists? Triage first (`approach-triage`); for solved problems use `best-practice-first`, and when nothing exists use `exploratory-innovation` to find weak signals and invent options.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

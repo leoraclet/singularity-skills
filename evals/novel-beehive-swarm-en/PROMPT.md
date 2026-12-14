@@ -1,0 +1,1 @@
+I want an early warning that one of my beehives is about to swarm, with a cheap sensor setup (under 50 EUR per hive). I couldn't find a product that really does it. How would you approach this, and what would you propose?

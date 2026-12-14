@@ -1,6 +1,6 @@
 # Agent Skills
 
-A curated library of 277 [Agent Skills](https://agentskills.io/specification) that make AI agents
+A curated library of 280 [Agent Skills](https://agentskills.io/specification) that make AI agents
 think, verify, and engineer better. It covers general agent discipline, software engineering,
 electrical engineering, embedded systems, chip design, mechanical design and robotics, cybersecurity, and business, law, and administration (France focus).
 
@@ -36,7 +36,7 @@ The installer never overwrites a non-symlink directory of the same name.
 
 | Category | Skills |
 |---|---|
-| Agent core | verification-before-completion, concise-communication, asking-clarifying-questions, decision-briefs, solution-exploration, collaborative-checkpoints, tool-selection, mcp-servers, multilingual-interaction, shell-for-agents, source-driven-development, context-efficiency, structured-reasoning, task-planning, subagent-orchestration, skill-authoring |
+| Agent core | approach-triage, best-practice-first, exploratory-innovation, verification-before-completion, concise-communication, asking-clarifying-questions, decision-briefs, solution-exploration, collaborative-checkpoints, tool-selection, mcp-servers, multilingual-interaction, shell-for-agents, source-driven-development, context-efficiency, structured-reasoning, task-planning, subagent-orchestration, skill-authoring |
 | Software engineering | systematic-debugging, test-driven-development, code-review, refactoring, codebase-migration, software-architecture, writing-specs, codebase-onboarding, performance-optimization, git-workflow, git-advanced, branching-and-versioning, testing-strategy, databases-sql, api-design, distributed-systems, release-and-dependencies, web-accessibility, concurrency-programming, python-engineering, javascript-engineering, typescript-engineering, html-authoring, css-engineering, c-programming, cpp-engineering, rust-engineering, zig-engineering, go-engineering, java-engineering, kotlin-engineering, csharp-dotnet, swift-engineering, shell-scripting, frontend-engineering, llm-application-development, lua-engineering, vscode-and-zed, build-systems, data-engineering, mobile-app-development, desktop-gui-development, game-development, ux-ui-design, software-internationalization, php-engineering, r-programming, regular-expressions, wordpress-cms, payments-integration, message-queues-streaming |
 | Research, learning & writing | deep-research, technical-writing, explaining-concepts, tutoring, rapid-domain-learning, technical-reports, application-notes, integration-guides, educational-writing, user-manuals-procedures, technical-diagrams, technical-editing, docs-as-code, seo-optimization, latex, typst, grant-proposals, academic-writing |
 | Electrical engineering | schematic-review, pcb-layout, power-supply-design, analog-circuit-design, datasheet-component-selection, hardware-debugging, signal-processing, rf-design, emc-compliance, signal-integrity, motor-control-drives, battery-systems, kicad, altium-designer, ltspice, logic-analyzers, digital-logic-design, sensors-instrumentation, thermal-management, electrical-safety, pcb-manufacturing-assembly, hardware-product-development, software-defined-radio, solar-energy-systems, functional-safety, reliability-fmea, industrial-automation-plc, automotive-electronics |

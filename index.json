@@ -1,11 +1,33 @@
 [
  {
+  "name": "approach-triage",
+  "category": "agent-core",
+  "description": "The first minutes of any non-trivial task, deciding how known the problem is before choosing how to think about it \u2014 standard and already solved, partially known (known parts in a new combination or context), or genuinely novel \u2014 with a bounded prior-art search, honest classification signals, and routing to the matching method. Use when asking how to approach this, where do I start, is there a standard way to do this, has anyone done this before, is this a solved problem, before designing something from scratch, or when a task feels either familiar or brand new. Mots-cl\u00e9s FR \u2014 par o\u00f9 commencer, comment aborder, est-ce que \u00e7a existe d\u00e9j\u00e0, d\u00e9j\u00e0 r\u00e9solu, \u00e9tat de l'art, recherche d'ant\u00e9riorit\u00e9 rapide, ne pas r\u00e9inventer la roue, m\u00e9thode standard, sujet in\u00e9dit, cadrage initial, triage",
+  "path": "skills/agent-core/approach-triage",
+  "lines": 69,
+  "approx_tokens": 1376,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
   "name": "asking-clarifying-questions",
   "category": "agent-core",
   "description": "Deciding when to involve the user and asking questions that get rich, usable answers \u2014 a stakes-times-uncertainty rule for when to ask, self-contained questions that carry their context, question formats beyond yes/no (ranked priorities, ranges and thresholds, scenarios, concrete drafts to react to, multi-select), batching and ordering by dependency, surfacing assumptions for confirmation, and always allowing free-form answers. Use when a request is ambiguous or preference-laden, before an expensive, irreversible, or taste-dependent step, when requirements conflict, or when the user wants to be consulted more. Also when the user asks what you need to know from them before you start building. Mots-cl\u00e9s FR \u2014 poser des questions, demander des pr\u00e9cisions, clarifier le besoin, demande ambigu\u00eb, cahier des charges flou, hypoth\u00e8ses \u00e0 valider, questions ouvertes, consulter l'utilisateur, validation avant de continuer, avant de commencer, ce dont tu as besoin de savoir, questions pr\u00e9alables",
   "path": "skills/agent-core/asking-clarifying-questions",
   "lines": 80,
   "approx_tokens": 1353,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "best-practice-first",
+  "category": "agent-core",
+  "description": "Getting the best result on a standard, already-solved problem by finding and applying what the best practitioners already do \u2014 canonical sources in order (standards, maintaining bodies, reference implementations, mature tools, usage surveys, exemplars, canonical checklists), triangulation, adopting defaults, documented deviations, benchmarking against an exemplar, and currency checks. Use when asking what is the best way to do X, is there a standard way, what do professionals do, industry best practices, the right or proper way, the recommended approach, a template or convention to follow, or how the leaders do it, in software, hardware, documents, admin and law, or marketing. Mots-cl\u00e9s FR \u2014 meilleures pratiques, bonnes pratiques, r\u00e8gles de l'art, norme, standard, \u00e9tat de l'art, m\u00e9thode reconnue, comment font les meilleurs, r\u00e9f\u00e9rence du m\u00e9tier, convention, mod\u00e8le \u00e0 suivre, ne pas r\u00e9inventer la roue, recommandations officielles",
+  "path": "skills/agent-core/best-practice-first",
+  "lines": 118,
+  "approx_tokens": 2274,
   "references": [
    "references/resources.md"
   ]
@@ -50,6 +72,17 @@
   "path": "skills/agent-core/decision-briefs",
   "lines": 74,
   "approx_tokens": 1080,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "exploratory-innovation",
+  "category": "agent-core",
+  "description": "Inventing when little or nothing exists \u2014 wide exploration for weak signals across unusual sources (forums, GitHub issues, mailing lists, talks, theses, preprints, patents, distant fields, abandoned attempts), a spark log, synthesis of what is known and unknown, idea generation beyond the obvious (first principles, Fermi estimates, analogy, TRIZ, morphological analysis, SCAMPER, inversion, constraint relaxation), scientific sanity checks, cheapest decisive experiments, and options from safe to bold with honest confidence. Use when nobody has done this, no standard or tool exists, asked to invent, come up with a new idea, think outside the box, find a novel approach, or when the standard approach failed and a breakthrough is needed. Mots-cl\u00e9s FR \u2014 innovation, id\u00e9e nouvelle, inventer, sortir des sentiers battus, signaux faibles, veille, recherche d'ant\u00e9riorit\u00e9, brevets, premiers principes, TRIZ, brainstorming cr\u00e9atif, rupture, preuve de concept, personne ne l'a fait",
+  "path": "skills/agent-core/exploratory-innovation",
+  "lines": 153,
+  "approx_tokens": 2723,
   "references": [
    "references/resources.md"
   ]
@@ -104,8 +137,8 @@
   "category": "agent-core",
   "description": "Generating and mapping genuinely different solution paths before committing \u2014 diverging on approach rather than detail, a path map with phases, decision points, and triggers, spikes and prototypes to retire unknowns, concrete artifacts for the user to react to (sketches, mockups, sample output, diffs), and converging with the user on a path or hybrid. Use when a costly or hard-to-reverse problem has several viable approaches with unclear trade-offs, the user asks for ideas, proposals, a roadmap, or \"what are my options\", when early commitment is risky, or when the best path depends on information not yet known. Also when asked for a few really different ways to tackle a problem before committing. Mots-cl\u00e9s FR \u2014 explorer des pistes, brainstorming, remue-m\u00e9ninges, id\u00e9es, quelles sont mes options, feuille de route, prototype, preuve de concept (POC), maquette, plusieurs approches, choix d'architecture, avant de se d\u00e9cider, autres fa\u00e7ons de faire, alternatives, autres approches",
   "path": "skills/agent-core/solution-exploration",
-  "lines": 67,
-  "approx_tokens": 1045,
+  "lines": 69,
+  "approx_tokens": 1099,
   "references": [
    "references/resources.md"
   ]
@@ -126,8 +159,8 @@
   "category": "agent-core",
   "description": "Disciplined problem-solving for hard, ambiguous, or high-stakes questions \u2014 restating the problem, choosing a strategy, generating competing hypotheses, estimating, checking work, and deciding under uncertainty. Use when a problem is non-routine, the first answer feels too easy, multiple options must be compared, a decision is costly to reverse, or quantitative estimates are needed. Also to think through why something happened (a drop in sales or metrics) without jumping to conclusions. Mots-cl\u00e9s FR \u2014 raisonnement structur\u00e9, probl\u00e8me complexe, hypoth\u00e8ses concurrentes, analyse de risques, estimation, ordre de grandeur, prise de d\u00e9cision, v\u00e9rifier son raisonnement, incertitude, r\u00e9fl\u00e9chir \u00e9tape par \u00e9tape, pourquoi c'est arriv\u00e9, chercher les causes, ne pas conclure trop vite, baisse inexpliqu\u00e9e",
   "path": "skills/agent-core/structured-reasoning",
-  "lines": 73,
-  "approx_tokens": 1193,
+  "lines": 75,
+  "approx_tokens": 1241,
   "references": [
    "references/resources.md"
   ]
@@ -1991,8 +2024,8 @@
   "category": "research-writing",
   "description": "Rigorous multi-source research and fact-checking \u2014 scoping the question, search strategy, source evaluation, triangulation, handling conflicting evidence, and writing a cited synthesis with calibrated confidence. Use when asked to research a topic, determine which option, tool, database or vendor is best and back it up with sources, evidence and citations, answer a question needing current or authoritative facts, verify a claim, or do a literature review. Mots-cl\u00e9s FR \u2014 recherche approfondie, \u00e9tat de l'art, revue de litt\u00e9rature, veille, v\u00e9rifier une information, v\u00e9rification des faits, sources fiables, synth\u00e8se document\u00e9e, comparer des fournisseurs, enqu\u00eate, bibliographie.",
   "path": "skills/research-writing/deep-research",
-  "lines": 83,
-  "approx_tokens": 1336,
+  "lines": 85,
+  "approx_tokens": 1389,
   "references": [
    "references/resources.md"
   ]

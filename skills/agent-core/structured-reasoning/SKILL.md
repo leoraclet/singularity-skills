@@ -70,6 +70,8 @@ reasoning longer to compensate for a cluttered problem (longer reasoning chains 
 distracted by irrelevant details and spurious patterns: strip the problem to its relevant
 givens first, and stop deliberating once a check has passed).
 
+Before reasoning hard, check whether the problem is already solved (`approach-triage`): apply `best-practice-first` for standard problems and `exploratory-innovation` for genuinely new ones.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

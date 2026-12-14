@@ -34,3 +34,5 @@ Advice cases (2026-11-30): each folder has `PROMPT.md` (the task) and `EXPECTED.
 | `jlcpcb-assembly-en/` | `pcb-manufacturing-assembly` |
 | `devis-plombier-fr/` | `business-inquiries-quotes` |
 | `leaked-secret-git-en/` | `git-advanced` |
+| `standard-api-pagination-en/` | `approach-triage` → `best-practice-first` |
+| `novel-beehive-swarm-en/` | `approach-triage` → `exploratory-innovation` |

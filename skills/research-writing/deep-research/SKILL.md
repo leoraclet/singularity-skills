@@ -79,6 +79,8 @@ citing a retracted paper · a dead link (cite an archived copy, e.g. Wayback Mac
 
 Turning research into a publishable paper: see `academic-writing`.
 
+For finding and applying the established practice use `best-practice-first`; for weak-signal exploration and invention where little prior art exists use `exploratory-innovation` (triage with `approach-triage`).
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when
