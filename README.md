@@ -1,6 +1,6 @@
 # Agent Skills
 
-A curated library of 261 [Agent Skills](https://agentskills.io/specification) that make AI agents
+A curated library of 277 [Agent Skills](https://agentskills.io/specification) that make AI agents
 think, verify, and engineer better. It covers general agent discipline, software engineering,
 electrical engineering, embedded systems, chip design, mechanical design and robotics, cybersecurity, and business, law, and administration (France focus).
 
@@ -46,8 +46,9 @@ The installer never overwrites a non-symlink directory of the same name.
 | Security | secure-code-review, threat-modeling, crypto-review, reverse-engineering, firmware-security, fuzzing, incident-response, detection-engineering, pentest-methodology, vulnerability-disclosure, cloud-security-review, web-app-security-testing, mobile-app-security, smart-contract-auditing, authentication-authorization, system-hardening, security-compliance, llm-security |
 | Math, physics & controls | mathematical-reasoning, numerical-computing, physical-modeling, data-analysis-statistics, control-systems, robotics-ros2, ml-engineering, data-visualization, computer-vision, optimization-operations-research, gis-geospatial, time-series-forecasting, matlab-octave, local-llm-inference |
 | Business & management (France) | business-strategy-planning, company-creation-france, accounting-tax-france, employment-hr-france, fundraising-france, go-to-market-sales, management-leadership, financial-planning-analysis, project-management, operations-supply-chain, spreadsheets-modeling, association-france, public-procurement-france, e-commerce-store, product-management, digital-marketing, negotiation, presentations-slides, hiring-interviewing, freelancing-france |
-| Law, administration & citizen rights (France) | legal-research-france, contracts-france, gdpr-compliance, administrative-procedures-france, citizen-rights-france, intellectual-property-france, product-compliance-eu, ai-act-compliance |
+| Law, administration & citizen rights (France) | legal-research-france, contracts-france, gdpr-compliance, administrative-procedures-france, citizen-rights-france, intellectual-property-france, product-compliance-eu, ai-act-compliance, marketing-law-france |
 | Communication, correspondence & languages (FR/EN) | email-writing, email-reading-triage, business-inquiries-quotes, cold-outreach-networking, complaints-claims-correspondence, career-correspondence, personal-letters-emails, email-tools-automation, translation-localization, fr-en-translation, french-language-variants, english-language-variants, cultural-adaptation |
+| Marketing, brand & growth | market-research, brand-strategy-identity, pricing-strategy, b2b-marketing-abm, copywriting, social-media-marketing, influencer-affiliate-marketing, public-relations, paid-advertising, email-marketing, marketing-analytics, conversion-optimization, local-marketing, events-trade-shows, customer-retention-loyalty (hub: digital-marketing) |
 | Personal finance, tax, housing & family (France) | personal-tax-france, personal-finance-france, real-estate-housing-france, family-succession-france, social-benefits-france, personal-cybersecurity, immigration-france, vehicle-admin-france |
 | Infrastructure | linux-troubleshooting, containers-kubernetes, infrastructure-as-code, ci-cd-pipelines, observability-incident-response, virtual-machines, network-debugging, wireshark, network-engineering, windows-powershell, cloud-architecture-finops, web-servers-reverse-proxy, backup-disaster-recovery |
 | Graphics, media & visualization | blender, manim, inkscape, svg-vector-graphics, obs-studio, audacity, media-processing |

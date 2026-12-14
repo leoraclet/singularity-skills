@@ -95,6 +95,8 @@ Cold and warm investor emails, double opt-in intros and follow-up cadence: see `
 Building and rehearsing the pitch deck (storyline, action titles, design, delivery): see `presentations-slides`; term sheet bargaining: `negotiation`.
 Writing the grant application itself (ANR, Bpifrance, EIC, Horizon Europe: call reading, work packages, budget, evaluation criteria): see `grant-proposals`.
 
+Announcing a round to the press (release, embargo, media list): `public-relations`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

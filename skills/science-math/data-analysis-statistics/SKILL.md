@@ -77,6 +77,8 @@ Spreadsheet-based analysis (tables, XLOOKUP, pivots, Power Query, model hygiene)
 For time-ordered data and forecasts, see `time-series-forecasting`.
 For R projects (renv, tidyverse, Quarto, Shiny, packages), see `r-programming`.
 
+Website A/B test design and CRO process: `conversion-optimization`; marketing attribution, geo tests and MMM: `marketing-analytics`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

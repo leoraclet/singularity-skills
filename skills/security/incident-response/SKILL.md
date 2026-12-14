@@ -83,6 +83,8 @@ playbooks, close gaps in logging found during the investigation.
 
 For recognizing phishing and CEO fraud (BEC/FOVI) in received mail and second-channel verification, see `email-reading-triage`.
 
+External communication, holding statements and media during an incident: `public-relations` §6.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

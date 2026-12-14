@@ -521,3 +521,35 @@ before I code this export feature, help me pin down exactly what it should do	wr
 j'ai une idée de fonctionnalité un peu floue, aide-moi à écrire le cahier des charges	writing-specs	fr
 my zig code from a tutorial doesn't compile anymore, std.io.getStdOut doesn't exist	zig-engineering	en
 comment utiliser zig cc pour compiler mon projet C vers ARM depuis mon PC	zig-engineering	fr
+how many people do I need to survey to get reliable results	market-research	en
+je veux faire une étude de marché pour savoir si mon idée de food truck a des clients	market-research	fr
+we need a name for our new startup and want to check it's not taken	brand-strategy-identity	en
+je dois écrire la charte graphique et le ton de voix de notre marque	brand-strategy-identity	fr
+should we raise our SaaS prices and how do we tell existing customers	pricing-strategy	en
+comment afficher un prix barré pour une promo sans être en infraction	pricing-strategy	fr
+sales says marketing leads are junk, how do we define an MQL	b2b-marketing-abm	en
+on veut lancer une démarche ABM sur 50 comptes cibles grands comptes	b2b-marketing-abm	fr
+my landing page headline is bland, can you rewrite it so people actually sign up	copywriting	en
+réécris la description de ma fiche produit pour qu'elle donne envie d'acheter	copywriting	fr
+which social network should my bakery focus on and how often should we post	social-media-marketing	en
+comment organiser un planning de publications Instagram et LinkedIn pour notre marque	social-media-marketing	fr
+we want to send free samples to a few TikTok creators, what do we have to put in the deal	influencer-affiliate-marketing	en
+est-ce que je dois signer un contrat avec une influenceuse que je paie 1500 euros pour trois stories	influencer-affiliate-marketing	fr
+how do I get journalists to cover our seed round announcement	public-relations	en
+un journaliste a publié un article faux sur ma société, puis-je exiger une rectification	public-relations	fr
+my Meta campaign has been stuck in learning limited for two weeks, what should I change	paid-advertising	en
+combien de budget mettre sur Google Ads pour tester et quelle stratégie d'enchères choisir	paid-advertising	fr
+how do I grow my newsletter and set up a welcome sequence without breaking GDPR	email-marketing	en
+mes taux d'ouverture n'ont plus de sens, dois-je demander le consentement pour le pixel	email-marketing	fr
+GA4, the Meta dashboard and our CRM all report different numbers of sales, which one is right	marketing-analytics	en
+comment calculer le coût d'acquisition client et la durée de retour sur investissement par canal	marketing-analytics	fr
+how many visitors do I need before my landing page split test result means anything	conversion-optimization	en
+trop de clients abandonnent leur panier au moment du paiement, que corriger en premier	conversion-optimization	fr
+how do I get more google reviews for my bakery without breaking the rules	local-marketing	en
+quelqu'un a laissé un avis négatif injuste sur ma fiche google, comment répondre	local-marketing	fr
+is it worth paying for a booth at a trade show next spring	events-trade-shows	en
+on expose à Global Industrie, comment relancer les contacts après le salon	events-trade-shows	fr
+our monthly subscribers keep cancelling after two months, what should we look at	customer-retention-loyalty	en
+je veux lancer un programme de parrainage pour mes clients, quelles règles	customer-retention-loyalty	fr
+can I write 40% off if I raised the price last week	marketing-law-france	en
+est-ce que j'ai le droit d'écrire neutre en carbone sur mon emballage	marketing-law-france	fr

@@ -76,6 +76,8 @@ Wording the reminder, mise en demeure and settlement letters for a contract disp
 
 Freelance-specific terms (TJM, platform contracts, IP assignment, vigilance duty, requalification): see `freelancing-france`.
 
+Influencer contracts (mandatory written contract above €1,000/year, loi 2023-451): `influencer-affiliate-marketing`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

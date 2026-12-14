@@ -69,6 +69,8 @@ For research, flows, design systems, tokens, and usability testing before code, 
 
 Multilingual apps (Intl APIs, message formats, RTL with logical CSS, locale negotiation): see `software-internationalization`.
 
+Turning speed and form fixes into measured conversion gains: `conversion-optimization`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

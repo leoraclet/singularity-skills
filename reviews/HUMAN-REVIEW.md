@@ -62,4 +62,13 @@ How to review one skill (≈30-60 min): read `SKILL.md`; check every number, dea
 | `vulnerability-disclosure` | security | RSSI / auditeur PASSI, pentester certifié | 6 / 0 | Project Zero Full 90/60/30 dates (13 Nov 2026 / 2 Feb 2027 / 3 Jan 2028) confirmed via press, live policy page appeared stale | ☐ |
 | `web-app-security-testing` | security | RSSI / auditeur PASSI, pentester certifié | 6 / 0 | none | ☐ |
 
+| `customer-retention-loyalty` | marketing | avocat (droit de la consommation / publicité), marketing compliance | 8 / 0 | Ordonnance 2026-2 (5 Jan 2026) withdrawal button and 19 June 2026 date confirmed by secondary sources (HLC, Que Choisir), not by Légifrance. DFA proposal of 11  | ☐ |
+| `email-marketing` | marketing | avocat (droit de la consommation / publicité), marketing compliance | 10 / 2 | The recommendation PDF text was only partly extractable. | ☐ |
+| `go-to-market-sales` | business-management | avocat (droit de la consommation / publicité), marketing compliance | 8 / 1 | The DGCCRF page returned 403, so the 1-year consent validity comes from DGCCRF search snippets and service-public. | ☐ |
+| `influencer-affiliate-marketing` | marketing | avocat (droit de la consommation / publicité), marketing compliance | 8 / 0 | CNIL Q&A update date 29 Apr 2026 and Q13 numbering (CE commentary cites Q12 of 2021); DAS2 1,200 EUR threshold taken from memory (CGI 240). | ☐ |
+| `local-marketing` | marketing | avocat (droit de la consommation / publicité), marketing compliance | 7 / 0 | Google review-policy enforcement 'tightened in 2026'; L111-7-2 fine 75k/375k from memory; cerfa 14798 number. | ☐ |
+| `marketing-law-france` | law-administration | avocat (droit de la consommation / publicité), marketing compliance | 10 / 0 | Whether L112-1-1 covers services (skill says goods; MEDEF FAQ says services too, no official confirmation); current wording of CSP L3323-4 health message ('à co | ☐ |
+| `paid-advertising` | marketing | avocat (droit de la consommation / publicité), marketing compliance | 9 / 0 | Checked from memory, not fetched: loi Evin L3323-2, L222-16-1, TTPA date, Google/Meta EU political-ad stop, Sapin 93-122, the Google 2x/30.4 pacing rule, and th | ☐ |
+| `pricing-strategy` | marketing | avocat (droit de la consommation / publicité), marketing compliance | 8 / 0 | Légifrance and DGCCRF pages returned 403; code articles checked against secondary sources and memory. | ☐ |
+| `public-relations` | marketing | avocat (droit de la consommation / publicité), marketing compliance | 8 / 1 | Barcelona Principles 4.0 June 2025 date not fetched. | ☐ |
 Re-review triggers: a new finance law (loi de finances / LFSS), a new edition of a cited standard, a regulator guidance update, or any user-reported error.

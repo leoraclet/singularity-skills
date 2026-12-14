@@ -168,6 +168,8 @@ French-language obligations on labels, instructions and ads (loi Toubon in Franc
 Running the online shop itself (platform, shipping, CGV, OSS VAT, marketplace seller data): see `e-commerce-store`.
 AI Act obligations for AI features and software (roles, high-risk, transparency): see `ai-act-compliance`.
 
+Environmental claims and advertising rules (EmpCo, loi Climat): `marketing-law-france`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

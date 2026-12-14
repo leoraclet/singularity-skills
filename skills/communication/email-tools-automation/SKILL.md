@@ -170,6 +170,8 @@ client. Avoid archived servers (e.g. GongRzhe/Gmail-MCP-Server).
 | Unsubscribe link that requires login | One-click POST endpoint, processed within 48 h |
 | New Outlook migration breaks VBA/COM add-ins | Inventory add-ins first; stay on classic where needed |
 
+Newsletter strategy, consent, automation flows, metrics after Apple MPP and the CNIL 2026 pixel rules: `email-marketing`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

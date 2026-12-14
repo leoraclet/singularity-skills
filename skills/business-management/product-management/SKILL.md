@@ -142,6 +142,8 @@ production, comms plan (`digital-marketing`), success review date set (2-6 weeks
 | Launch = deploy | Launch tier checklist; success review date |
 | Roadmap dates promised to sales | Now/Next/Later; dates only with external commitment |
 
+Market-level studies (sizing, competitor analysis, surveys, concept tests): `market-research`; packaging and price points: `pricing-strategy`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

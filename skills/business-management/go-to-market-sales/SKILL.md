@@ -59,11 +59,13 @@ with enough volume (`data-analysis-statistics`).
   recipient's job with an opt-out; GDPR applies (`gdpr-compliance`).
 - Phone canvassing of consumers (since 11 Aug 2026, loi du 30 juin 2025 and décret 2026-662,
   verify on economie.gouv.fr/dgccrf): **prior, provable consent** required (Bloctel ended);
-  calls about an ongoing contract excepted; energy-renovation canvassing banned outright;
+  consent valid 1 year max; calls about an ongoing contract excepted; energy-renovation canvassing banned outright;
   weekdays 10:00-13:00 and 14:00-20:00 only, max 4 calls per consumer per 30 days; keep consent
   proof. B2B calls are outside this regime.
-- Email tracking pixels (CNIL recommendation, 14 April 2026): open-rate measurement and
-  profiling need consent; treat inactivity as refusal; put a withdrawal link in every email.
+- Email tracking pixels (CNIL recommendation, 14 April 2026, and FAQ): open-rate measurement
+  and profiling need prior consent (B2C and B2B); no answer to the consent request counts as
+  refusal (pixels stay off); deliverability-only pixels (last-open date) on requested emails
+  are exempt; CNIL recommends a withdrawal link in each email footer (`email-marketing`).
 - Consumers: price display rules, 14-day withdrawal for distance sales, legal guarantees
   (`citizen-rights-france`); no misleading claims (DGCCRF).
 
@@ -77,6 +79,10 @@ Entering a foreign market (transcreation, local pricing, market-specific adverti
 
 Selling online to consumers (shop platform, checkout, French e-commerce law): see `e-commerce-store`.
 Campaign execution (messaging, social, paid ads, newsletters, analytics consent, French advertising law): see `digital-marketing`; deciding what to build: `product-management`; deal tactics and concessions: `negotiation`.
+
+Account-based marketing, MQL/SQL definitions, lead scoring and pipeline metrics: `b2b-marketing-abm`; pricing tiers and discount governance: `pricing-strategy`.
+Paid acquisition setup, bidding and incrementality: `paid-advertising`; CAC, LTV, payback and cohort measurement: `marketing-analytics`.
+Trade shows, lead capture and 48 h follow-up: `events-trade-shows`; churn, onboarding and customer success: `customer-retention-loyalty`.
 
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 

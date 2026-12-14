@@ -10,6 +10,27 @@ Order of work: positioning → one message → one or two channels → measureme
 small-team failures are too many channels, no tracking, and copy about the product instead of
 the customer's problem.
 
+This skill is the overview and router. Go deeper with the marketing skills:
+
+| Need | Skill |
+|---|---|
+| Market sizing, surveys, interviews, competitors, willingness to pay | `market-research` |
+| Positioning, naming, visual identity, voice, brand guidelines | `brand-strategy-identity` |
+| Price levels, tiers, discounts, price increases | `pricing-strategy` |
+| B2B accounts, buying committees, lead scoring, CRM | `b2b-marketing-abm` |
+| Headlines, landing pages, product pages, ad and email copy | `copywriting` |
+| Organic social, content calendar, community | `social-media-marketing` |
+| Influencers and affiliates (French influencer law) | `influencer-affiliate-marketing` |
+| Press, media relations, crisis communication | `public-relations` |
+| Google, Meta, LinkedIn, TikTok ads, conversion tracking | `paid-advertising` |
+| Newsletters, automation flows, consent | `email-marketing` |
+| Measurement plan, GA4/Matomo, attribution, MMM | `marketing-analytics` |
+| A/B tests, landing and checkout conversion | `conversion-optimization` |
+| Shops, artisans, Google Business Profile, reviews, flyers | `local-marketing` |
+| Trade shows, webinars, events | `events-trade-shows` |
+| Churn, loyalty, referral, customer success | `customer-retention-loyalty` |
+| What French/EU advertising law allows | `marketing-law-france` |
+
 Related: ICP, channel tests and sales funnel `go-to-market-sales`; search ranking
 `seo-optimization`; business model and pricing `business-strategy-planning`; landing page
 UX and accessibility `ux-ui-design`, `web-accessibility`; outbound messages
@@ -147,6 +168,13 @@ stack **before** launch; mixing GA4 without consent and "exempt" claims is the c
 | Influencer post without label | Label in the contract and checked before publication |
 | Copy lists features | Lead with the outcome and proof |
 | Bought or scraped email list | Never; consent proof or no send |
+
+Deeper work: positioning, naming and brand guidelines `brand-strategy-identity`; studies and personas `market-research`; B2B lead scoring and ABM `b2b-marketing-abm`; pricing and promotions `pricing-strategy`.
+Deeper copy work (voice of customer, headline formulas, ad limits, testimonial rules) in `copywriting`.
+Organic social strategy, calendars, moderation and UGC rights: `social-media-marketing`.
+Influencer contracts, labels, gifting and affiliate programmes in detail: `influencer-affiliate-marketing`.
+Deeper playbooks: ad accounts, bidding and tracking `paid-advertising`; newsletters, consent and flows `email-marketing`; measurement, attribution and MMM `marketing-analytics`; landing page and checkout testing `conversion-optimization`.
+Local listings, reviews, flyers and shop signs `local-marketing`; trade shows and webinars `events-trade-shows`; retention and loyalty `customer-retention-loyalty`; full advertising law check `marketing-law-france`.
 
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 

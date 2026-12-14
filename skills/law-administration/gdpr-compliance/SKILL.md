@@ -98,6 +98,9 @@ Geocoded addresses and location traces are personal data; for geodata handling s
 For cookie consent implementation on WordPress sites, see `wordpress-cms`.
 AI Act roles, risk classification, Art. 50 transparency and startup checklist: see `ai-act-compliance`.
 
+Marketing applications: email consent and tracking pixels `email-marketing`; analytics exemption and consent mode `marketing-analytics`.
+Advertising, promotion and green-claim law beyond data protection: `marketing-law-france`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

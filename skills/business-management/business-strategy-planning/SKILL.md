@@ -70,6 +70,8 @@ For hardware products (EVT/DVT/PVT, BOM and landed cost, CMs, certification budg
 
 After validation, ongoing discovery, prioritization and roadmaps: see `product-management`; pitch and plan presentations: `presentations-slides`.
 
+Surveys, interviews, top-down vs bottom-up sizing and pricing research methods: `market-research`; pricing tiers, discounts and French price display: `pricing-strategy`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Limits (legal, financial)

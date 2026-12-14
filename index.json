@@ -204,8 +204,8 @@
   "category": "business-management",
   "description": "Turning a business idea into a tested plan \u2014 problem and customer validation, value proposition, business model, market sizing (TAM/SAM/SOM bottom-up), competition, pricing, unit economics (CAC, LTV, gross margin, payback), financial forecast with assumptions, business plan structure, and kill criteria. Use when evaluating a business idea, writing a business plan or pitch narrative, choosing a business model or pricing, building a financial forecast, or deciding whether to continue, pivot, or stop. Mots-cl\u00e9s FR \u2014 business plan, \u00e9tude de march\u00e9, id\u00e9e de business, mod\u00e8le \u00e9conomique, proposition de valeur, concurrence, pr\u00e9visionnel, seuil de rentabilit\u00e9, rentabilit\u00e9, pivoter, lancer sa startup, positionnement prix",
   "path": "skills/business-management/business-strategy-planning",
-  "lines": 87,
-  "approx_tokens": 1384,
+  "lines": 89,
+  "approx_tokens": 1427,
   "references": [
    "references/resources.md"
   ]
@@ -226,8 +226,8 @@
   "category": "business-management",
   "description": "Digital marketing for small teams and founders \u2014 positioning and messaging, content marketing, social media by platform (LinkedIn, Instagram, YouTube, TikTok), paid ads basics and budgets (Google, Meta, LinkedIn), email newsletters with consent rules, web analytics (GA4 vs Plausible, Matomo, Umami and the CNIL consent exemption), UTM discipline, copywriting frameworks (AIDA, PAS), landing pages, brand basics, and French advertising law (loi Evin, influencer law 2023, ARPP, greenwashing claims, loi Toubon). Use when planning a marketing campaign, writing ad or landing page copy, setting up analytics or UTMs, launching a newsletter, choosing social platforms, setting an ad budget, or checking an ad or influencer deal against French rules. Mots-cl\u00e9s FR \u2014 marketing digital, webmarketing, communication, r\u00e9seaux sociaux, publicit\u00e9 en ligne, Google Ads, Meta Ads, newsletter, emailing, landing page, copywriting, influenceur, loi Evin, mesure d'audience, strat\u00e9gie de contenu",
   "path": "skills/business-management/digital-marketing",
-  "lines": 154,
-  "approx_tokens": 2787,
+  "lines": 182,
+  "approx_tokens": 3362,
   "references": [
    "references/resources.md"
   ]
@@ -237,8 +237,8 @@
   "category": "business-management",
   "description": "Running an online store selling to consumers in France and the EU \u2014 choosing Shopify, WooCommerce, PrestaShop or headless, catalog data, shipping (Colissimo, Mondial Relay, Boxtal), TVA and EU OSS above \u20ac10,000, the \u20ac3 import duty, French legal obligations (mentions l\u00e9gales, CGV, 14-day withdrawal and withdrawal button, legal guarantee, consumer mediator, cookies, Omnibus price reductions, accessibility), marketplaces (Amazon, Cdiscount, Etsy) and DSA seller traceability, conversion, and fraud. Use when opening or auditing an e-shop, choosing a platform, writing CGV, setting up shipping or returns, selling across EU borders, or listing on a marketplace. Mots-cl\u00e9s FR \u2014 boutique en ligne, site e-commerce, vente en ligne, CGV, conditions g\u00e9n\u00e9rales de vente, mentions l\u00e9gales, droit de r\u00e9tractation, garantie l\u00e9gale de conformit\u00e9, m\u00e9diateur de la consommation, livraison, guichet unique OSS, TVA vente \u00e0 distance, marketplace",
   "path": "skills/business-management/e-commerce-store",
-  "lines": 161,
-  "approx_tokens": 3112,
+  "lines": 165,
+  "approx_tokens": 3209,
   "references": [
    "references/resources.md"
   ]
@@ -281,8 +281,8 @@
   "category": "business-management",
   "description": "Financing a company's start and growth in France \u2014 matching funding to stage (own funds, love money, pr\u00eats d'honneur, bank loans with BPI guarantees, BPI grants and innovation aid, crowdfunding, business angels, venture capital, revenue-based financing), innovation tax schemes (JEI, CIR, CII), BSPCE for employees, cap tables and dilution, term sheet essentials, investor pitch, and due diligence preparation. Use when planning how to fund a French startup or SME, preparing a fundraise or pitch deck, reading a term sheet, setting up BSPCE, or applying for BPI or innovation aid. Mots-cl\u00e9s FR \u2014 lev\u00e9e de fonds, lever des fonds, financement startup, business angel, capital-risque, pr\u00eat bancaire, subvention Bpifrance, crowdfunding, financement participatif, table de capitalisation, dilution, pacte d'associ\u00e9s, dossier d'investisseur",
   "path": "skills/business-management/fundraising-france",
-  "lines": 99,
-  "approx_tokens": 1761,
+  "lines": 101,
+  "approx_tokens": 1782,
   "references": [
    "references/resources.md"
   ]
@@ -292,8 +292,8 @@
   "category": "business-management",
   "description": "Getting and growing customers \u2014 ideal customer profile, positioning and messaging, choosing channels (outbound, inbound content, SEO, partnerships, marketplaces, paid ads), B2B sales process and pipeline stages, discovery calls, proposals and negotiation, CRM hygiene, retention and churn, growth metrics and experiments, and French commercial rules (CGV, prospecting consent, consumer protections). Use when launching a product, planning marketing or sales, building a sales process or pipeline, improving conversion or retention, or setting growth targets. Mots-cl\u00e9s FR \u2014 strat\u00e9gie commerciale, prospection, vente, d\u00e9marcher des clients, trouver des clients, marketing, fid\u00e9lisation, taux de conversion, entonnoir de vente, devis, n\u00e9gociation, r\u00e9f\u00e9rencement SEO, cible client",
   "path": "skills/business-management/go-to-market-sales",
-  "lines": 81,
-  "approx_tokens": 1359,
+  "lines": 87,
+  "approx_tokens": 1522,
   "references": [
    "references/resources.md"
   ]
@@ -359,8 +359,8 @@
   "category": "business-management",
   "description": "Product management for software and hardware products \u2014 continuous discovery and customer interviews (The Mom Test), opportunity solution trees, problem framing, prioritization (RICE, Kano, cost of delay, WSJF), now-next-later and outcome-based roadmaps, PRDs and one-pagers, North Star and success metrics, A/B tests and experiments, working with engineering and design, launch checklists, and hardware product constraints. Use when deciding what to build next, interviewing users, writing a PRD or product one-pager, prioritizing a backlog, building a roadmap, defining product metrics, designing an experiment, or planning a launch. Mots-cl\u00e9s FR \u2014 gestion de produit, product manager, chef de produit, product owner, roadmap produit, feuille de route, priorisation, backlog, d\u00e9couverte produit, entretiens utilisateurs, PRD, indicateurs produit, North Star, test A/B, lancement produit",
   "path": "skills/business-management/product-management",
-  "lines": 148,
-  "approx_tokens": 2518,
+  "lines": 150,
+  "approx_tokens": 2554,
   "references": [
    "references/resources.md",
    "references/templates.md"
@@ -549,8 +549,8 @@
   "category": "communication",
   "description": "Cold outreach and networking messages in French and English \u2014 first contact with prospects, partners, experts, journalists, investors and mentors; finding the right person, real personalization, value-first asks, short message structure and subject lines, LinkedIn connection notes and InMail, double opt-in introductions, follow-up cadence and breakup email, and France/EU legal rules for B2B prospecting (CNIL legitimate interest, opt-out, B2C consent). Use when writing a cold email or LinkedIn message to someone you have never met (a researcher, author, stranger) without sounding spammy, asking for an introduction or making one, planning an outreach sequence, or checking whether a prospecting email is legal in France. Mots-cl\u00e9s FR \u2014 prospection, mail de prospection, d\u00e9marchage, prise de contact, r\u00e9seautage, message LinkedIn, relance commerciale, mise en relation, sollicitation, s\u00e9quence de relances, contacter un inconnu, chercheur, RGPD.",
   "path": "skills/communication/cold-outreach-networking",
-  "lines": 145,
-  "approx_tokens": 2627,
+  "lines": 147,
+  "approx_tokens": 2648,
   "references": [
    "references/resources.md",
    "references/templates-fr-en.md"
@@ -596,8 +596,8 @@
   "category": "communication",
   "description": "Doing email efficiently and safely with tools \u2014 clients (Thunderbird, Outlook, Gmail, Apple Mail, Proton), filters and rules, labels and folders, Gmail and Outlook search operators, templates, signatures, scheduling, mail merge with consent rules, shared mailboxes, encryption (S/MIME, OpenPGP), own-domain deliverability (SPF, DKIM, DMARC, BIMI, bulk-sender rules), IMAP/SMTP/JMAP, scripting (imaplib, Apps Script, Graph), and MCP servers for mail with prompt-injection safety. Use when setting up or automating a mailbox, writing filters or search queries, sending a mail merge or newsletter, fixing emails landing in spam or bounced with 5.7.x errors, configuring DNS records for mail, scripting email, or connecting an agent to an inbox. Mots-cl\u00e9s FR \u2014 client de messagerie, r\u00e8gles de tri, filtres, courriels en spam, envoi en masse, publipostage, newsletter, signature mail, chiffrement, serveur mail, enregistrements DNS, bo\u00eete mail partag\u00e9e, relance programm\u00e9e.",
   "path": "skills/communication/email-tools-automation",
-  "lines": 177,
-  "approx_tokens": 3154,
+  "lines": 179,
+  "approx_tokens": 3184,
   "references": [
    "references/resources.md"
   ]
@@ -607,8 +607,8 @@
   "category": "communication",
   "description": "Writing effective emails between people, in French and English - one purpose and one clear ask, subject lines that say the action, BLUF structure, scannable layout, tone and register, French conventions (vouvoiement, formules de politesse, signatures) versus English, replies, reply-all, CC and BCC, attachments, follow-ups and relance cadence, and difficult emails (saying no, bad news, apology, pushback, escalation). Use when drafting, rewriting, shortening, or proofreading any work or personal email (to a boss, manager, colleague or client, asking for approval or a decision by a deadline without sounding pushy), choosing the right greeting and closing in French or English, writing a follow-up, or answering an awkward or emotional message. Mots-cl\u00e9s FR \u2014 r\u00e9diger un mail, \u00e9crire un e-mail, courriel, objet du mail, formule de politesse, vouvoiement, relance, r\u00e9pondre \u00e0 un mail, mail professionnel, ton diplomatique, refuser poliment, mauvaise nouvelle, reformuler, relire.",
   "path": "skills/communication/email-writing",
-  "lines": 200,
-  "approx_tokens": 3294,
+  "lines": 202,
+  "approx_tokens": 3314,
   "references": [
    "references/resources.md",
    "references/templates-fr-en.md"
@@ -1383,8 +1383,8 @@
   "category": "law-administration",
   "description": "Reading, drafting, and negotiating contracts under French law \u2014 formation and consent, key clauses checklist (object, price, duration, termination, liability caps, penalties, IP, confidentiality, non-compete, force majeure, hardship, governing law and jurisdiction), CGV and B2B commercial rules, unfair terms for consumers and significant imbalance between businesses, NDAs, freelance and service contracts, electronic signature, and red flags. Use when reviewing or drafting a contract, NDA, CGV/CGU, service or freelance agreement, lease of business premises, or partnership agreement, or when a contract dispute starts. Mots-cl\u00e9s FR \u2014 contrat, r\u00e9diger un contrat, clause, conditions g\u00e9n\u00e9rales de vente, mentions l\u00e9gales, r\u00e9siliation, r\u00e9silier, clause de non-concurrence, clause de confidentialit\u00e9, accord de confidentialit\u00e9, prestation de services, signature \u00e9lectronique, bail commercial",
   "path": "skills/law-administration/contracts-france",
-  "lines": 79,
-  "approx_tokens": 1410,
+  "lines": 81,
+  "approx_tokens": 1440,
   "references": [
    "references/resources.md"
   ]
@@ -1394,8 +1394,8 @@
   "category": "law-administration",
   "description": "Practical GDPR (RGPD) compliance with French CNIL practice \u2014 legal bases, information notices, data minimization and retention, data subject rights and response deadlines, processors and DPAs, transfers, security, breach notification within 72 hours, DPIA, DPO designation, cookie consent, privacy by design. Use when building a product or process that handles personal data, writing a privacy policy or cookie banner, answering an access or deletion request and its deadline, signing with a processor, handling a data breach or database leak and who to notify how fast, or preparing for a CNIL audit. Mots-cl\u00e9s FR \u2014 RGPD, CNIL, donn\u00e9es personnelles, protection des donn\u00e9es, mentions d'information, politique de confidentialit\u00e9, bandeau cookies, consentement, registre des traitements, fuite de donn\u00e9es, analyse d'impact, DPO, sous-traitant, droit d'acc\u00e8s, droit \u00e0 l'effacement, supprimer ses donn\u00e9es, d\u00e9lai de r\u00e9ponse, combien de temps, notifier une violation",
   "path": "skills/law-administration/gdpr-compliance",
-  "lines": 103,
-  "approx_tokens": 1815,
+  "lines": 106,
+  "approx_tokens": 1872,
   "references": [
    "references/resources.md"
   ]
@@ -1405,8 +1405,8 @@
   "category": "law-administration",
   "description": "Protecting and clearing intellectual property in France and the EU \u2014 patents (INPI, European patent, Unitary Patent, novelty and prior disclosure, freedom-to-operate searches), trademarks (INPI or EUIPO, Nice classes, clearance), designs, copyright and software (proof by e-Soleau or timestamps), employee inventions, open-source license compliance (MIT, Apache-2.0, GPL, AGPL, LGPL, compatibility, SPDX, choosing a license), trade secrets, and domain names. Use when someone asks whether to patent an invention, files or searches a trademark or design, protects code or a creative work, checks who owns code written by employees or freelancers, ships software with open-source dependencies, picks a license for a project, protects know-how, or registers or disputes a domain name. Mots-cl\u00e9s FR \u2014 propri\u00e9t\u00e9 intellectuelle, brevet, d\u00e9poser une marque, INPI, droit d'auteur, enveloppe Soleau, licence libre, logiciel libre, nom de domaine, secret des affaires, prot\u00e9ger son invention",
   "path": "skills/law-administration/intellectual-property-france",
-  "lines": 188,
-  "approx_tokens": 3496,
+  "lines": 190,
+  "approx_tokens": 3522,
   "references": [
    "references/resources.md"
   ]
@@ -1423,12 +1423,189 @@
   ]
  },
  {
+  "name": "marketing-law-france",
+  "category": "law-administration",
+  "description": "French and EU advertising and promotion law for marketers \u2014 misleading and aggressive practices, comparative advertising, price reductions and the 30-day reference price, soldes, contests and lotteries, alcohol ads (loi Evin), French language (loi Toubon), green and carbon-neutral claims (EmpCo), fake reviews, prospecting, DSA ad transparency, DGCCRF sanctions, ARPP. Use when checking an ad, a promo or a landing page before launch, announcing a discount, percent off or Black Friday offer after a price change, running a jeu-concours, writing neutre en carbone or eco claims on packaging, comparing with a competitor, advertising alcohol, using English slogans in France, or answering a DGCCRF or ARPP complaint. Mots-cl\u00e9s FR \u2014 droit de la publicit\u00e9, neutre en carbone, pratique commerciale trompeuse, publicit\u00e9 comparative, annonce de r\u00e9duction de prix, prix de r\u00e9f\u00e9rence, soldes, jeu-concours, loterie publicitaire, loi Evin, loi Toubon, greenwashing, all\u00e9gation environnementale, DGCCRF, ARPP",
+  "path": "skills/law-administration/marketing-law-france",
+  "lines": 203,
+  "approx_tokens": 3629,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
   "name": "product-compliance-eu",
   "category": "law-administration",
   "description": "Placing electronic and mechanical products on the EU and French market - CE marking route per act (LVD, EMC, RED, RoHS, Machinery, Toys, GPSR), technical file, EU DoC, harmonised standards, notified bodies, REACH/SVHC, WEEE and French EPR (fili\u00e8res REP, SYDEREP, Triman), Batteries Regulation, Cyber Resilience Act, economic operator roles and the EU responsible person for importers and marketplace sellers. Use when launching, importing (e.g. made in China) or selling a hardware product in Europe, asking what paperwork is needed to sell, preparing CE marking or a DoC, deciding if a notified body is needed, selling on Amazon or other marketplaces, registering for WEEE/eco-contribution. Mots-cl\u00e9s FR \u2014 marquage CE, conformit\u00e9 produit, d\u00e9claration de conformit\u00e9, dossier technique, directive CEM, RoHS, REACH, DEEE, REP, \u00e9co-contribution, organisme notifi\u00e9, normes harmonis\u00e9es, mise sur le march\u00e9, importateur, vendre sur Amazon, directive basse tension",
   "path": "skills/law-administration/product-compliance-eu",
-  "lines": 178,
-  "approx_tokens": 3760,
+  "lines": 180,
+  "approx_tokens": 3782,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "b2b-marketing-abm",
+  "category": "marketing",
+  "description": "B2B marketing and account-based marketing (ABM) \u2014 buying committees, ideal customer profile and target account lists, ABM tiers (1-to-1, 1-to-few, 1-to-many), intent data, content for each buying stage, LinkedIn for B2B (company page, founder posts, ads), webinars, sales and marketing alignment (SLA, MQL and SQL definitions, lead scoring), CRM hygiene (HubSpot, Pipedrive, Salesforce, Twenty, SuiteCRM), and pipeline metrics, with French and EU rules for prospect data. Use when a B2B company wants more qualified leads or meetings, picks target accounts, sets up lead scoring or MQL definitions, argues with sales about lead quality, plans LinkedIn ads or a webinar, cleans up a messy CRM, or reports marketing-sourced pipeline. Mots-cl\u00e9s FR \u2014 marketing B2B, ABM, marketing des comptes strat\u00e9giques, comptes cibles, g\u00e9n\u00e9ration de leads, lead scoring, MQL, SQL, alignement marketing ventes, smarketing, CRM, webinar, LinkedIn Ads, pipeline commercial, persona acheteur",
+  "path": "skills/marketing/b2b-marketing-abm",
+  "lines": 166,
+  "approx_tokens": 2848,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "brand-strategy-identity",
+  "category": "marketing",
+  "description": "Brand strategy and identity for startups, SMEs and rebrands \u2014 positioning statement, brand platform (purpose, values, personality, promise), naming a company or product with trademark, domain and social handle checks (INPI, EUIPO), visual identity (logo, colours, typography, accessible contrast), voice and tone guide, brand guidelines document, brand architecture, distinctive brand assets and mental availability (Ehrenberg-Bass), rebrand risks, and measuring brand health. Use when someone needs a name for a company or product, briefs a designer on a logo or charte graphique, writes a tone of voice guide or brand book, decides whether to rebrand, organizes several brands or product lines, or wants to know if brand spend is working. Mots-cl\u00e9s FR \u2014 strat\u00e9gie de marque, identit\u00e9 de marque, plateforme de marque, trouver un nom, naming, logo, charte graphique, brand book, ton de voix, territoire de marque, positionnement, refonte de marque, rebranding, notori\u00e9t\u00e9, image de marque",
+  "path": "skills/marketing/brand-strategy-identity",
+  "lines": 166,
+  "approx_tokens": 2744,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "conversion-optimization",
+  "category": "marketing",
+  "description": "Conversion rate optimisation (CRO) for sites, shops, SaaS \u2014 research with analytics, heatmaps, recordings (with consent), user tests; hypotheses and prioritisation (PIE, ICE); A/B test design with sample size, duration, peeking and sample ratio mismatch; landing page, form and checkout practice (Baymard), page speed, trust signals, SaaS onboarding and activation, accessibility, and dark patterns banned under the DSA, UCPD and French law; GrowthBook, PostHog. Use when a landing page or checkout converts poorly, many visitors abandon the cart or a form, signups do not activate, planning or reading an A/B test, choosing a testing tool, or checking whether urgency, popups or cancellation flows are legal. Mots-cl\u00e9s FR \u2014 optimisation du taux de conversion, CRO, taux de conversion, test A/B, landing page, page de vente, tunnel de conversion, abandon de panier au paiement, clients abandonnent le panier, formulaire, onboarding, activation, heatmap, dark patterns, interface trompeuse",
+  "path": "skills/marketing/conversion-optimization",
+  "lines": 160,
+  "approx_tokens": 2861,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "copywriting",
+  "category": "marketing",
+  "description": "Copywriting that sells without lying \u2014 voice-of-customer research, value propositions and headlines, AIDA, PAS, BAB and 4U formulas and when to use which, landing page and product page structure, calls to action and microcopy (buttons, forms, errors), ad copy within platform character limits (Google, Meta, LinkedIn), email subject lines, readability, proof and testimonials (real, consented, French fake-review rules), French versus English copy, AI-assisted drafting with fact-checking, and testing copy. Use when writing or rewriting a headline, tagline, sales page, landing page, product description, ad, button label, email subject, about page or testimonial request, when copy does not convert or sounds generic, or when adapting English copy to French. Mots-cl\u00e9s FR \u2014 copywriting, r\u00e9daction publicitaire, accroche, titre accrocheur, page de vente, landing page, fiche produit, proposition de valeur, call to action, bouton, objet d'email, t\u00e9moignages clients, r\u00e9daction web, slogan",
+  "path": "skills/marketing/copywriting",
+  "lines": 194,
+  "approx_tokens": 3158,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "customer-retention-loyalty",
+  "category": "marketing",
+  "description": "Customer retention and loyalty \u2014 retention economics, LTV, cohort curves, churn analysis and cancellation reasons, onboarding to first value, customer success playbooks and health scores, NPS, CSAT and CES surveys with their limits, voice-of-customer loops, loyalty cards and points, referral programmes (parrainage) and legal limits, win-back campaigns, community building, subscription cancellation rules (France r\u00e9siliation en trois clics, EU withdrawal button) and customer service quality. Use when customers or subscribers keep cancelling or do not come back, churn is rising, designing onboarding, launching a loyalty or referral programme, running an NPS survey, building a cancellation flow, or trying to win back lapsed customers. Mots-cl\u00e9s FR \u2014 fid\u00e9lisation client, r\u00e9tention, churn, taux d'attrition, d\u00e9sabonnement, programme de fid\u00e9lit\u00e9, carte de fid\u00e9lit\u00e9, parrainage, NPS, satisfaction client, customer success, onboarding client, r\u00e9siliation en trois clics, relance clients inactifs",
+  "path": "skills/marketing/customer-retention-loyalty",
+  "lines": 183,
+  "approx_tokens": 3011,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "email-marketing",
+  "category": "marketing",
+  "description": "Email marketing and newsletters that stay legal in France \u2014 newsletter strategy, list building with valid consent (CNIL rules for B2C opt-in, B2B legitimate interest with opt-out, double opt-in), welcome, abandoned-cart and win-back automation flows, segmentation, deliverability basics, tracking pixels under the CNIL 2026 recommendation, metrics after Apple Mail Privacy Protection, A/B tests, platforms (Brevo, Mailchimp, Klaviyo, listmonk, Mautic), unsubscribe, retention and sponsorship. Use when starting or growing a newsletter, choosing an emailing tool, writing a signup form or consent checkbox, building automated email sequences, open rates look wrong or fall, emails go to spam, cleaning an inactive list, or selling sponsorship in a newsletter. Mots-cl\u00e9s FR \u2014 emailing, newsletter, lettre d'information, campagne email, liste de diffusion, opt-in, double opt-in, d\u00e9sinscription, s\u00e9quence automatis\u00e9e, sc\u00e9nario email, taux d'ouverture, d\u00e9livrabilit\u00e9, pixel de suivi, Brevo, segmentation",
+  "path": "skills/marketing/email-marketing",
+  "lines": 151,
+  "approx_tokens": 2785,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "events-trade-shows",
+  "category": "marketing",
+  "description": "Events and trade shows for businesses \u2014 choosing which salon or trade show to attend (France and international), exhibitor budget and ROI, stand design and logistics, pre-show outreach, badge scanning and lead capture under GDPR, demos, follow-up within 48 hours, webinars and virtual events, meetups and conference talks, sponsorship deals, and hosting your own event (venue, insurance, accessibility, music rights). Use when deciding whether a salon is worth it, budgeting a stand, preparing a booth team, planning follow-up after an event, running a webinar, submitting a talk, evaluating a sponsorship package, or organising a launch party, workshop or conference. Mots-cl\u00e9s FR \u2014 salon professionnel, exposer \u00e0 un salon, stand, foire, VivaTech, webinaire, \u00e9v\u00e9nementiel, sponsoring, leads salon, organiser un \u00e9v\u00e9nement, conf\u00e9rence, meetup, SACEM, retour sur investissement salon",
+  "path": "skills/marketing/events-trade-shows",
+  "lines": 171,
+  "approx_tokens": 2711,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "influencer-affiliate-marketing",
+  "category": "marketing",
+  "description": "Influencer and affiliate marketing done legally in France \u2014 finding and vetting creators (fake followers), briefs, contracts and gifting, the French influencer law (loi 2023-451, ordonnance 2024-978) with \"Publicit\u00e9\" or \"Collaboration commerciale\" labels, banned products, written contract above 1,000 euros, joint liability, child influencers, ARPP certificate, affiliate programmes (Awin, Effinity, Impact, cookie consent), incrementality and paying creators. Use when planning an influencer campaign, sending free products to creators, drafting a creator brief or contract, checking a sponsored post against French rules, launching or auditing an affiliate programme, or judging whether creator or affiliate sales are incremental. Mots-cl\u00e9s FR \u2014 influenceur, marketing d'influence, loi influenceurs, collaboration commerciale, placement de produit, contrat d'influence, cr\u00e9ateur de contenu, UGC, affiliation, programme d'affiliation, partenariat r\u00e9mun\u00e9r\u00e9, certificat ARPP",
+  "path": "skills/marketing/influencer-affiliate-marketing",
+  "lines": 156,
+  "approx_tokens": 2993,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "local-marketing",
+  "category": "marketing",
+  "description": "Local marketing for shops, artisans, restaurants, salons and local services in France \u2014 Google Business Profile (setup, categories, posts, reviews), Apple Business Connect, Bing Places, PagesJaunes, local SEO (NAP consistency, city pages), asking for and replying to customer reviews, fake-review rules, flyers and letterbox distribution (Stop Pub), local partnerships and events, SMS campaigns with consent, shop signs and the local advertising rules and TLPE tax. Use when a local business wants more walk-ins or calls, to rank on Google Maps, to get more Google reviews, to answer a bad review, to print and distribute flyers, to send promo SMS, or to install or change a shop sign. Mots-cl\u00e9s FR \u2014 fiche Google, Google My Business, avis clients, r\u00e9pondre \u00e0 un avis n\u00e9gatif, r\u00e9f\u00e9rencement local, commerce de proximit\u00e9, flyers, prospectus, Stop Pub, campagne SMS, enseigne, r\u00e8glement local de publicit\u00e9, TLPE, PagesJaunes, artisan",
+  "path": "skills/marketing/local-marketing",
+  "lines": 188,
+  "approx_tokens": 3344,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "market-research",
+  "category": "marketing",
+  "description": "Market research \u2014 turning a business question into the right method and running it, from desk research and French public data (INSEE, data.gouv, Xerfi) to customer interviews (Mom Test), surveys (sample size, bias, question wording, LimeSurvey, Tally), market sizing (TAM, SAM, SOM top-down vs bottom-up), competitor analysis, segmentation, personas and jobs-to-be-done, pricing research (Van Westendorp, Gabor-Granger, conjoint), and concept or message testing, within the ICC/ESOMAR code and GDPR. Use when someone needs to know if a market exists or how big it is, writes a survey or questionnaire, plans interviews, compares competitors, builds personas, asks how many respondents are enough, or tests a concept, slogan or price before launch. Mots-cl\u00e9s FR \u2014 \u00e9tude de march\u00e9, enqu\u00eate, questionnaire, sondage, taille de march\u00e9, TAM SAM SOM, analyse concurrentielle, benchmark concurrents, personas, segmentation, entretiens clients, panel, \u00e9chantillon, test de concept, INSEE",
+  "path": "skills/marketing/market-research",
+  "lines": 162,
+  "approx_tokens": 2896,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "marketing-analytics",
+  "category": "marketing",
+  "description": "Measuring marketing so decisions are right \u2014 measurement plan and KPI tree, choosing GA4, Matomo or Plausible (and the CNIL consent exemption conditions), UTM governance, event tracking with Google Tag Manager and server-side tagging, consent impact and modelled data, attribution models and their limits, incrementality and lift tests, marketing mix modelling (Meridian, Robyn), CAC, LTV, payback and cohort retention, dashboards (Looker Studio, Metabase) and data quality checks. Use when setting up web analytics or tracking, numbers differ between GA4, ad platforms and the CRM, deciding which channel really works, building a marketing dashboard or KPI report, computing CAC or LTV, planning a geo test or MMM, or checking whether analytics needs a cookie banner. Mots-cl\u00e9s FR \u2014 mesure d'audience, analytics, Google Analytics, GA4, Matomo, tableau de bord marketing, KPI, attribution, UTM, CAC, co\u00fbt d'acquisition client, LTV, cohortes, retour sur investissement par canal, reporting",
+  "path": "skills/marketing/marketing-analytics",
+  "lines": 160,
+  "approx_tokens": 2787,
+  "references": [
+   "references/measurement-plan.md",
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "paid-advertising",
+  "category": "marketing",
+  "description": "Paid ads that pay back \u2014 Google Ads (Search, Performance Max, Demand Gen, YouTube), Meta, LinkedIn, TikTok and Microsoft Ads. Account structure, bidding strategies and learning phases, budgets and minimum spend, broad targeting vs audiences, creative tests, conversion tracking (Google tag, Meta Conversions API, offline conversions) with consent mode v2, negative keywords, quality score, frequency, incrementality and geo tests, pacing, agency vs in-house, and ad rules for alcohol (loi Evin), health, finance and EU political ads. Use when launching or auditing an ad account, ad spend brings no sales, CPA or ROAS is too high, a campaign is stuck in learning, choosing a bid strategy or budget, setting up conversion tracking, ads disapproved, or briefing an agency. Mots-cl\u00e9s FR \u2014 publicit\u00e9 en ligne, campagne Google Ads, Meta Ads, Facebook Ads, LinkedIn Ads, TikTok Ads, SEA, achat m\u00e9dia, CPC, co\u00fbt par acquisition, ROAS, ench\u00e8res, budget pub, mots-cl\u00e9s n\u00e9gatifs, pixel de conversion, ciblage",
+  "path": "skills/marketing/paid-advertising",
+  "lines": 167,
+  "approx_tokens": 3248,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "pricing-strategy",
+  "category": "marketing",
+  "description": "Setting and changing prices for products, services and SaaS \u2014 value-based vs cost-plus vs competitor pricing, willingness to pay, packaging and tiers (good-better-best), value metric, freemium vs free trial, B2B discount rules and approval, psychological pricing within ethical limits, announcing a price increase, and France/EU price rules (prix TTC display, Omnibus 30-day reference price for promotions, unit price, personalised and dynamic pricing information, B2B payment terms). Use when someone asks how much to charge, builds a pricing page or tiers, wants to raise prices without losing customers, sets a discount policy for sales reps, plans a promotion or sale, considers freemium, or wants to A/B test prices. Mots-cl\u00e9s FR \u2014 strat\u00e9gie de prix, fixer un prix, tarification, grille tarifaire, combien facturer, augmentation de prix, hausse de tarifs, remise, promotion, soldes, prix barr\u00e9, freemium, offre d'essai, pricing SaaS, prix TTC",
+  "path": "skills/marketing/pricing-strategy",
+  "lines": 158,
+  "approx_tokens": 2746,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "public-relations",
+  "category": "marketing",
+  "description": "Public relations and press relations, France first \u2014 writing a press release (communiqu\u00e9 de presse) and press kit, embargoes, building a media list, pitching journalists and AFP, newswires, founder thought leadership (op-eds, podcasts, conference talks), crisis communication plans and holding statements, handling a social media backlash, the French right of reply (droit de r\u00e9ponse, loi de 1881) and defamation risk, and measuring PR with the Barcelona Principles instead of ad value equivalents. Use when announcing a launch, funding round or partnership to the press, getting media coverage, preparing a founder interview or tribune, facing bad press, a bad buzz or an angry viral post, answering an article that names you, or reporting PR results. Mots-cl\u00e9s FR \u2014 relations presse, communiqu\u00e9 de presse, dossier de presse, attach\u00e9 de presse, journaliste, embargo, fichier presse, tribune, communication de crise, bad buzz, droit de r\u00e9ponse, diffamation, retomb\u00e9es presse, RP",
+  "path": "skills/marketing/public-relations",
+  "lines": 167,
+  "approx_tokens": 2967,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "social-media-marketing",
+  "category": "marketing",
+  "description": "Organic social media marketing for brands and founders \u2014 choosing platforms by audience (LinkedIn, Instagram, TikTok, YouTube, X, Facebook, Pinterest, Bluesky, Threads), content pillars and editorial calendar, short video and carousels, posting cadence with sourced benchmarks, community management and moderation, employee advocacy, reusing customer content with rights, social listening, scheduling tools (Mixpost, Postiz, Buffer), and metrics that matter versus vanity. Use when starting or fixing a brand's social presence, planning a content calendar, deciding which network or how often to post, handling comments or trolls, asking staff to share posts, reposting customer photos, or reporting social results. Mots-cl\u00e9s FR \u2014 r\u00e9seaux sociaux, community management, calendrier \u00e9ditorial, ligne \u00e9ditoriale, strat\u00e9gie social media, LinkedIn entreprise, Instagram, TikTok, mod\u00e9ration des commentaires, contenu UGC, employee advocacy, veille r\u00e9seaux sociaux, taux d'engagement",
+  "path": "skills/marketing/social-media-marketing",
+  "lines": 162,
+  "approx_tokens": 2848,
   "references": [
    "references/resources.md"
   ]
@@ -1670,8 +1847,8 @@
   "category": "media-graphics",
   "description": "Command-line audio, video and image processing with ffmpeg and ffprobe as the core - probing, remux vs transcode, codec and container choice (H.264, HEVC, AV1, AAC, Opus; MP4, MKV, WebM), CRF vs bitrate and two-pass, scaling and filter_complex graphs, frame-accurate cutting, concat, loudnorm, subtitles, GIF and animated WebP, NVENC/VAAPI, batch scripts; plus sox, ImageMagick, libvips and yt-dlp. Use when converting, compressing, trimming, joining, resizing or normalizing media files (.mp4, .mkv, .webm, .wav, .mp3, .gif, .png, .srt), preparing recordings for upload, batch-converting, extracting audio or frames, or debugging ffmpeg errors, A/V desync. Recording itself is obs-studio; interactive audio repair is audacity. Also for shrinking file size while keeping quality. Mots-cl\u00e9s FR \u2014 convertir une vid\u00e9o, compresser une vid\u00e9o, couper une vid\u00e9o, fusionner des vid\u00e9os, redimensionner des images, extraire l'audio, conversion par lots, encodage, r\u00e9duire la taille, all\u00e9ger un fichier",
   "path": "skills/media-graphics/media-processing",
-  "lines": 141,
-  "approx_tokens": 2620,
+  "lines": 143,
+  "approx_tokens": 2641,
   "references": [
    "references/ffmpeg-cookbook.md",
    "references/resources.md"
@@ -1902,8 +2079,8 @@
   "category": "research-writing",
   "description": "Making web pages discoverable and rankable \u2014 technical SEO (crawlability, indexability, Core Web Vitals), on-page content and E-E-A-T, structured data, internal linking, and generative-engine optimization for AI answers (Google AI Overviews, ChatGPT, Perplexity). Use when auditing or improving a site's search ranking, writing content meant to rank, adding schema markup, fixing indexing or page-speed problems, or optimizing for AI-answer citations. Mots-cl\u00e9s FR \u2014 r\u00e9f\u00e9rencement naturel, r\u00e9f\u00e9rencement SEO, positionnement Google, optimiser un site, balises, donn\u00e9es structur\u00e9es, maillage interne, vitesse de chargement, indexation, mots-cl\u00e9s, r\u00e9daction web, moteurs de recherche.",
   "path": "skills/research-writing/seo-optimization",
-  "lines": 121,
-  "approx_tokens": 2073,
+  "lines": 123,
+  "approx_tokens": 2097,
   "references": [
    "references/resources.md"
   ]
@@ -2012,8 +2189,8 @@
   "category": "science-math",
   "description": "Sound data analysis and statistical inference \u2014 data cleaning, exploratory analysis, choosing tests, effect sizes and uncertainty, A/B tests, regression, and avoiding p-hacking and misleading charts. Use when analyzing a dataset, running or interpreting experiments, computing statistics, comparing groups, building simple models, or reviewing someone's statistical claims. Also for significance, multiple comparisons across many metrics, false positives, lift and whether a result is real or noise. Mots-cl\u00e9s FR \u2014 statistiques, analyse de donn\u00e9es, test statistique, p-valeur, intervalle de confiance, test A/B, r\u00e9gression, taille d'effet, nettoyage de donn\u00e9es, comparaison de groupes, hypoth\u00e8se, \u00e9chantillon, corr\u00e9lation, significativit\u00e9, comparaisons multiples, faux positif, r\u00e9sultat significatif, plusieurs m\u00e9triques",
   "path": "skills/science-math/data-analysis-statistics",
-  "lines": 81,
-  "approx_tokens": 1374,
+  "lines": 83,
+  "approx_tokens": 1407,
   "references": [
    "references/resources.md"
   ]
@@ -2210,8 +2387,8 @@
   "category": "security",
   "description": "Security incident response and digital forensics \u2014 preparation, triage, scoping, evidence collection with chain of custody, containment, eradication, recovery, and lessons learned (SANS PICERL; NIST SP 800-61 Rev. 3, aligned to CSF 2.0), for endpoints, cloud, and identity compromises. Use when investigating a suspected breach, compromised host, account, or credential, malware infection, ransomware, or cloud security alert, collecting forensic evidence, or writing an incident report. Also when a server or account was hacked and you need to know what to do first. Mots-cl\u00e9s FR \u2014 r\u00e9ponse \u00e0 incident, incident de s\u00e9curit\u00e9, analyse forensique, investigation num\u00e9rique, compromission, ran\u00e7ongiciel, confinement, cha\u00eene de custody, rapport d'incident, retour d'exp\u00e9rience, CERT-FR, notification CNIL, ANSSI, PRA, serveur pirat\u00e9, piratage, intrusion, on a \u00e9t\u00e9 hack\u00e9, que faire en premier",
   "path": "skills/security/incident-response",
-  "lines": 88,
-  "approx_tokens": 1519,
+  "lines": 90,
+  "approx_tokens": 1543,
   "references": [
    "references/resources.md"
   ]
@@ -2513,8 +2690,8 @@
   "category": "software-engineering",
   "description": "Building maintainable, fast web frontends \u2014 component design, choosing where state lives (server cache, URL, local, global), data fetching and caching, forms, rendering strategies (SSR, SSG, SPA, islands), Core Web Vitals and bundle size, error and loading states, and testing with Testing Library and Playwright. Use when building or reviewing React, Vue, Svelte, Angular, or similar frontend code, deciding on state management or rendering strategy, fixing slow pages or janky interactions, or setting up frontend tests. Mots-cl\u00e9s FR \u2014 d\u00e9veloppement front-end, interface web, composants, gestion d'\u00e9tat, rendu c\u00f4t\u00e9 serveur, performances web, application monopage, formulaires, tests front-end, React, Vue, page lente, chargement des donn\u00e9es",
   "path": "skills/software-engineering/frontend-engineering",
-  "lines": 72,
-  "approx_tokens": 1328,
+  "lines": 74,
+  "approx_tokens": 1350,
   "references": [
    "references/resources.md"
   ]
@@ -2858,8 +3035,8 @@
   "category": "software-engineering",
   "description": "Practical UX and UI design for software products \u2014 lightweight user research and interviews, personas and jobs-to-be-done, information architecture and navigation, user flows, wireframes to high-fidelity in Figma or Penpot (open source), design systems and design tokens (W3C DTCG format), Nielsen's usability heuristics, form and error-message design, accessibility-first design (WCAG 2.2 contrast, targets, focus), usability testing with five users, developer handoff, and microcopy. Use when designing or redesigning screens or flows, reviewing a UI for usability, setting up a design system or tokens, writing UI text or error messages, planning a usability test, or preparing designs for developers. Mots-cl\u00e9s FR \u2014 conception UX, design d'interface, ergonomie, exp\u00e9rience utilisateur, maquette, wireframe, prototype Figma, design system, parcours utilisateur, test utilisateur, architecture de l'information, textes d'interface, charte graphique, passation aux d\u00e9veloppeurs",
   "path": "skills/software-engineering/ux-ui-design",
-  "lines": 154,
-  "approx_tokens": 2586,
+  "lines": 156,
+  "approx_tokens": 2603,
   "references": [
    "references/resources.md"
   ]

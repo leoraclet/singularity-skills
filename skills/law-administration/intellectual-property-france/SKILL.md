@@ -179,6 +179,8 @@ protective orders in court.
 | Trademark filed by the founder personally | Assign to the company, record the assignment at INPI |
 | Missing 12-month priority deadline | Calendar it at filing; it is not extendable in practice |
 
+Choosing a name before clearance (naming process, domain and handle checks): `brand-strategy-identity`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

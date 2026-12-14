@@ -139,6 +139,8 @@ Close with « Bonne journée » or « Bien cordialement ». EN: first name, "Bes
 
 Once a prospect replies and terms are on the table: see `negotiation`; brand and campaign messaging: `digital-marketing`.
 
+Target account selection, ABM tiers and sales-marketing SLA: `b2b-marketing-abm`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

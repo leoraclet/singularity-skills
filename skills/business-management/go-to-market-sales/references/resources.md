@@ -10,8 +10,8 @@ Selection rule: official/primary first; free and open source preferred; paid too
 - [entreprendre.service-public.gouv.fr](https://entreprendre.service-public.gouv.fr/) — CGV, mandatory mentions, consumer obligations.
 - [ARPP](https://www.arpp.org/) — French advertising self-regulation rules (influencer, environmental claims).
 - [Légifrance](https://www.legifrance.gouv.fr/) — Code de la consommation, Code de commerce L441-1 (CGV).
-- [DGCCRF, règles du démarchage téléphonique](https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-regles-du-demarchage-telephonique-simposant-aux-entreprises) — opt-in regime since 11 Aug 2026, hours and frequency.
-- [CNIL, pixels de suivi dans les courriels](https://www.cnil.fr/fr/recommandation-pixel-suivi-courriels) — when email tracking needs consent.
+- [DGCCRF, règles du démarchage téléphonique](https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-regles-du-demarchage-telephonique-simposant-aux-entreprises) — opt-in regime since 11 Aug 2026 (décret 2026-662: consent valid 1 year max), hours and frequency (décret 2022-1313).
+- [CNIL, pixels de suivi dans les courriels](https://www.cnil.fr/fr/recommandation-pixel-suivi-courriels) — when email tracking needs consent; the PDF (section on consent) says the recipient's inactivity must be read as a refusal, and recommends a withdrawal link in each email footer. [FAQ (July 2026)](https://www.cnil.fr/fr/faq-recommandation-pixels-courriers-electroniques): deliverability exemption limited to the last-open date.
 
 ## Tools
 | Task | Tool | Notes (license / free tier / why) |

@@ -134,6 +134,8 @@ Read when writing a command beyond the one-liners above.
   'format=nv12,hwupload' -c:v h264_vaapi`).
 - **macOS**: VideoToolbox (`h264_videotoolbox`, `hevc_videotoolbox`, `-q:v 50-65`).
 
+Short-video formats and captions for social platforms: `social-media-marketing`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

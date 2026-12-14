@@ -117,6 +117,8 @@ For the app side of localized sites (locale routing, message catalogs, translati
 For WordPress SEO plugins, performance and hosting, see `wordpress-cms`.
 Wider marketing (positioning, social, paid ads, newsletters, analytics consent and UTMs): see `digital-marketing`.
 
+Google Business Profile, NAP consistency and reviews for local businesses: `local-marketing`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

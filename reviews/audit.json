@@ -385,6 +385,28 @@
   "fixes": "Added AUTOSAR R25-11 notice to resources",
   "open_issues": "aecouncil.com unreachable (TLS failure); AEC-Q104 Rev A confirmed only via secondary source; AUTOSAR R26-11 may have shipped late Nov 2026"
  },
+ "b2b-marketing-abm": {
+  "date": "2026-12-14",
+  "references": [
+   "CNIL B2B prospecting guidance",
+   "CNIL KASPR sanction (5 Dec 2024, closed 4 Mar 2026)",
+   "CNIL référentiel gestion commerciale (2022)",
+   "LinkedIn Marketing Solutions help",
+   "LinkedIn B2B Institute 95-5 (Dawes 2021)",
+   "Gartner B2B buying research",
+   "Momentum ITSMA ABM tiers"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "Replaced two dead CNIL URLs; removed an unverified book title.",
+  "open_issues": "Prospect 3-year retention not read in the referentiel PDF itself (marked verify); ABM tier sizes, webinar attendance and MQL-to-SQL benchmarks are practitioner ranges; Gartner buying-group size marked verify (page 403); LinkedIn Matched Audiences minimums not stated."
+ },
  "backup-disaster-recovery": {
   "date": "2026-11-30",
   "references": [
@@ -485,6 +507,27 @@
   },
   "fixes": "none needed (DORA thresholds verified)",
   "open_issues": ""
+ },
+ "brand-strategy-identity": {
+  "date": "2026-12-14",
+  "references": [
+   "W3C WCAG 2.2 Understanding 1.4.3 / 1.4.11",
+   "INPI, EUIPO, TMview, WIPO Global Brand Database",
+   "Ehrenberg-Bass (Sharp, Romaniuk)",
+   "Binet & Field (IPA 2013, B2B Institute 2019)",
+   "LinkedIn B2B Institute 95-5 rule",
+   "European Accessibility Act (Directive 2019/882)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "",
+  "open_issues": "Share-of-search correlation (Binet, IPA EffWorks 2020) and 60/40, 46/54 splits cited from memory of the published reports, not re-fetched; Munich LG 2022 Google Fonts ruling not linked; data.inpi.fr and EUIPO eSearch bot-blocked (403/timeout) in link check."
  },
  "build-systems": {
   "date": "2026-11-30",
@@ -998,6 +1041,49 @@
   "fixes": "Added first-hardware-run safety line (limits, low gains, independent e-stop); linked python-control stability_margins | 2026-11-30 follow-up: added safety/legal limits line.",
   "open_issues": "Safety: only one line on hardware/actuator hazards; no functional-safety pointer (IEC 61508/ISO 13849) for machines"
  },
+ "conversion-optimization": {
+  "date": "2026-12-14",
+  "references": [
+   "Baymard cart abandonment list (70.22%, reasons, 7-8 fields)",
+   "NN/g 5-user testing",
+   "web.dev Core Web Vitals",
+   "DSA art. 25, UCPD 2005/29, EAA 2019/882 (EUR-Lex)",
+   "Code de la consommation L112-1-1, L121-2, L121-4, L121-17, L215-1-1",
+   "EP legislative train: Digital Fairness Act COM(2026) 1100",
+   "Microsoft Clarity consent enforcement 31 Oct 2025"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Baymard field counts corrected to ~15 fields average vs 7-8 recommended.",
+  "open_issues": "Consent treatment of A/B-test assignment cookies is stated cautiously (no explicit CNIL position fetched); DFA status from EP legislative train only; tool licences for OpenReplay mixed."
+ },
+ "copywriting": {
+  "date": "2026-12-14",
+  "references": [
+   "Code de la consommation L121-2/L121-4/L122-1/L221-14 (Légifrance)",
+   "DGCCRF and service-public on fake reviews",
+   "Google Ads RSA help",
+   "LinkedIn single image ad specs",
+   "Nielsen Norman Group writing for the web",
+   "Schwartz, Breakthrough Advertising"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "Descriptions trimmed under 1000 chars; EC Influencer Legal Hub URL corrected; unverifiable décret Légifrance ID replaced by LCEN link; gifting label rule softened to match official guidance.",
+  "open_issues": "Meta text lengths from third-party consensus, not Meta docs; L111-7-2/D111-16 review rules and fake-review article numbering not read on Légifrance (blocked); email subject length is practitioner guidance; readability targets not sourced to a standard."
+ },
  "cpp-engineering": {
   "date": "2026-11-30",
   "references": [
@@ -1097,6 +1183,32 @@
   },
   "fixes": "No error found | 2026-11-30 follow-up: added safety/legal limits line. | 2026-11-30 open-issue pass: Added data-transfer decision rule (EU adequacy list incl. Brazil Jan 2026, SCC + TIA, PIPL transfer routes) and map-law rule with sources (China Map Management Regulations 2016, India Criminal Law Amendment Act 1961 s.2(2)).",
   "open_issues": ""
+ },
+ "customer-retention-loyalty": {
+  "date": "2026-12-14",
+  "references": [
+   "Code conso L215-1-1 (résiliation trois clics) via DGCCRF",
+   "Directive (EU) 2023/2673 and ordonnance 2026-2 (withdrawal button, 19 June 2026)",
+   "Commission Digital Fairness Act proposal (11 Nov 2026)",
+   "CNIL parrainage FAQ",
+   "Reichheld (NPS, Loyalty Effect)",
+   "Sharp / Ehrenberg-Bass (double jeopardy)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "Softened an unsourced claim about French NPS scores.",
+  "open_issues": "Withdrawal-button article numbers in the Code de la consommation not checked on Légifrance (bot-blocked); no numeric churn benchmarks given on purpose; DFA content from press reports only.",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 0
+  }
  },
  "data-analysis-statistics": {
   "date": "2026-11-30",
@@ -1484,6 +1596,31 @@
    "errors_found_and_fixed": 0
   }
  },
+ "email-marketing": {
+  "date": "2026-12-14",
+  "references": [
+   "CNIL: prospection commerciale par courrier électronique (CPCE L34-5)",
+   "CNIL recommandation pixels de suivi 14 April 2026 and FAQ 22 July 2026",
+   "CNIL référentiel gestion commerciale (2022)",
+   "Google and Yahoo bulk-sender guidelines",
+   "Apple Mail Privacy Protection"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Pixel rules aligned with CNIL FAQ (existing contacts deadline 14 July 2026, aggregated stats from exempt pixels only); per-person click tracking reworded as GDPR processing, not a pixel rule.",
+  "open_issues": "Prospect 3-year retention confirmed via CNIL pages and secondary sources, not the PDF table; abandoned-cart email legal basis left as verify; A/B sample-size example is approximate. Note: go-to-market-sales says 'treat inactivity as refusal' for pixels, which the CNIL FAQ (Q8, Q27) does not state.",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 10,
+   "errors_found_and_fixed": 2
+  }
+ },
  "email-reading-triage": {
   "date": "2026-11-30",
   "references": [
@@ -1691,6 +1828,27 @@
   },
   "fixes": "none needed",
   "open_issues": ""
+ },
+ "events-trade-shows": {
+  "date": "2026-12-14",
+  "references": [
+   "CNIL prospection B2B/B2C",
+   "service-public F24345 (buvette temporaire)",
+   "entreprendre.service-public F32873 (ERP accessibility)",
+   "SACEM",
+   "UFI / CEIR exhibition research",
+   "Bpifrance Assurance prospection"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 1,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "",
+  "open_issues": "Show dates and venues not fixed (marked verify); 1,500-person declaration threshold stated as 'often' without primary text check; SPRE collection via SACEM not verified; stand-cost share and staffing ratios are practitioner rules of thumb without a primary source."
  },
  "explaining-concepts": {
   "date": "2026-11-30",
@@ -2163,7 +2321,12 @@
    "traceability": 2
   },
   "fixes": "None needed",
-  "open_issues": ""
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 1
+  }
  },
  "grant-proposals": {
   "date": "2026-11-30",
@@ -2374,6 +2537,31 @@
   "adversarial": {
    "date": "2026-11-30",
    "claims_checked": 6,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "influencer-affiliate-marketing": {
+  "date": "2026-12-14",
+  "references": [
+   "Bpifrance Création influenceur réglementation (June 2026)",
+   "entreprendre.service-public A18674 (décret 2025-1137)",
+   "CNIL Q&A cookies 29 Apr 2026 Q13",
+   "Conseil d'État 8 Apr 2022 n° 452668",
+   "EC Influencer Legal Hub"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "Descriptions trimmed under 1000 chars; EC Influencer Legal Hub URL corrected; unverifiable décret Légifrance ID replaced by LCEN link; gifting label rule softened to match official guidance.",
+  "open_issues": "Consolidated Légifrance text and economie.gouv.fr guide PDF unreachable (403); law facts confirmed via Bpifrance Création and service-public secondary official pages; penalty amounts for banned promotions not confirmed (marked verify current); child influencer details (loi 2020-1266) from memory; DAS2 threshold from memory (marked verify).",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 8,
    "errors_found_and_fixed": 0
   }
  },
@@ -2711,6 +2899,34 @@
   "fixes": "Ollama default context made precise (4k under 24 GiB VRAM, 32k at 24-48 GiB); added Ollama context and Gemma 4 licence links",
   "open_issues": ""
  },
+ "local-marketing": {
+  "date": "2026-12-14",
+  "references": [
+   "Google Business Profile Help and Maps UGC policy",
+   "Code de l'environnement L541-15-15/16 (Stop Pub, windscreens)",
+   "Ministère Transition écologique: Oui Pub end of experiment",
+   "CNIL prospection SMS",
+   "DGCCRF démarchage téléphonique (opt-in 11 Aug 2026)",
+   "DGCCRF avis en ligne, Code conso L111-7-2",
+   "entreprendre.service-public F24357 (enseigne)",
+   "collectivites-locales.gouv.fr TLPE"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "",
+  "open_issues": "Google 2026 review-policy tightening known from secondary sources only; TLPE rates not quoted (local deliberation); printed-paper EPR threshold not verified; reply-time and flyer response benchmarks are practitioner heuristics.",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
+ },
  "logic-analyzers": {
   "date": "2026-11-30",
   "references": [
@@ -2836,6 +3052,76 @@
   "fixes": "None needed (versions and 0.22 CLI changes verified)",
   "open_issues": "",
   "date": "2026-11-30"
+ },
+ "market-research": {
+  "date": "2026-12-14",
+  "references": [
+   "ICC/ESOMAR International Code (2025 revision)",
+   "ISO 20252:2026",
+   "INSEE / data.gouv.fr",
+   "CNIL GDPR guidance",
+   "Fitzpatrick, The Mom Test",
+   "Guest, Bunce & Johnson 2006 (Field Methods)",
+   "Groves et al., Survey Methodology"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "Description trimmed under 1024 chars.",
+  "open_issues": "Respondent minimums for Van Westendorp and conjoint are practitioner rules without a primary source; ESOMAR 2025 code content summarized from ICC/ESOMAR announcements, full text not re-read; no references/ templates (questionnaire, interview guide)."
+ },
+ "marketing-analytics": {
+  "date": "2026-12-14",
+  "references": [
+   "CNIL: mesure d'audience exemption (4 July 2025)",
+   "GA4 help: data retention, behavioural modelling thresholds, attribution",
+   "Google Meridian docs; Meta Robyn; PyMC-Marketing repos",
+   "Ehrenberg-Bass / IPA (learning)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Exemption conditions taken from the July 2025 CNIL page (13-month cookie and 25-month retention are recommendations).",
+  "open_issues": "Consent-loss range (30-60%) and LTV/CAC >= 3, payback < 12-18 months are practitioner heuristics, labelled as such; MMM data-length guidance is a rule of thumb."
+ },
+ "marketing-law-france": {
+  "date": "2026-12-14",
+  "references": [
+   "Code de la consommation L111-7-2, L112-1-1, L121-1 to L121-7, L121-20, L122-1 ff, L132-2",
+   "Code de commerce L310-3 and arrêté 27 May 2019 (soldes); entreprises.gouv.fr 2027 dates",
+   "Code de la sécurité intérieure L322-1/2",
+   "Code de l'environnement L229-68, L541-9-1",
+   "Directive (EU) 2024/825 EmpCo; Green Claims withdrawal intent (CWP 2027)",
+   "CJEU C-330/23 Aldi Süd",
+   "DSA Regulation 2022/2065 art. 25-28, 30-32, 39",
+   "DGCCRF fiches (réductions de prix, loteries, démarchage)",
+   "ARPP / JDP"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "Corrected 2027 winter soldes exception date to Mon 4 Jan per entreprises.gouv.fr.",
+  "open_issues": "Légifrance bot-blocked so article texts were checked via DGCCRF and secondary sources; L132-2 80% rate for environmental claims and loi 2024-420 online ceilings need confirmation on Légifrance; summer soldes rule from memory of arrêté 2019 (marked verify); EmpCo French transposition status as of Oct 2026 only.",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 10,
+   "errors_found_and_fixed": 0
+  }
  },
  "materials-selection": {
   "date": "2026-11-30",
@@ -3249,6 +3535,32 @@
   "fixes": "CP-SAT method names updated to current snake_case API (new_interval_var, add_no_overlap, add_cumulative, add_no_overlap_2d, only_enforce_if); default MIP gap stated per solver",
   "open_issues": "Gurobi parameter page not machine-readable; MIPGap 1e-4 from prior knowledge"
  },
+ "paid-advertising": {
+  "date": "2026-12-14",
+  "references": [
+   "Google Ads Help: consent mode, Target CPA/ROAS, budgets",
+   "Meta Business Help: learning phase, Conversions API",
+   "Microsoft Advertising: UET consent mode (May 2025)",
+   "Google support: VAC to Demand Gen upgrade",
+   "EUR-Lex Reg. 2024/900 (TTPA)",
+   "Légifrance: CSP L3323-2, Code conso L222-16-1, loi Sapin 93-122"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "Moved forex/binary-options ad ban from Code monétaire et financier to Code de la consommation L222-16-1; GeoLift repo renamed GeoLift-Legacy noted.",
+  "open_issues": "Meta learning-phase figure and LinkedIn/TikTok minimum budgets confirmed only via secondary sources (Meta help page not fetched); frequency and test-budget heuristics are practitioner rules; Google financial-services verification for France not confirmed (marked verify current); Légifrance article pages bot-blocked, cited from knowledge.",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 9,
+   "errors_found_and_fixed": 0
+  }
+ },
  "payments-integration": {
   "date": "2026-11-30",
   "references": [
@@ -3532,6 +3844,31 @@
   "fixes": "None",
   "open_issues": ""
  },
+ "pricing-strategy": {
+  "date": "2026-12-14",
+  "references": [
+   "Code de la consommation L112-1, L112-1-1, L121-1, L215-1, L215-1-1, L221-5, R212-1, R212-4",
+   "Code de commerce L441-1, L441-3, L441-10, L442-1, L442-5, L442-6",
+   "Directive 2019/2161 (Omnibus), Directive 2005/29",
+   "European Commission Digital Fairness Act proposal (11 Nov 2026)",
+   "Nagle & Müller; Ramanujam & Tacke; Marn & Rosiello HBR 1992"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "",
+  "open_issues": "Legifrance and DGCCRF pages bot-blocked (403), so article numbers confirmed via search snippets and secondary sources (L442-6 resale price, R212-4 exception), not the in-force text; L221-5 as the personalised-price disclosure locus not directly verified; freemium/trial conversion and 10-30% value-capture figures are practitioner heuristics; DFA is a proposal only.",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 0
+  }
+ },
  "processor-architecture-riscv": {
   "date": "2026-11-30",
   "references": [
@@ -3632,6 +3969,31 @@
    "date": "2026-11-30",
    "claims_checked": 8,
    "errors_found_and_fixed": 0
+  }
+ },
+ "public-relations": {
+  "date": "2026-12-14",
+  "references": [
+   "Loi 29 juillet 1881 (art. 13, 29, 32, 65)",
+   "LCEN and décret 2007-1527 (secondary commentary)",
+   "AMEC Barcelona Principles 4.0 (June 2025)",
+   "GDPR art. 33",
+   "AMF/MAR art. 17"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 1,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "Descriptions trimmed under 1000 chars; EC Influencer Legal Hub URL corrected; unverifiable décret Légifrance ID replaced by LCEN link; gifting label rule softened to match official guidance.",
+  "open_issues": "Right-of-reply deadlines and length rules from memory plus secondary commentary (Légifrance blocked); LCEN article renumbering by loi SREN noted but new article number not given; Barcelona Principles 4.0 text not read (AMEC eBook), summarized from 3.0 lineage and trade coverage.",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 1
   }
  },
  "python-engineering": {
@@ -4193,6 +4555,26 @@
    "claims_checked": 8,
    "errors_found_and_fixed": 1
   }
+ },
+ "social-media-marketing": {
+  "date": "2026-12-14",
+  "references": [
+   "Quid (ex-Rival IQ) 2026 Social Media Industry Benchmark",
+   "ECHR Sanchez v. France GC 2023",
+   "CPI L131-3 and Code civil art. 9",
+   "Platform business help centres (Meta, LinkedIn, TikTok)",
+   "Postiz and Mixpost GitHub repos"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 1,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Descriptions trimmed under 1000 chars; EC Influencer Legal Hub URL corrected; unverifiable décret Légifrance ID replaced by LCEN link; gifting label rule softened to match official guidance.",
+  "open_issues": "Facebook 2026 engagement median not stated numerically by Quid (2025 figure used); LinkedIn has no third-party benchmark; cadence starting points are practitioner judgement; French audience data per platform not quoted (pointer to Médiamétrie/DataReportal only)."
  },
  "software-architecture": {
   "date": "2026-11-30",

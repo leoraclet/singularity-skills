@@ -89,6 +89,12 @@
   "fixes": "",
   "unverifiable": "NIST IR 8547 final (Oct 2026) 'all strengths deprecated after 2030' confirmed only via secondary summaries; NIST PDF not readable"
  },
+ "customer-retention-loyalty": {
+  "claims_checked": 8,
+  "errors_found": 0,
+  "fixes": "none",
+  "unverifiable": "Ordonnance 2026-2 (5 Jan 2026) withdrawal button and 19 June 2026 date confirmed by secondary sources (HLC, Que Choisir), not by Légifrance. DFA proposal of 11 Nov 2026 confirmed on the Commission site. L215-1, L215-1-1 and L121-15 checked from memory."
+ },
  "detection-engineering": {
   "claims_checked": 7,
   "errors_found": 1,
@@ -112,6 +118,12 @@
   "errors_found": 0,
   "fixes": "none; NF C 15-100 2024 series / 31 Aug 2025 reference date / Consuel default from 1 Apr 2026 confirmed on consuel.com docs; ELV, ES1, LVD ranges, diagnostic 15 y/3 y/6 y, 100 ohm earth with 500 mA RCD consistent",
   "unverifiable": "X-cap discharge time and hipot 3 kV (paywalled IEC 62368-1; both marked approximate/verify)"
+ },
+ "email-marketing": {
+  "claims_checked": 10,
+  "errors_found": 2,
+  "fixes": "(1) The skill said abandoned-cart emails could go out as a 'service reminder' without opt-in. The CNIL pixel FAQ (Q16) says they are commercial prospecting under L34-5, not transactional, so this was removed. (2) Click tracking was described as a GDPR disclosure issue only. The FAQ (Q1) says tracking links also read the terminal (article 82 logic). Also added: deliverability exemption limited to the last-open date and not available for soft opt-in emails (Q7, Q15); no answer means refusal, wait about 6 months before asking again (Q24); withdrawal link in each footer (recommendation PDF).",
+  "unverifiable": "The recommendation PDF text was only partly extractable."
  },
  "employment-hr-france": {
   "claims_checked": 8,
@@ -155,6 +167,12 @@
   "fixes": "none; CNIL pixel recommendation (published 14 Apr 2026) and NIS2 bill status (AN 1st reading 17 Nov 2026, CMP pending) confirmed",
   "unverifiable": "Digital Omnibus GDPR Council mandate status"
  },
+ "go-to-market-sales": {
+  "claims_checked": 8,
+  "errors_found": 1,
+  "fixes": "'Treat inactivity as refusal' was correct (the CNIL recommendation PDF says the recipient's inactivity must be read as a refusal) but ambiguous: it could be read as 'inactive subscribers have refused'. Reworded to 'no answer to the consent request counts as refusal'. Added: B2B is covered, the deliverability exemption (last-open date only), and that the footer withdrawal link is a CNIL recommendation. Added that phone-canvassing consent is valid for 1 year at most (décret 2026-662, DGCCRF). Sources added to resources.md.",
+  "unverifiable": "The DGCCRF page returned 403, so the 1-year consent validity comes from DGCCRF search snippets and service-public."
+ },
  "hiring-interviewing": {
   "claims_checked": 6,
   "errors_found": 0,
@@ -178,6 +196,12 @@
   "errors_found": 0,
   "fixes": "none (IEC 60204-1 colours, NE43 3.6/21 mA, Modbus offsets, IL dropped in 61131-3 ed4, safety-chain warnings)",
   "unverifiable": "TIA Portal V21.1 and OpenPLC v3 archive dates"
+ },
+ "influencer-affiliate-marketing": {
+  "claims_checked": 8,
+  "errors_found": 0,
+  "fixes": "none. Confirmed: décret 2025-1137 of 28 Nov 2025, 1,000 EUR HT from 1 Jan 2026, same promotional objective, mandatory clauses (entreprendre.service-public A18674); joint liability, non-EU representative + EU insurer, banned/restricted list, 1y/4,500 EUR image-label penalty (Bpifrance Création); CE 8 Apr 2022 n°452668 on affiliation trackers needing consent (conseil-etat.fr).",
+  "unverifiable": "CNIL Q&A update date 29 Apr 2026 and Q13 numbering (CE commentary cites Q12 of 2021); DAS2 1,200 EUR threshold taken from memory (CGI 240)."
  },
  "intellectual-property-france": {
   "claims_checked": 6,
@@ -203,6 +227,18 @@
   "fixes": "",
   "unverifiable": ""
  },
+ "local-marketing": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "none. Confirmed: Stop Pub 5th-class contravention L541-15-15 since 1 Jan 2021, windscreen ban L541-15-16; Oui Pub ended 30 Apr 2025, not generalised, Stop Pub back everywhere (ecologie.gouv.fr, Que Choisir, La Poste); phone opt-in 11 Aug 2026; TLPE 7 m² exemption and 7-12 m² option, 1 March declaration.",
+  "unverifiable": "Google review-policy enforcement 'tightened in 2026'; L111-7-2 fine 75k/375k from memory; cerfa 14798 number."
+ },
+ "marketing-law-france": {
+  "claims_checked": 10,
+  "errors_found": 0,
+  "fixes": "none. Confirmed: winter soldes 2027 national Wed 6 Jan 8h to Tue 2 Feb and Lorraine depts Mon 4 Jan (entreprises.gouv.fr); arrêté 27 May 2019 rule; L112-1-1 30-day reference, successive reductions, perishables exception, C-330/23; L132-2 online aggravation by loi 2024-420 (CMS: 5y/750k EUR individuals, 3.75M companies); phone opt-in 11 Aug 2026, Bloctel ended, consent max 1 year (service-public, loi 2025-594); Green Claims withdrawal intent in CWP 4 Nov 2026; DFA proposal 11 Nov 2026 (commission.europa.eu).",
+  "unverifiable": "Whether L112-1-1 covers services (skill says goods; MEDEF FAQ says services too, no official confirmation); current wording of CSP L3323-4 health message ('à consommer avec modération' possibly not mandatory, Légifrance 403); DDADUE EmpCo transposition status Oct 2026."
+ },
  "mobile-app-security": {
   "claims_checked": 1,
   "errors_found": 0,
@@ -214,6 +250,12 @@
   "errors_found": 0,
   "fixes": "none; 2019/1781 IE3/IE4 75-200 kW from Jul 2023, VSD IE2 confirmed (IEA 4E, ABB)",
   "unverifiable": "-"
+ },
+ "paid-advertising": {
+  "claims_checked": 9,
+  "errors_found": 0,
+  "fixes": "none",
+  "unverifiable": "Checked from memory, not fetched: loi Evin L3323-2, L222-16-1, TTPA date, Google/Meta EU political-ad stop, Sapin 93-122, the Google 2x/30.4 pacing rule, and the Meta, Google and TikTok thresholds. The UET 5 May 2025 date was confirmed by a web search (vendor pages and a Microsoft blog)."
  },
  "pentest-methodology": {
   "claims_checked": 6,
@@ -245,6 +287,12 @@
   "fixes": "none (formulas, EU 2019/1782, DoE Level VI, mains-primary warning present)",
   "unverifiable": "-"
  },
+ "pricing-strategy": {
+  "claims_checked": 8,
+  "errors_found": 0,
+  "fixes": "none. Checked L112-1-1 (30-day, successive, perishables; 'new products' matches DGCCRF guidance, marked verify), L441-10 payment terms 60 days/45 days EOM, 3x legal rate, 40 EUR; L215-1-1 three-click cancellation 1 June 2023; R212-1 3° / R212-4; L442-5/L442-6; DFA proposal 11 Nov 2026 confirmed.",
+  "unverifiable": "Légifrance and DGCCRF pages returned 403; code articles checked against secondary sources and memory."
+ },
  "product-compliance-eu": {
   "claims_checked": 7,
   "errors_found": 0,
@@ -256,6 +304,12 @@
   "errors_found": 0,
   "fixes": "none; verified dispense €60k/€100k and CE 19 Oct 2026 n°513188, EU thresholds 2026-27, décret 2025-1383 (avance repayment R2191-11), retenue 3% PME (décret 2024-1251), payment delays/intérêts moratoires, référé timings.",
   "unverifiable": "none material"
+ },
+ "public-relations": {
+  "claims_checked": 8,
+  "errors_found": 1,
+  "fixes": "'dark web page' (which suggests Tor) changed to 'hidden (\"dark site\") web page'. The loi 1881 delays and fines (art. 13, 32, 65), the LCEN right of reply and GDPR art. 33 72 h were consistent with my knowledge but not fetched.",
+  "unverifiable": "Barcelona Principles 4.0 June 2025 date not fetched."
  },
  "real-estate-housing-france": {
   "claims_checked": 7,

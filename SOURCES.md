@@ -312,6 +312,16 @@ Every description gained French trigger terms (`Mots-clés FR`), written origina
 | Business, career, research | CNIL (marketing, HR), entreprendre.service-public, ANR, EIC, Horizon Europe annexes, Harvard PON, Product Talk |
 | Personal France | service-public.gouv.fr, interieur.gouv.fr, ANTS, vie-publique.fr, cybermalveillance.gouv.fr |
 
+## Marketing (Dec 2026)
+
+16 skills; facts from primary sources, text original. Red-teamed: 9 law-heavy skills.
+
+| Area | Primary sources |
+|---|---|
+| Law and regulators | Code de la consommation and Code de commerce (Légifrance, via service-public / entreprendre.service-public where blocked), DGCCRF, CNIL (pixel recommendation and FAQ 2026, audience-measurement exemption), ARPP, EUR-Lex (EmpCo 2024/825, DSA, Omnibus), décret 2025-1137 (influence) |
+| Platforms | Google Ads / Analytics help, Meta Business Help, LinkedIn Marketing Solutions, Microsoft Advertising, TikTok for Business |
+| Professional bodies and research | ICC/ESOMAR Code 2025, ISO 20252:2026, AMEC Barcelona Principles 4.0, Baymard Institute, Ehrenberg-Bass, IPA |
+
 ## Evaluated and rejected
 
 | Source | Reason |

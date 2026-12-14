@@ -156,6 +156,10 @@ check the current amounts. Consumer-side view and dispute letters: `citizen-righ
 | Marketplace listing without GPSR data | Fill manufacturer and responsible person fields |
 | Plugin sprawl on WooCommerce/PrestaShop | Audit modules yearly; remove unused |
 
+Setting prices, tiers, promotions and price increases (beyond display rules): `pricing-strategy`.
+Checkout, cart abandonment and A/B testing: `conversion-optimization`; shopping and Performance Max campaigns: `paid-advertising`.
+Price reduction, soldes and contest rules: `marketing-law-france`; cancellation and withdrawal button, loyalty and referral: `customer-retention-loyalty`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

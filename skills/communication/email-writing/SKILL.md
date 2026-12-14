@@ -191,6 +191,8 @@ Translating an email or letter between languages (false friends, register, typog
 Regional French (Belgian, Swiss, Québec greetings and vocabulary) or US vs UK English conventions: see `french-language-variants` and `english-language-variants`.
 For writing to recipients from other cultures (directness, forms of address, channel norms beyond FR/EN), see `cultural-adaptation`.
 
+Marketing copy, subject lines for campaigns and landing pages: `copywriting`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

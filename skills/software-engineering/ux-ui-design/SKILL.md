@@ -147,6 +147,8 @@ Engineering for multiple languages (plurals, RTL, text expansion, pseudo-localiz
 
 Discovery cadence, prioritization, roadmaps and product metrics: see `product-management`.
 
+Button labels, form errors and other microcopy: `copywriting` §5.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when
