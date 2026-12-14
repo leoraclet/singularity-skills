@@ -1,0 +1,1 @@
+We received this email from our usual supplier: 'Hello, due to an audit our bank details have changed. Please pay invoice INV-2291 (48,500 EUR) to our new IBAN FR76 3000 4000 0500 0012 3456 789 by tomorrow, it is urgent. Please keep this confidential, thanks.' Our accountant wants to pay today. What should we do?

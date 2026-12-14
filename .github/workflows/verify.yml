@@ -1,0 +1,22 @@
+name: verify
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"   # weekly link check
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: L0 structure
+        run: python3 tools/skills.py validate && python3 tools/skills.py test
+      - name: L2 triggering (EN/FR)
+        run: python3 tools/verify.py test && python3 tools/verify.py triggers
+      - name: L1 links (weekly)
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/verify.py links

@@ -1,0 +1,1 @@
+J'ai acheté un aspirateur en ligne il y a 5 mois, il est tombé en panne. Le vendeur refuse de s'en occuper : il dit que le délai de rétractation de 14 jours est dépassé et me renvoie vers le fabricant. Que faire ?

@@ -1,0 +1,523 @@
+# holdout — written independently; never tune descriptions against this file (see REVIEW.md L2)
+Should I ask the user before deleting those old migration files or just go ahead?	asking-clarifying-questions	en
+La demande du client est floue, je pose quelles questions avant de me lancer dans le développement ?	asking-clarifying-questions	fr
+How often should I pause and show my progress so we don't build the wrong thing?	collaborative-checkpoints	en
+À quel rythme faire un point d'étape avec l'utilisateur pour éviter de partir dans la mauvaise direction ?	collaborative-checkpoints	fr
+My replies are way too long and padded, how do I make them tighter without losing facts?	concise-communication	en
+Mes réponses sont trop bavardes, comment les raccourcir sans perdre l'information utile ?	concise-communication	fr
+Agent keeps reading giant files and burning tokens on a huge monorepo, how to avoid that?	context-efficiency	en
+Mon agent lit trop de fichiers et ça coûte cher en tokens sur ce gros dépôt, comment limiter ?	context-efficiency	fr
+I need to lay out options with pros and cons so my boss can pick one quickly	decision-briefs	en
+Comment présenter trois solutions avec avantages et risques pour que mon patron puisse trancher vite ?	decision-briefs	fr
+Which MCP server should I plug into my coding agent and is it safe to install?	mcp-servers	en
+Je veux brancher un serveur MCP à mon agent, comment le configurer sans risque de sécurité ?	mcp-servers	fr
+User writes in Spanish but your instructions are English, which language do I reply in?	multilingual-interaction	en
+L'utilisateur écrit en allemand mais mes consignes sont en anglais, je réponds dans quelle langue ?	multilingual-interaction	fr
+My script hangs forever waiting for a y/n prompt when the agent runs it	shell-for-agents	en
+Ma commande reste bloquée à attendre une confirmation quand l'agent la lance, et la sortie inonde tout	shell-for-agents	fr
+I want to write a new reusable instruction file for agents and test that it actually changes behavior	skill-authoring	en
+Je veux écrire une nouvelle consigne réutilisable pour agents et vérifier qu'elle change vraiment leur comportement	skill-authoring	fr
+I have an idea but want to see a few different approaches before committing to one	solution-exploration	en
+J'ai une idée mais j'aimerais comparer plusieurs pistes différentes avant de m'engager sur une seule	solution-exploration	fr
+Not sure the function arg still exists in the latest version of this library, how do I check?	source-driven-development	en
+Je ne suis pas sûr que ce paramètre existe encore dans la dernière version de la lib, comment vérifier ?	source-driven-development	fr
+This is a tricky high-stakes decision and my first guess keeps failing, how do I think it through?	structured-reasoning	en
+Mon premier raisonnement ne marche pas sur ce problème coûteux, comment structurer ma réflexion étape par étape ?	structured-reasoning	fr
+When is it worth spinning off helper agents for parallel work versus doing it myself?	subagent-orchestration	en
+Quand vaut-il le coup de lancer plusieurs sous-agents en parallèle plutôt que tout faire moi-même ?	subagent-orchestration	fr
+Big multi-step request with lots of requirements, how do I break it down and not forget anything?	task-planning	en
+Grosse demande avec plein d'exigences, comment la découper en étapes sans rien oublier ?	task-planning	fr
+Should I pull in a new npm package for this or is there a simpler way with what we have?	tool-selection	en
+Est-ce que j'ajoute une nouvelle dépendance pour ça ou y a-t-il plus simple avec ce qu'on a déjà ?	tool-selection	fr
+Before I tell the user it's fixed, what evidence do I need to show?	verification-before-completion	en
+Avant de dire que c'est terminé, quelles preuves dois-je vérifier pour ne pas annoncer un faux succès ?	verification-before-completion	fr
+What can I deduct and when is my TVA return due for my small SARL?	accounting-tax-france	en
+Je dois faire ma déclaration de TVA pour ma petite SARL, quelles charges je peux déduire ?	accounting-tax-france	fr
+How do we set up a loi 1901 nonprofit, statutes, board and the AG minutes?	association-france	en
+Comment créer notre association loi 1901, rédiger les statuts et organiser la première assemblée générale ?	association-france	fr
+I want to start a business but have no idea if anyone would pay for it	business-strategy-planning	en
+J'ai une idée de boîte mais je ne sais pas si des clients seraient prêts à payer, par où commencer ?	business-strategy-planning	fr
+SAS or SARL for two founders, and what are the steps to register at the greffe?	company-creation-france	en
+SAS ou SARL pour deux associés, et quelles démarches pour immatriculer la société ?	company-creation-france	fr
+We have a small budget, which channel should we focus on to get our first leads online?	digital-marketing	en
+On a peu de budget, sur quel canal se concentrer pour avoir nos premiers clients en ligne ?	digital-marketing	fr
+Opening an online shop in France, what legal mentions and return rights must I show?	e-commerce-store	en
+Je lance ma boutique en ligne, quelles mentions légales et quel droit de rétractation dois-je prévoir ?	e-commerce-store	fr
+My employee wants to leave by mutual agreement, what's the procedure and the notice period?	employment-hr-france	en
+Un salarié veut partir d'un commun accord, quelle procédure et quel préavis pour une rupture conventionnelle ?	employment-hr-france	fr
+Need a 12-month cash forecast and break-even for my startup, how to build it?	financial-planning-analysis	en
+Il me faut un plan de trésorerie sur 12 mois et un seuil de rentabilité pour ma startup, comment faire ?	financial-planning-analysis	fr
+I'm a freelancer in France, micro or société, and how much will URSSAF take?	freelancing-france	en
+Je me lance en freelance, micro-entreprise ou société, et combien l'URSSAF va me prélever ?	freelancing-france	fr
+Looking for non-dilutive money, are there Bpifrance loans or the JEI status for a small deep-tech team?	fundraising-france	en
+On cherche des financements sans dilution, quelles aides Bpifrance ou statut JEI pour une petite équipe tech ?	fundraising-france	fr
+How do I find our ideal customer and build a first outbound sales pipeline?	go-to-market-sales	en
+Comment définir notre client idéal et monter un premier pipeline de prospection commerciale ?	go-to-market-sales	fr
+What questions should I ask a candidate for a senior dev role and how do I score them?	hiring-interviewing	en
+Quelles questions poser à un candidat développeur senior en entretien et comment le noter objectivement ?	hiring-interviewing	fr
+My team member keeps missing deadlines, how do I give feedback and handle it as a new manager?	management-leadership	en
+Un collaborateur rate ses échéances, comment lui faire un retour et gérer ça en tant que nouveau manager ?	management-leadership	fr
+Supplier wants a 10 percent hike and I have leverage issues, how do I prepare the talk?	negotiation	en
+Mon fournisseur veut augmenter ses prix de 10 pour cent, comment préparer la discussion pour obtenir mieux ?	negotiation	fr
+We keep running out of stock on key parts, how do I plan reorder points and safety stock?	operations-supply-chain	en
+On tombe tout le temps en rupture sur des composants clés, comment calculer stock de sécurité et point de commande ?	operations-supply-chain	fr
+Help me structure a 10 slide pitch so the story makes sense to investors	presentations-slides	en
+Aide-moi à structurer un diaporama de dix diapos pour que l'histoire tienne la route devant des investisseurs	presentations-slides	fr
+How do I decide which features to build first and know customers actually want them?	product-management	en
+Comment prioriser les fonctionnalités à développer et vérifier que les utilisateurs en ont vraiment besoin ?	product-management	fr
+Project is slipping, scope keeps growing and nobody owns the risks, what do I do?	project-management	en
+Mon projet dérape, le périmètre gonfle et personne ne suit les risques, comment reprendre la main ?	project-management	fr
+How do I answer a French public tender, what documents go in the DC1 and the memoire technique?	public-procurement-france	en
+Je veux répondre à un appel d'offres public, quels documents fournir et comment rédiger le mémoire technique ?	public-procurement-france	fr
+My Excel budget gives wrong totals and nobody can follow the formulas, how to structure it?	spreadsheets-modeling	en
+Mon tableur de budget donne des totaux faux et personne ne comprend les formules, comment le structurer ?	spreadsheets-modeling	fr
+Bias current in my op-amp circuit drifts with temperature, how to size transistors from the gm/Id approach?	analog-ic-design	en
+Je dimensionne un ampli en CMOS avec la méthode gm/Id, comment choisir les largeurs de transistors ?	analog-ic-design	fr
+Going from synthesized netlist to GDS, what checks before tapeout, DRC LVS and signoff?	asic-implementation	en
+Entre la netlist et le GDS avant le tapeout, quelles vérifications faire, DRC, LVS et signoff ?	asic-implementation	fr
+My signal crosses between two clocks and the FPGA glitches randomly, how to synchronize it?	cdc-reset-design	en
+Mon signal passe d'une horloge à une autre et le FPGA plante de façon aléatoire, comment le synchroniser ?	cdc-reset-design	fr
+How do I know my testbench is thorough enough, coverage and a verification plan for my block?	design-verification	en
+Comment savoir si mon banc de test est assez complet, couverture et plan de vérification pour mon bloc ?	design-verification	fr
+I want to prove my FIFO never overflows using assertions rather than simulation	formal-verification	en
+Je veux prouver que ma FIFO ne déborde jamais avec des assertions plutôt qu'en simulation	formal-verification	fr
+Vivado build fails timing and I need to script the flow and program the board	fpga-development	en
+Mon build Vivado échoue en timing et je veux scripter le flux puis programmer la carte	fpga-development	fr
+Turning my C++ loop into hardware on the FPGA, why is the pipeline not achieving II of 1?	high-level-synthesis	en
+Je transforme ma boucle C++ en matériel sur FPGA, pourquoi mon pipeline n'atteint pas un intervalle de 1 ?	high-level-synthesis	fr
+Need to cut standby power in my chip with clock gating and power domains	low-power-ic-design	en
+Je dois réduire la consommation au repos de ma puce avec du clock gating et des domaines d'alimentation	low-power-ic-design	fr
+Designing my own CPU core, which instruction set extensions do I pick and how do I verify it?	processor-architecture-riscv	en
+Je conçois mon propre cœur de processeur ouvert, quelles extensions d'instructions choisir et comment le vérifier ?	processor-architecture-riscv	fr
+How do I write the clock constraints file so setup violations are real, not bogus?	static-timing-sdc	en
+Comment écrire mes contraintes d'horloge pour que les violations de setup soient réelles et pas des faux positifs ?	static-timing-sdc	fr
+My Verilog sims fine but synthesis makes latches and mismatches, how to write clean RTL?	systemverilog-rtl	en
+Mon Verilog simule bien mais la synthèse crée des latchs et un comportement différent, comment écrire du RTL propre ?	systemverilog-rtl	fr
+How do I reply to a client who asked for a quote for 50 units, with a clear price offer?	business-inquiries-quotes	en
+Un client me demande un devis pour cinquante pièces, comment lui répondre avec une offre claire ?	business-inquiries-quotes	fr
+I'm applying for a job, how should I phrase my cover email and the follow up after the interview?	career-correspondence	en
+Je candidate à un poste, comment rédiger mon mail de motivation et la relance après l'entretien ?	career-correspondence	fr
+I want to message someone senior I've never met to ask for advice without being annoying	cold-outreach-networking	en
+Je veux écrire à quelqu'un de très haut placé que je ne connais pas pour lui demander conseil sans être lourd	cold-outreach-networking	fr
+Airline lost my bag and ignores me, how to write a formal complaint that holds up later?	complaints-claims-correspondence	en
+La compagnie a perdu mon bagage et ne répond pas, comment rédiger une réclamation solide pour la suite ?	complaints-claims-correspondence	fr
+Our ad slogan works in France but flops in Japan, how do I adapt the message to that market?	cultural-adaptation	en
+Notre slogan marche en France mais fait un flop au Japon, comment adapter le message à ce marché ?	cultural-adaptation	fr
+My inbox is a mess with 4000 unread, how do I sort it and not miss deadlines?	email-reading-triage	en
+Ma boîte mail est un chantier avec 4000 non lus, comment trier sans rater les échéances ?	email-reading-triage	fr
+Can I script my mailbox to filter and draft replies with an API without sending by mistake?	email-tools-automation	en
+Puis-je automatiser ma messagerie avec des filtres et des brouillons via script sans envoyer par erreur ?	email-tools-automation	fr
+Need a good subject line and opening so my boss actually reads my email	email-writing	en
+Il me faut un bon objet et une bonne première phrase pour que mon chef lise vraiment mon mail	email-writing	fr
+Do I write colour or color, and what about dates and quotation marks for a UK audience?	english-language-variants	en
+J'écris pour des Britanniques, je mets color ou colour, et quel format de date j'utilise ?	english-language-variants	fr
+Translating a contract from French to English and unsure about false friends like actuellement	fr-en-translation	en
+Je traduis un texte de l'anglais vers le français et je me méfie des faux amis et des tournures calquées	fr-en-translation	fr
+Is this expression ok in Quebec French or will it sound weird, vs France or Belgium?	french-language-variants	en
+Cette expression passe-t-elle au Québec ou ça sonnera bizarre par rapport à la France ou la Belgique ?	french-language-variants	fr
+Writing a thank-you note to my aunt and a message of condolence to a friend	personal-letters-emails	en
+Je dois écrire une lettre de remerciement à ma tante et un mot de condoléances à une amie	personal-letters-emails	fr
+We need our app manual translated into six languages, how do I organise the workflow and QA?	translation-localization	en
+On doit faire traduire la notice de notre appli en six langues, comment organiser le travail et la relecture ?	translation-localization	fr
+Can I automate generating Gerber and BOM output jobs from my board in Altium?	altium-designer	en
+Comment automatiser la sortie des Gerber et de la nomenclature depuis Altium avec des jobs de sortie ?	altium-designer	fr
+Need to amplify a tiny sensor signal with low noise, how to choose the amp and gain?	analog-circuit-design	en
+Je dois amplifier un petit signal de capteur avec peu de bruit, comment choisir l'ampli et le gain ?	analog-circuit-design	fr
+CAN bus module for a car, how to deal with load dump and cold crank on the supply?	automotive-electronics	en
+Mon module pour voiture plante au démarrage à froid et lors des pics de tension de la batterie, que faire ?	automotive-electronics	fr
+Designing a lithium pack with BMS for an e-bike, how do I size cells and protections?	battery-systems	en
+Je monte une batterie lithium avec BMS pour un vélo électrique, comment dimensionner les cellules et protections ?	battery-systems	fr
+Datasheet says 3A but is that really usable in my case, which table do I trust?	datasheet-component-selection	en
+La fiche technique annonce 3 A mais est-ce réaliste dans mon cas, à quel tableau faire confiance ?	datasheet-component-selection	fr
+Interfacing a 1.8V sensor to a 3.3V chip, level shifting and pull-ups	digital-logic-design	en
+J'interface un capteur en 1,8 V avec un microcontrôleur en 3,3 V, comment gérer les niveaux logiques ?	digital-logic-design	fr
+Is it safe to open a mains device on my bench and what isolation do I need?	electrical-safety	en
+Est-ce dangereux d'ouvrir un appareil sur secteur sur mon établi et quelle protection prévoir ?	electrical-safety	fr
+Our product failed radiated emissions at the test lab, how do we fix it quickly?	emc-compliance	en
+Notre produit a échoué aux émissions rayonnées au labo, comment corriger rapidement ?	emc-compliance	fr
+We need to claim a safety integrity level for a machine safety function, what is the process?	functional-safety	en
+On doit justifier un niveau d'intégrité de sécurité pour la fonction d'arrêt d'une machine, quelle démarche ?	functional-safety	fr
+My new board doesn't boot and I don't know where to start probing	hardware-debugging	en
+Ma nouvelle carte ne démarre pas et je ne sais pas par où commencer les mesures	hardware-debugging	fr
+From breadboard prototype to a first batch of 500 units, what stages and risks should I plan?	hardware-product-development	en
+Du proto sur breadboard à une première série de 500 unités, quelles étapes et risques prévoir ?	hardware-product-development	fr
+My PLC ladder logic for the conveyor starts the motor unexpectedly, how to structure it?	industrial-automation-plc	en
+Mon programme d'automate pour le convoyeur démarre le moteur de façon inattendue, comment le structurer ?	industrial-automation-plc	fr
+How do I do the footprint libraries and run DRC and export Gerbers from KiCad?	kicad	en
+Comment gérer mes empreintes et lancer le contrôle des règles puis exporter les Gerber sous KiCad ?	kicad	fr
+I captured SPI traffic but the decoded bytes look wrong, how do I set sampling right?	logic-analyzers	en
+J'ai capturé du SPI mais les octets décodés sont faux, comment régler l'échantillonnage correctement ?	logic-analyzers	fr
+How do I run a transient simulation of my buck converter and plot the ripple	ltspice	en
+Comment lancer une simulation transitoire de mon convertisseur abaisseur et tracer l'ondulation de sortie ?	ltspice	fr
+My brushless motor stutters at low speed, how do I set up field oriented control?	motor-control-drives	en
+Mon moteur brushless saccade à basse vitesse, comment mettre en place la commande vectorielle ?	motor-control-drives	fr
+Where should I put the ground plane and route a noisy switching node on a 4 layer board	pcb-layout	en
+Où placer le plan de masse et comment router le nœud de commutation bruyant sur une carte quatre couches ?	pcb-layout	fr
+Preparing files to send my board to a fab with assembly, what do they need from me?	pcb-manufacturing-assembly	en
+Je prépare l'envoi de ma carte chez un fabricant avec montage, que me faut-il leur fournir ?	pcb-manufacturing-assembly	fr
+Need a 12V to 3.3V regulator at 2A, buck or LDO, and which inductor?	power-supply-design	en
+Il me faut du 12 V vers 3,3 V à 2 A, abaisseur ou LDO, et quelle inductance choisir ?	power-supply-design	fr
+How do I estimate how long this device will last in the field and what could fail first?	reliability-fmea	en
+Comment estimer la durée de vie de cet appareil sur le terrain et ce qui risque de tomber en panne en premier ?	reliability-fmea	fr
+Matching a 2.4GHz antenna and checking the link budget, where do I begin?	rf-design	en
+Je dois adapter une antenne 2,4 GHz et vérifier le bilan de liaison, par où commencer ?	rf-design	fr
+Before I order the boards, what should I check on the schematic for classic mistakes?	schematic-review	en
+Avant de commander les cartes, que dois-je vérifier sur le schéma pour éviter les erreurs classiques ?	schematic-review	fr
+Picking a temperature sensor and ADC for a thermocouple measurement with good accuracy	sensors-instrumentation	en
+Quel capteur et quel convertisseur choisir pour une mesure de température par thermocouple précise ?	sensors-instrumentation	fr
+DDR traces and a 5 Gbps link, how do I handle impedance, length matching and reflections?	signal-integrity	en
+Pistes DDR et liaison rapide, comment gérer impédance, égalisation de longueurs et réflexions ?	signal-integrity	fr
+I need to filter noise from my accelerometer data and pick a sample rate without aliasing	signal-processing	en
+Je dois filtrer le bruit de mon accéléromètre et choisir une fréquence d'échantillonnage sans repliement	signal-processing	fr
+Want to listen to airplane signals with an RTL dongle, how do I set it up legally?	software-defined-radio	en
+Je veux écouter les avions avec une clé RTL, comment la configurer en restant dans la légalité ?	software-defined-radio	fr
+Planning rooftop panels for my house, how do I size inverter, strings and cabling?	solar-energy-systems	en
+Je veux mettre des panneaux sur mon toit, comment dimensionner l'onduleur, les strings et les câbles ?	solar-energy-systems	fr
+My regulator gets very hot, how do I compute the heat sink and temperature rise?	thermal-management	en
+Mon régulateur chauffe énormément, comment calculer le dissipateur et l'élévation de température ?	thermal-management	fr
+My Uno sketch freezes after a few minutes and the String stuff eats memory	arduino-development	en
+Mon sketch sur Uno se fige au bout de quelques minutes et la mémoire semble saturée	arduino-development	fr
+How do I safely update device firmware over the air without bricking it on power loss?	bootloaders-ota	en
+Comment mettre à jour le firmware à distance sans briquer l'appareil en cas de coupure de courant ?	bootloaders-ota	fr
+Running a small neural net on a Cortex-M4 with 256KB RAM, how do I squeeze it?	edge-ai-tinyml	en
+Je veux faire tourner un petit réseau de neurones sur un Cortex-M4 avec peu de RAM, comment le compresser ?	edge-ai-tinyml	fr
+Shared variable gets corrupted between interrupt and main loop on my microcontroller	embedded-c-firmware	en
+Une variable partagée est corrompue entre l'interruption et la boucle principale de mon microcontrôleur	embedded-c-firmware	fr
+Building a custom Linux image for my board with a device tree and U-Boot	embedded-linux	en
+Je construis une image Linux sur mesure pour ma carte avec arbre de périphériques et U-Boot	embedded-linux	fr
+I2C sensor returns 0xFF and nothing responds, how do I debug the bus?	embedded-protocols	en
+Mon capteur I2C renvoie toujours 0xFF et rien ne répond, comment déboguer le bus ?	embedded-protocols	fr
+How do I use the borrow checker with no_std on a Cortex-M chip and handle interrupts?	embedded-rust	en
+Comment utiliser Rust sans la bibliothèque standard sur un Cortex-M et gérer les interruptions proprement ?	embedded-rust	fr
+ESP32 keeps rebooting with a brownout message when WiFi starts, what's going on?	esp32-development	en
+Mon ESP32 redémarre en boucle avec un message de brownout quand le WiFi démarre, qu'est-ce qui se passe ?	esp32-development	fr
+How can I unit test my state machine code on my laptop without the hardware?	firmware-testing	en
+Comment tester mon code de machine à états sur mon PC sans avoir la carte électronique ?	firmware-testing	fr
+Want my lights and sensors to talk to each other at home with MQTT and Zigbee	home-automation	en
+Je veux que mes lampes et capteurs communiquent à la maison avec MQTT et Zigbee	home-automation	fr
+Choosing between LoRa, NB-IoT and WiFi for sensors spread over a farm	iot-connectivity	en
+Choisir entre LoRa, NB-IoT et WiFi pour des capteurs répartis dans une exploitation agricole	iot-connectivity	fr
+Writing a kernel module and my driver oops on probe, how to debug it?	linux-kernel-development	en
+J'écris un module noyau et mon pilote plante au probe avec un oops, comment le déboguer ?	linux-kernel-development	fr
+My coin cell sensor only lasts two weeks, how to get to a year of battery life?	low-power-embedded	en
+Mon capteur sur pile bouton tient deux semaines, comment atteindre un an d'autonomie ?	low-power-embedded	fr
+My debugger can't connect to the chip and the board is dead after flashing	mcu-bringup-debug	en
+Mon debugger n'arrive plus à se connecter à la puce et la carte est morte après le flash	mcu-bringup-debug	fr
+Setting up an ini file for several boards and libraries in the VS Code build system	platformio	en
+Je configure un fichier de projet pour plusieurs cartes et bibliothèques dans VS Code, comment faire ?	platformio	fr
+Pi won't boot from SD card and I want to run a service on startup with GPIO	raspberry-pi-sbc	en
+Mon Raspberry ne démarre plus depuis la carte SD et je veux lancer un service au démarrage avec les GPIO	raspberry-pi-sbc	fr
+Two tasks fight over a mutex and my device deadlocks, how to design priorities?	rtos-concurrency	en
+Deux tâches se bloquent sur un mutex et mon appareil se fige, comment organiser les priorités ?	rtos-concurrency	fr
+I see garbage characters on the serial monitor, how do I set baud rate and log output?	serial-terminals	en
+J'ai des caractères bizarres sur le moniteur série, comment régler la vitesse et enregistrer les logs ?	serial-terminals	fr
+CubeMX generated code got overwritten and I need to set the clock tree and DMA	stm32cube-tools	en
+Le code généré par CubeMX a été écrasé et je dois configurer l'arbre d'horloge et le DMA	stm32cube-tools	fr
+How do I make sure my backups actually restore and how long would recovery take?	backup-disaster-recovery	en
+Comment être sûr que mes sauvegardes se restaurent vraiment et combien de temps prendrait la reprise ?	backup-disaster-recovery	fr
+Our pipeline takes 40 minutes and flaky tests keep failing the build, how to speed it up?	ci-cd-pipelines	en
+Notre pipeline dure quarante minutes et des tests instables font échouer le build, comment l'accélérer ?	ci-cd-pipelines	fr
+Our cloud bill doubled this month and I need to cut cost without hurting reliability	cloud-architecture-finops	en
+Notre facture cloud a doublé ce mois-ci, comment réduire les coûts sans casser la fiabilité ?	cloud-architecture-finops	fr
+My pod keeps getting OOMKilled and the Docker image is huge, what should I fix?	containers-kubernetes	en
+Mon pod est tué pour manque de mémoire et mon image Docker est énorme, que corriger ?	containers-kubernetes	fr
+How do I manage my servers' setup in code with remote state so teams don't clash?	infrastructure-as-code	en
+Comment décrire mon infrastructure en code avec un état partagé pour que l'équipe ne se marche pas dessus ?	infrastructure-as-code	fr
+Server load is high and everything is slow, where do I look first on this Linux box?	linux-troubleshooting	en
+Le serveur est très chargé et tout est lent, je regarde quoi en premier sur cette machine Linux ?	linux-troubleshooting	fr
+Website loads for me but not for some users, how do I trace DNS, TLS and connection problems?	network-debugging	en
+Le site s'ouvre chez moi mais pas pour certains utilisateurs, comment tracer les soucis de DNS ou de TLS ?	network-debugging	fr
+Planning VLANs, subnets and routing for a small office with a firewall	network-engineering	en
+Je planifie des VLAN, des sous-réseaux et le routage pour un petit bureau avec un pare-feu	network-engineering	fr
+Alerts fire all night but nobody can tell what broke, how to design monitoring and on-call?	observability-incident-response	en
+Les alertes sonnent toute la nuit mais personne ne sait ce qui casse, comment organiser supervision et astreinte ?	observability-incident-response	fr
+Run a Windows guest on my Linux laptop with good speed, which hypervisor settings?	virtual-machines	en
+Je veux faire tourner une machine Windows invitée sur mon portable Linux avec de bonnes perfs, quels réglages ?	virtual-machines	fr
+Getting 502 errors from nginx in front of my app and need HTTPS with automatic certificates	web-servers-reverse-proxy	en
+J'ai des erreurs 502 avec nginx devant mon appli et je veux du HTTPS avec certificats automatiques	web-servers-reverse-proxy	fr
+Script to clean up user accounts across Windows machines in PowerShell	windows-powershell	en
+Un script pour nettoyer les comptes utilisateurs sur plusieurs postes Windows en PowerShell	windows-powershell	fr
+Reading a packet capture to find why the TCP connection resets	wireshark	en
+J'ouvre une capture réseau pour comprendre pourquoi la connexion TCP est réinitialisée	wireshark	fr
+I need to renew my national ID card and don't know which form or where to go	administrative-procedures-france	en
+Je dois renouveler ma carte d'identité et je ne sais pas quel dossier ni quelle mairie contacter	administrative-procedures-france	fr
+Does our chatbot count as high-risk under the new European AI regulation?	ai-act-compliance	en
+Notre chatbot est-il considéré à haut risque selon le nouveau règlement européen sur l'IA ?	ai-act-compliance	fr
+My landlord refuses to return the deposit and I want to know my rights	citizen-rights-france	en
+Mon propriétaire refuse de me rendre ma caution, quels sont mes droits et mes recours ?	citizen-rights-france	fr
+Is this freelance contract clause on penalties and termination valid, and how do I draft it?	contracts-france	en
+Cette clause de pénalités et de résiliation dans mon contrat est-elle valable, et comment la rédiger ?	contracts-france	fr
+Do I need a cookie banner and a record of processing for my small website?	gdpr-compliance	en
+Ai-je besoin d'un bandeau cookies et d'un registre des traitements pour mon petit site ?	gdpr-compliance	fr
+Should I register a trademark or a patent for my invention and how much does it cost?	intellectual-property-france	en
+Dois-je déposer une marque ou un brevet pour mon invention et combien ça coûte ?	intellectual-property-france	fr
+Where do I find the exact article of law and the case ruling on this issue?	legal-research-france	en
+Où trouver l'article de loi exact et la jurisprudence sur cette question juridique ?	legal-research-france	fr
+Can I sell my connected gadget in Europe, what marking and directives apply?	product-compliance-eu	en
+Puis-je vendre mon objet connecté en Europe, quel marquage et quelles directives s'appliquent ?	product-compliance-eu	fr
+My printed part warps at the corners and the first layer won't stick	3d-printing	en
+Ma pièce imprimée se décolle aux coins et la première couche n'accroche pas	3d-printing	fr
+Turn an object into a digital model by taking lots of photos or using a handheld scanner	3d-scanning-photogrammetry	en
+Je veux numériser un objet en 3D en prenant plein de photos ou avec un scanner à main	3d-scanning-photogrammetry	fr
+How do I set up layers, dimension styles and plot a drawing to scale in AutoCAD?	autocad	en
+Comment régler les calques, les styles de cotation et imprimer à l'échelle dans AutoCAD ?	autocad	fr
+My CAD sketch breaks whenever I change one dimension, how to build a robust parametric model?	cad-modeling	en
+Mon croquis casse dès que je change une cote, comment faire un modèle paramétrique solide ?	cad-modeling	fr
+Simulating airflow through a duct and the residuals won't converge	cfd-simulation	en
+Je simule l'écoulement d'air dans un conduit et les résidus ne convergent pas	cfd-simulation	fr
+Will this bracket be cheap to machine or mold, how do I tweak the shape for production?	design-for-manufacturing	en
+Cette pièce sera-t-elle facile à usiner ou à mouler, comment adapter la forme pour la production ?	design-for-manufacturing	fr
+Building a quadcopter, which motors, props and flight controller settings for stable flight?	drones-uav	en
+Je monte un quadricoptère, quels moteurs, hélices et réglages du contrôleur de vol pour voler stable ?	drones-uav	fr
+Stress analysis shows crazy values at a corner, is my mesh wrong?	fea-simulation	en
+Mon calcul de contraintes donne des valeurs folles dans un angle, mon maillage est-il mauvais ?	fea-simulation	fr
+Sketch constraints and the part design workbench keep failing in my open source CAD, topological naming issue	freecad	en
+Mon esquisse perd ses références quand je modifie le modèle dans ce logiciel de CAO libre, que faire ?	freecad	fr
+How do I do a timeline-based parametric model and a joint assembly in Fusion?	fusion-360	en
+Comment faire une conception paramétrique avec historique et un assemblage avec liaisons dans Fusion ?	fusion-360	fr
+I want to cut a box from plywood on a laser cutter with finger joints	laser-cutting-cnc	en
+Je veux découper une boîte en contreplaqué à la découpeuse laser avec des assemblages à tenons	laser-cutting-cnc	fr
+Aluminium or steel or plastic for a lightweight bracket exposed to weather?	materials-selection	en
+Aluminium, acier ou plastique pour un support léger exposé aux intempéries ?	materials-selection	fr
+How do I size a shaft, bolts and a press fit for this gearbox?	mechanical-design	en
+Comment dimensionner un arbre, des boulons et un ajustement serré pour ce réducteur ?	mechanical-design	fr
+Writing code to generate a parametric enclosure with variables and modules	openscad	en
+J'écris du code pour générer un boîtier paramétrique avec des variables et des modules	openscad	fr
+Building a robot arm with servos, how do I think about the actuators and structure?	robotics-mechatronics	en
+Je construis un bras robotisé avec des servos, comment réfléchir aux actionneurs et à la structure ?	robotics-mechatronics	fr
+Which infill, supports and layer height settings should I use for a strong functional part?	slicers-orcaslicer-cura	en
+Quels réglages de remplissage, supports et hauteur de couche pour une pièce fonctionnelle solide ?	slicers-orcaslicer-cura	fr
+How do I put tolerances, GD&T and a title block on my part drawing for the machinist?	technical-drawing	en
+Comment mettre les tolérances, la cotation GPS et le cartouche sur mon plan pour l'usineur ?	technical-drawing	fr
+Removing background noise and hum from a voice recording and exporting for a podcast	audacity	en
+Enlever le bruit de fond et le ronflement d'un enregistrement de voix et l'exporter pour mon podcast	audacity	fr
+Modeling and rendering a little character with materials and lighting for an animation	blender	en
+Modéliser et faire le rendu d'un petit personnage avec matières et éclairage pour une animation	blender	fr
+Drawing a logo as vector shapes and exporting clean files for print	inkscape	en
+Dessiner un logo en formes vectorielles et exporter des fichiers propres pour l'impression	inkscape	fr
+Making a math explainer animation video with Python code like 3Blue1Brown	manim	en
+Faire une vidéo d'animation mathématique en Python comme celles de 3Blue1Brown	manim	fr
+Convert this video to a smaller mp4 and extract the audio from the command line	media-processing	en
+Convertir cette vidéo en mp4 plus léger et extraire le son en ligne de commande	media-processing	fr
+Setting up scenes and recording my screen plus webcam for a live stream	obs-studio	en
+Configurer des scènes et enregistrer mon écran avec la webcam pour une diffusion en direct	obs-studio	fr
+My icon looks blurry and the viewBox is wrong when I embed the image in a page	svg-vector-graphics	en
+Mon icône est floue et le viewBox est faux quand je l'intègre dans une page web	svg-vector-graphics	fr
+My father died, what are the inheritance steps and do I owe succession tax?	family-succession-france	en
+Mon père est décédé, quelles sont les démarches de succession et vais-je payer des droits ?	family-succession-france	fr
+How do I apply for a residence permit renewal at the préfecture and what documents?	immigration-france	en
+Comment renouveler mon titre de séjour à la préfecture et quels documents apporter ?	immigration-france	fr
+Someone hacked my email account, how do I recover and protect my accounts after that?	personal-cybersecurity	en
+Quelqu'un a piraté ma boîte mail, comment la récupérer et mieux protéger mes comptes ensuite ?	personal-cybersecurity	fr
+Where should I put my savings, livret A, assurance vie or PEA?	personal-finance-france	en
+Où placer mon épargne, livret A, assurance vie ou PEA ?	personal-finance-france	fr
+Filling in my income tax return, which boxes for my rental income and childcare costs?	personal-tax-france	en
+Je remplis ma déclaration de revenus, quelles cases pour mes revenus locatifs et les frais de garde ?	personal-tax-france	fr
+Buying a flat, what loan help and energy rating rules matter before I sign?	real-estate-housing-france	en
+J'achète un appartement, quelles aides au prêt et quelles règles sur le diagnostic énergétique avant de signer ?	real-estate-housing-france	fr
+Am I eligible for housing benefit or RSA after I lost my job?	social-benefits-france	en
+Ai-je droit aux aides au logement ou au RSA depuis que j'ai perdu mon travail ?	social-benefits-france	fr
+I bought a used car, how do I change the registration card and contest a speeding fine?	vehicle-admin-france	en
+J'ai acheté une voiture d'occasion, comment faire la carte grise et contester un excès de vitesse ?	vehicle-admin-france	fr
+How should I structure my paper's abstract and respond to peer review comments?	academic-writing	en
+Comment structurer le résumé de mon article scientifique et répondre aux remarques des relecteurs ?	academic-writing	fr
+Writing a short document showing engineers how to use our chip in a reference design	application-notes	en
+Je rédige un court document pour montrer aux ingénieurs comment utiliser notre puce dans un montage type	application-notes	fr
+I need to dig into a topic across many sources and come back with a sourced summary	deep-research	en
+Je dois creuser un sujet dans plein de sources et rendre une synthèse avec références	deep-research	fr
+How do we keep our README and API docs updated and built automatically with the code?	docs-as-code	en
+Comment garder notre documentation à jour et générée automatiquement avec le code dans le dépôt ?	docs-as-code	fr
+Creating a workbook with exercises and a quiz for my students	educational-writing	en
+Je crée un cahier avec exercices et un quiz pour mes élèves	educational-writing	fr
+Explain how a transformer in AI works to someone who just knows basic maths	explaining-concepts	en
+Explique-moi comment fonctionne un transformeur en IA à quelqu'un qui n'a que des maths de base	explaining-concepts	fr
+Writing a grant application for European funding, what structure do reviewers want?	grant-proposals	en
+Je monte un dossier de subvention pour un financement européen, quelle structure attendent les évaluateurs ?	grant-proposals	fr
+Writing a guide so other teams can plug their system into our API without surprises	integration-guides	en
+Je rédige un guide pour que d'autres équipes branchent leur système sur notre API sans mauvaises surprises	integration-guides	fr
+My thesis bibliography and cross references won't compile properly in the typesetting system	latex	en
+La bibliographie et les références croisées de ma thèse ne compilent pas correctement en LaTeX	latex	fr
+I have two weeks to get up to speed in a field I know nothing about	rapid-domain-learning	en
+J'ai deux semaines pour me mettre à niveau dans un domaine dont je ne connais rien	rapid-domain-learning	fr
+My site isn't showing up on Google, how do I improve ranking and search visibility?	seo-optimization	en
+Mon site n'apparaît pas sur Google, comment améliorer mon référencement et ma visibilité ?	seo-optimization	fr
+Drawing a flowchart and system architecture picture that people can actually read	technical-diagrams	en
+Dessiner un organigramme et un schéma d'architecture système que les gens peuvent vraiment lire	technical-diagrams	fr
+My teammate's draft is rambling and inconsistent, how do I edit it into shape?	technical-editing	en
+Le brouillon de mon collègue est décousu et incohérent, comment le réviser pour le rendre clair ?	technical-editing	fr
+Writing up lab test results with conclusions and recommendations for management	technical-reports	en
+Rédiger les résultats d'essais avec conclusions et recommandations à destination de la direction	technical-reports	fr
+Writing clear technical documentation for an audience that doesn't know our system	technical-writing	en
+Rédiger une documentation technique claire pour un public qui ne connaît pas notre système	technical-writing	fr
+Help me learn calculus without just giving me the answers	tutoring	en
+Aide-moi à apprendre les dérivées sans me donner directement les réponses	tutoring	fr
+Making a nice report or slide in the newer markup alternative to LaTeX	typst	en
+Je veux faire un joli rapport avec le nouveau langage de composition qui remplace LaTeX	typst	fr
+Writing step-by-step instructions for operators on how to use the machine safely	user-manuals-procedures	en
+Rédiger des consignes pas à pas pour les opérateurs sur l'utilisation de la machine en sécurité	user-manuals-procedures	fr
+Camera detection is missing objects in dim light, how do I improve the recognition?	computer-vision	en
+Ma caméra rate des objets quand il fait sombre, comment améliorer la reconnaissance d'image ?	computer-vision	fr
+My temperature loop oscillates, how do I tune a PID controller from a step response?	control-systems	en
+Ma régulation de température oscille, comment régler un PID à partir d'une réponse indicielle ?	control-systems	fr
+I have a messy CSV of sales and want to find what's driving the numbers and test significance	data-analysis-statistics	en
+J'ai un CSV de ventes en vrac et je veux trouver ce qui influence les chiffres et tester la significativité	data-analysis-statistics	fr
+Which kind of chart best shows change over time across 5 product lines?	data-visualization	en
+Quel type de graphique montre le mieux l'évolution dans le temps de cinq gammes de produits ?	data-visualization	fr
+Overlaying shapefiles and reprojecting coordinates, my layers don't line up on the map	gis-geospatial	en
+Mes couches cartographiques ne se superposent pas après reprojection des coordonnées, que faire ?	gis-geospatial	fr
+Running an open model on my own GPU, which quantization and runtime for 16GB VRAM?	local-llm-inference	en
+Faire tourner un modèle ouvert sur ma carte graphique, quelle quantification et quel logiciel pour 16 Go de VRAM ?	local-llm-inference	fr
+Prove this inequality step by step and double check my algebra	mathematical-reasoning	en
+Démontre cette inégalité étape par étape et revérifie mon algèbre	mathematical-reasoning	fr
+Convert my loop-heavy script into vectorized code and plot results in Octave	matlab-octave	en
+Convertir mon script plein de boucles en code vectorisé et tracer les résultats dans Matlab	matlab-octave	fr
+My model scores 99 percent on test but fails in production, what went wrong?	ml-engineering	en
+Mon modèle fait 99 pour cent en test mais échoue en production, qu'est-ce qui a mal tourné ?	ml-engineering	fr
+Float rounding makes my sums drift and my solver unstable, how do I make it reliable?	numerical-computing	en
+Les arrondis en virgule flottante font dériver mes sommes et mon solveur est instable, comment fiabiliser ?	numerical-computing	fr
+Assign 40 drivers to routes to minimize cost with constraints, how do I model it?	optimization-operations-research	en
+Affecter quarante chauffeurs à des tournées au moindre coût avec des contraintes, comment le modéliser ?	optimization-operations-research	fr
+Quick estimate of how fast a water tank cools, before running any simulation	physical-modeling	en
+Une estimation rapide du refroidissement d'un ballon d'eau chaude avant de lancer une simulation	physical-modeling	fr
+My mobile robot navigation stack and sensor topics aren't talking to each other	robotics-ros2	en
+La navigation de mon robot mobile et les topics des capteurs ne communiquent pas entre eux	robotics-ros2	fr
+Predict next quarter's demand from monthly sales with seasonality	time-series-forecasting	en
+Prévoir la demande du trimestre prochain à partir des ventes mensuelles avec de la saisonnalité	time-series-forecasting	fr
+Adding login with Google and roles so admins and users see different things	authentication-authorization	en
+Ajouter la connexion avec Google et des rôles pour que admins et utilisateurs voient des choses différentes	authentication-authorization	fr
+Reviewing our AWS account for risky permissions and public buckets	cloud-security-review	en
+Auditer notre compte AWS pour repérer les permissions trop larges et les buckets publics	cloud-security-review	fr
+Is it fine to store passwords with SHA-256 and make my own encryption scheme?	crypto-review	en
+Est-ce correct de stocker les mots de passe avec SHA-256 et d'inventer mon propre chiffrement ?	crypto-review	fr
+Writing alert rules to catch suspicious logins without drowning analysts in false positives	detection-engineering	en
+Écrire des règles d'alerte pour repérer les connexions suspectes sans noyer les analystes de faux positifs	detection-engineering	fr
+Auditing a smart device's firmware for exposed debug ports and weak update checks	firmware-security	en
+Auditer le firmware d'un objet connecté pour trouver des ports de debug exposés et des mises à jour faibles	firmware-security	fr
+Finding crashes in my file parser by throwing random malformed inputs at it	fuzzing	en
+Trouver des plantages dans mon analyseur de fichiers en lui envoyant des entrées aléatoires malformées	fuzzing	fr
+We think one of our servers is compromised, what do we do right now?	incident-response	en
+On pense qu'un de nos serveurs est compromis, que faire tout de suite ?	incident-response	fr
+Users can trick our chatbot into leaking its hidden instructions, how to defend?	llm-security	en
+Des utilisateurs piègent notre chatbot pour qu'il révèle ses consignes cachées, comment s'en protéger ?	llm-security	fr
+Testing an Android app for insecure storage and certificate pinning bypass	mobile-app-security	en
+Tester une appli Android pour du stockage non sécurisé et le contournement du certificate pinning	mobile-app-security	fr
+Getting started on an authorized security assessment of a client network, what's the plan?	pentest-methodology	en
+Je démarre un test d'intrusion autorisé sur le réseau d'un client, quel déroulé suivre ?	pentest-methodology	fr
+Disassembling a suspicious binary to see what it does in a safe VM	reverse-engineering	en
+Désassembler un binaire suspect pour voir ce qu'il fait dans une machine virtuelle isolée	reverse-engineering	fr
+Reviewing this pull request for injection holes and unsafe input handling	secure-code-review	en
+Relire cette pull request pour repérer des failles d'injection et une mauvaise gestion des entrées	secure-code-review	fr
+Customer asks if we are ISO 27001 or SOC 2 certified, how do we get ready?	security-compliance	en
+Un client demande si nous sommes certifiés ISO 27001, comment s'y préparer ?	security-compliance	fr
+Reviewing a Solidity contract for reentrancy before deploying with real funds	smart-contract-auditing	en
+Relire un contrat Solidity pour la réentrance avant de le déployer avec de vrais fonds	smart-contract-auditing	fr
+Locking down a fresh Linux server, SSH settings, firewall and updates	system-hardening	en
+Sécuriser un serveur Linux tout neuf, réglages SSH, pare-feu et mises à jour	system-hardening	fr
+Before we build, what could go wrong security-wise in this design, draw the data flows	threat-modeling	en
+Avant de construire, qu'est-ce qui pourrait mal tourner côté sécurité dans cette conception, avec les flux de données ?	threat-modeling	fr
+I found a bug in someone's website, how do I report it responsibly and is this report valid?	vulnerability-disclosure	en
+J'ai trouvé une faille sur le site de quelqu'un, comment la signaler de façon responsable ?	vulnerability-disclosure	fr
+Testing a live web app for XSS, broken access control and SQL injection with a proxy	web-app-security-testing	en
+Tester une appli web en ligne pour du XSS, du contrôle d'accès cassé et de l'injection SQL avec un proxy	web-app-security-testing	fr
+Designing REST endpoints that won't break existing clients when we add fields	api-design	en
+Concevoir des endpoints REST qui ne cassent pas les clients existants quand on ajoute des champs	api-design	fr
+Do we do trunk-based or release branches, and how should we number versions?	branching-and-versioning	en
+On fait du développement sur tronc ou des branches de release, et comment numéroter les versions ?	branching-and-versioning	fr
+Compile times are awful and CMake is a mess, how do I fix the build setup?	build-systems	en
+Les temps de compilation sont horribles et mon CMake est un bazar, comment arranger la chaîne de build ?	build-systems	fr
+Segfault with a dangling pointer and I need to write safe C with sanitizers	c-programming	en
+Segfault avec un pointeur invalide et je veux écrire du C plus sûr avec des sanitizers	c-programming	fr
+How do I give useful feedback on a teammate's pull request without nitpicking?	code-review	en
+Comment faire un retour utile sur la pull request d'un collègue sans pinailler ?	code-review	fr
+Moving our app from an old framework to a new one without a big bang rewrite	codebase-migration	en
+Passer notre appli d'un vieux framework à un nouveau sans tout réécrire d'un coup	codebase-migration	fr
+I just joined a team with a huge unfamiliar repo, how do I find my way around?	codebase-onboarding	en
+Je viens d'arriver dans une équipe avec un énorme dépôt inconnu, comment m'y repérer ?	codebase-onboarding	fr
+Race condition: two threads update the same counter and results are sometimes wrong	concurrency-programming	en
+Condition de concurrence, deux threads modifient le même compteur et les résultats sont parfois faux	concurrency-programming	fr
+Modern C++ with smart pointers and templates, how do I avoid memory leaks and UB?	cpp-engineering	en
+Du C++ moderne avec pointeurs intelligents et templates, comment éviter fuites mémoire et comportements indéfinis ?	cpp-engineering	fr
+Async methods deadlock in my ASP.NET service and LINQ queries are slow	csharp-dotnet	en
+Mes méthodes asynchrones se bloquent dans mon service ASP.NET et les requêtes LINQ sont lentes	csharp-dotnet	fr
+Flexbox layout breaks on mobile and the z-index is chaos, how do I organize styles?	css-engineering	en
+Ma mise en page flexbox casse sur mobile et les z-index sont le chaos, comment organiser mes styles ?	css-engineering	fr
+Nightly pipeline loads data twice after a retry, how to make it safe to re-run?	data-engineering	en
+Mon traitement de nuit charge les données en double après une relance, comment le rendre rejouable ?	data-engineering	fr
+Query on a table with millions of rows is slow, which index and schema should I use?	databases-sql	en
+Ma requête sur une table de plusieurs millions de lignes est lente, quel index et quel schéma utiliser ?	databases-sql	fr
+Building a native-looking desktop app with Qt or Tauri, how do I structure the UI code?	desktop-gui-development	en
+Je fais une appli de bureau avec Qt ou Tauri, comment structurer le code de l'interface ?	desktop-gui-development	fr
+A payment may be charged twice if the network times out, how do I design around that?	distributed-systems	en
+Un paiement peut être débité deux fois si le réseau expire, comment concevoir pour éviter ça ?	distributed-systems	fr
+React component re-renders constantly and state is scattered everywhere	frontend-engineering	en
+Mon composant React se re-rend sans arrêt et l'état est éparpillé partout	frontend-engineering	fr
+Breaking out a game loop, entities and collision for a 2D game	game-development	en
+Organiser la boucle de jeu, les entités et les collisions pour un jeu en 2D	game-development	fr
+I messed up with a rebase and lost commits, how do I get them back, and what about bisect?	git-advanced	en
+J'ai raté un rebase et perdu des commits, comment les récupérer, et c'est quoi bisect ?	git-advanced	fr
+How should I write commit messages and open pull requests so the team can follow?	git-workflow	en
+Comment rédiger mes messages de commit et mes pull requests pour que l'équipe suive ?	git-workflow	fr
+Goroutines leak and my Go service ignores context cancellation	go-engineering	en
+Des goroutines fuient et mon service Go ignore l'annulation de contexte	go-engineering	fr
+Building a clean accessible page layout with proper semantic tags and forms	html-authoring	en
+Construire une page propre avec les bonnes balises sémantiques et des formulaires bien faits	html-authoring	fr
+Spring Boot app is slow at startup and I get NullPointerExceptions with streams	java-engineering	en
+Mon appli Spring Boot démarre lentement et j'ai des NullPointerException avec les streams	java-engineering	fr
+Promises, async/await and npm packages are confusing me in Node	javascript-engineering	en
+Les promesses, async/await et les paquets npm me embrouillent dans Node	javascript-engineering	fr
+Coroutines and null safety in an Android app written in the JetBrains language	kotlin-engineering	en
+Les coroutines et la nullité dans mon appli Android écrite en Kotlin	kotlin-engineering	fr
+Scripting a game mod with tables and metatables, host restricts the standard library	lua-engineering	en
+Je script un mod de jeu avec des tables et métatables, mais l'hôte restreint la bibliothèque standard	lua-engineering	fr
+Consumers process the same message twice from Kafka and the queue lags	message-queues-streaming	en
+Les consommateurs traitent deux fois le même message Kafka et la file prend du retard	message-queues-streaming	fr
+Building an app for iPhone and Android, native or cross-platform, and how to publish	mobile-app-development	en
+Je crée une appli pour iPhone et Android, natif ou multiplateforme, et comment la publier ?	mobile-app-development	fr
+Integrating Stripe checkout and handling webhooks and refunds properly	payments-integration	en
+Intégrer Stripe pour le paiement avec la gestion des webhooks et des remboursements	payments-integration	fr
+My API is slow under load and I don't know where the bottleneck is	performance-optimization	en
+Mon API est lente quand il y a du monde et je ne sais pas où est le goulot d'étranglement	performance-optimization	fr
+Laravel app with Composer, how do I modernize old PHP and avoid SQL injection?	php-engineering	en
+Appli Laravel avec Composer, comment moderniser du vieux PHP et éviter les injections SQL ?	php-engineering	fr
+Setting up a virtual environment, type hints and pytest for a new Python project	python-engineering	en
+Mettre en place un environnement virtuel, les annotations de type et pytest pour un nouveau projet Python	python-engineering	fr
+Cleaning data frames and fitting a regression in R with tidyverse	r-programming	en
+Nettoyer des tableaux de données et ajuster une régression en R avec tidyverse	r-programming	fr
+This 300 line function is a mess, how do I clean it up safely without changing behavior?	refactoring	en
+Cette fonction de trois cents lignes est un désastre, comment la nettoyer sans changer son comportement ?	refactoring	fr
+I need a pattern to match emails and dates in text, mine matches too much	regular-expressions	en
+Il me faut un motif pour repérer des e-mails et des dates dans du texte, le mien capte trop de choses	regular-expressions	fr
+Upgrading a dependency broke my build, how do I manage versions and publish a release?	release-and-dependencies	en
+La mise à jour d'une dépendance a cassé mon build, comment gérer les versions et publier une release ?	release-and-dependencies	fr
+Lifetimes and borrow errors in my Rust program, and how to handle errors idiomatically	rust-engineering	en
+Erreurs de durée de vie et d'emprunt dans mon programme Rust, et comment gérer les erreurs proprement ?	rust-engineering	fr
+Bash script with spaces in filenames breaks, how to write robust shell scripts?	shell-scripting	en
+Mon script bash casse avec les espaces dans les noms de fichiers, comment écrire des scripts shell robustes ?	shell-scripting	fr
+Monolith or microservices for our new product, how do I decide and record the decision?	software-architecture	en
+Monolithe ou microservices pour notre nouveau produit, comment décider et consigner le choix ?	software-architecture	fr
+Our app needs to support dates, plurals and right to left languages for new markets	software-internationalization	en
+Notre appli doit gérer les dates, les pluriels et les langues écrites de droite à gauche pour de nouveaux marchés	software-internationalization	fr
+SwiftUI view doesn't update and my iOS app crashes on a nil value	swift-engineering	en
+Ma vue SwiftUI ne se met pas à jour et mon appli iOS plante sur une valeur nulle	swift-engineering	fr
+Bug appears only sometimes in production and I keep patching guesses, how do I find the cause?	systematic-debugging	en
+Un bug n'apparaît que parfois en production et je multiplie les rustines au hasard, comment trouver la cause ?	systematic-debugging	fr
+Write the test first and then the code, how do I get into that loop?	test-driven-development	en
+Écrire d'abord le test puis le code, comment prendre ce rythme de travail ?	test-driven-development	fr
+Our test suite is slow, flaky and I don't know what mix of unit and end-to-end tests to have	testing-strategy	en
+Notre suite de tests est lente et instable et je ne sais pas quel dosage unitaires et bout en bout adopter	testing-strategy	fr
+Generics, strict mode and type errors in my TypeScript project	typescript-engineering	en
+Génériques, mode strict et erreurs de types dans mon projet TypeScript	typescript-engineering	fr
+Users get lost on my signup form, how do I redesign the flow and layout?	ux-ui-design	en
+Les utilisateurs se perdent dans mon formulaire d'inscription, comment repenser le parcours et la mise en page ?	ux-ui-design	fr
+Setting up launch configs and shared lint settings so the whole team debugs the same in the editor	vscode-and-zed	en
+Configurer les tâches de lancement et le lint partagé pour que toute l'équipe débogue pareil dans l'éditeur	vscode-and-zed	fr
+Blind users can't use my site with a screen reader and contrast is poor	web-accessibility	en
+Les personnes aveugles n'arrivent pas à utiliser mon site avec un lecteur d'écran et le contraste est mauvais	web-accessibility	fr
+My WordPress site is hacked and slow, which plugins and theme setup should I use?	wordpress-cms	en
+Mon site WordPress est lent et a été piraté, quels plugins et quel thème utiliser ?	wordpress-cms	fr
+Write requirements and acceptance criteria so another dev can build the feature without asking	writing-specs	en
+Rédiger les exigences et critères d'acceptation pour qu'un autre développeur puisse faire la fonctionnalité sans me poser de questions	writing-specs	fr
+Comptime and allocators in my Zig program and the build file after upgrading the compiler	zig-engineering	en
+Comptime et allocateurs dans mon programme Zig, et le fichier de build après la mise à jour du compilateur	zig-engineering	fr
+Building a RAG chatbot with tool calling and need a way to evaluate answer quality	llm-application-development	en
+Je construis un chatbot avec recherche documentaire et appels d'outils, comment évaluer la qualité des réponses ?	llm-application-development	fr

@@ -1,0 +1,332 @@
+{
+ "3d-printing": {
+  "claims_checked": 5,
+  "errors_found": 0,
+  "fixes": "Added missing fire warning: verify/test firmware thermal-runaway protection, no unattended printing without smoke detector (Duet3D fire safety, LBNL EHS)",
+  "unverifiable": "-"
+ },
+ "accounting-tax-france": {
+  "claims_checked": 8,
+  "errors_found": 1,
+  "fixes": "IS reduced rate: added that the 75% holding may also be by companies meeting the same conditions (art. 219 I-b CGI; impots.gouv.fr news on CE 13 Mar 2025 n°481538). Verified OK: e-invoicing penalties LF2026 (€50/invoice cap €15k, €500/e-reporting, PA notice→€500→€1,000; service-public A18802), franchise TVA 2026, contribution exceptionnelle/CVAE 2030 (economie.gouv.fr), payment terms, legal interest.",
+  "unverifiable": "Whether the PA €1,000 fine is escalation or repeat-offence (sources differ)."
+ },
+ "administrative-procedures-france": {
+  "claims_checked": 5,
+  "errors_found": 0,
+  "fixes": "none",
+  "unverifiable": "silence-vaut-acceptation and Czabaj checked from memory only"
+ },
+ "ai-act-compliance": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "none; Reg. 2026/1744 (in force 27 Jul 2026), Annex III 2 Dec 2027, Annex I 2 Aug 2028, nudifier/CSAM bans 2 Dec 2026, Art 6(3) registration retained (EUR-Lex, Commission)",
+  "unverifiable": "Art 50(2) 2 Dec 2026 transitional date and SMC thresholds (EUR-Lex text not fetchable)"
+ },
+ "association-france": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "none; verified franchise impôts commerciaux €81,051 (BOFiP Aug 2026), 75% Coluche cap €2,000 (LF 2026 art. 28; service-public A15542), mécénat 60%/€20k or 5‰ unchanged, art. 1740 A fine logic, JOAFE free.",
+  "unverifiable": "CEA FTE cap (skill already hedges)."
+ },
+ "authentication-authorization": {
+  "claims_checked": 8,
+  "errors_found": 1,
+  "fixes": "RFC 9700 misquoted: implicit grant is SHOULD NOT (s2.1.2), only password grant is MUST NOT (s2.4); PKCE MUST for public, RECOMMENDED for confidential (s2.1.1). Source rfc-editor.org/rfc/rfc9700. Verified OK: OWASP Argon2id 19MiB/t2/p1, scrypt 2^17, bcrypt 10, PBKDF2 600k; 800-63B-4 lengths 15/8/64 and AAL2 SHALL offer phishing-resistant option (pages.nist.gov/800-63-4).",
+  "unverifiable": ""
+ },
+ "battery-systems": {
+  "claims_checked": 6,
+  "errors_found": 1,
+  "fixes": "EU 2023/1542: labelling was said to phase in from 18 Feb 2027; general labelling applies from 18 Aug 2026, QR/passport 18 Feb 2027 (EUR-Lex summary). PI 966 30% SoC >2.7 Wh from 2026 confirmed (IATA DGR 66 changes)",
+  "unverifiable": "-"
+ },
+ "business-inquiries-quotes": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "none; verified devis obligatoire list and thresholds (€100/month SAP, €500 autonomy, €300 or GA aesthetic surgery, vehicle <3.5t) and fines €3k/€15k (service-public F31144), arrhes presumption, off-premises 7-day no-payment rule.",
+  "unverifiable": "none material"
+ },
+ "career-correspondence": {
+  "claims_checked": 6,
+  "errors_found": 0,
+  "fixes": "none; verified RC ARE max 15 months (<55) since 1 Sept 2026 (loi 2026-470; Unédic), trial-period notice 24h/48h, CDD exit for CDI, abandon de poste 15 days, solde de tout compte 6 months.",
+  "unverifiable": "none material"
+ },
+ "citizen-rights-france": {
+  "claims_checked": 6,
+  "errors_found": 0,
+  "fixes": "none; opt-in phone canvassing 11 Aug 2026 / end of Bloctel confirmed (economie.gouv.fr, décret 2026-662)",
+  "unverifiable": "deposit/notice rules checked from memory"
+ },
+ "cloud-security-review": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "none; verified GCP constraints iam.disableServiceAccountKeyCreation and iam.automaticIamGrantsForDefaultServiceAccounts (Google docs; enforced by default for orgs created on/after 2024-05-03), AWS RCPs/centralized root access, OIDC sub pinning, IMDSv2",
+  "unverifiable": "none material"
+ },
+ "company-creation-france": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "none; verified ACRE décret 2026-69 (micro 25% from 1 Jul 2026, 60-day request; non-micro 25% ≤ 75% PASS, degressive to PASS; service-public A18795), VL RFR €29,315 (2026), micro BNC 25.6%, PFU 31.4%, micro ceilings.",
+  "unverifiable": "BNC 25.6% vs initially planned 26.1%: no official URSSAF page fetched (secondary sources agree on 25.6%)."
+ },
+ "complaints-claims-correspondence": {
+  "claims_checked": 8,
+  "errors_found": 0,
+  "fixes": "none; verified legal interest H2 2026 2.75%/6.84% (arrêté 26 Jun 2026), ECB MRO 2.40% → 12.40% penalty rate, injonction de payer 3-month service for orders from 1 Sept 2026 (décret 2026-96), mediator deadlines.",
+  "unverifiable": "art. 750-1 CPC recodification article number after décret 2025-660."
+ },
+ "contracts-france": {
+  "claims_checked": 5,
+  "errors_found": 0,
+  "fixes": "none",
+  "unverifiable": "limitation periods (C. civ 2224, C. conso L218-2, C. com L133-6) from memory"
+ },
+ "crypto-review": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "",
+  "unverifiable": "NIST IR 8547 final (Oct 2026) 'all strengths deprecated after 2030' confirmed only via secondary summaries; NIST PDF not readable"
+ },
+ "detection-engineering": {
+  "claims_checked": 7,
+  "errors_found": 1,
+  "fixes": "Sigma correlation types list incomplete: added temporal_ordered (needed for ordered sequences) and v2.1 value_sum/value_avg/value_percentile (SigmaHQ sigma-correlation-rules-specification v2.1.0). Verified ATT&CK v18 Detection Strategies/Analytics and Data Sources deprecation (attack.mitre.org Oct 2025 update)",
+  "unverifiable": "none"
+ },
+ "drones-uav": {
+  "claims_checked": 8,
+  "errors_found": 1,
+  "fixes": "Operator registration threshold 'over 250 g' -> '250 g or more (MTOM)' per EU 2019/947 Art.14; min age 14, 800 g signalement, night ban, agglomeration ban, BAPD invalid since 1 Jan 2026 confirmed on ecologie.gouv.fr",
+  "unverifiable": "leisure insurance status"
+ },
+ "e-commerce-store": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "none; verified €3 duty per item from 1 Jul 2026 to 1 Jul 2028 (European Commission), withdrawal function 19 Jun 2026, ODR closure, CCD2 20 Nov 2026, loi Darcos, OSS €10k.",
+  "unverifiable": "'per item' vs 'per tariff category' reading of the €3 duty (Commission says per item)."
+ },
+ "electrical-safety": {
+  "claims_checked": 8,
+  "errors_found": 0,
+  "fixes": "none; NF C 15-100 2024 series / 31 Aug 2025 reference date / Consuel default from 1 Apr 2026 confirmed on consuel.com docs; ELV, ES1, LVD ranges, diagnostic 15 y/3 y/6 y, 100 ohm earth with 500 mA RCD consistent",
+  "unverifiable": "X-cap discharge time and hipot 3 kV (paywalled IEC 62368-1; both marked approximate/verify)"
+ },
+ "employment-hr-france": {
+  "claims_checked": 8,
+  "errors_found": 1,
+  "fixes": "Apprentice aid: €5,000 up to bac for <250 staff is the permanent aide unique, not the décret 2026-168 aid, and not cumulable (service-public A18837; Lefebvre Dalloz). Verified OK: SMIC €12.31 (1 Jun 2026) and €12.51 announced for 1 Dec 2026, congé supplémentaire de naissance, RC contribution 40%, pay-transparency bill 10 Sept 2026.",
+  "unverifiable": "SMIC 1 Dec 2026 decree not yet published at check time (announced +1.6%)."
+ },
+ "family-succession-france": {
+  "claims_checked": 8,
+  "errors_found": 1,
+  "fixes": "Small-estate heirs' attestation threshold updated €5,910 -> €5,965 (2026, indexed) and added bank closing-fee rules (free below threshold, cap 1% / €857) (service-public A18753)",
+  "unverifiable": "Allowances/rates long-standing, not re-fetched; 2027 extension of temporary donation exemption still pending"
+ },
+ "firmware-security": {
+  "claims_checked": 4,
+  "errors_found": 0,
+  "fixes": "",
+  "unverifiable": ""
+ },
+ "freelancing-france": {
+  "claims_checked": 7,
+  "errors_found": 1,
+  "fixes": "CGV: 'publish them for B2B' was wrong; L441-1 C. com. requires communicating CGV to any professional buyer on request. Verified OK: ACRE 2026, vigilance €5,000/6 months, Malt 5-10%, CFE micro <€5,000.",
+  "unverifiable": "Platform fees (Malt changed terms 3 times in 2026)."
+ },
+ "functional-safety": {
+  "claims_checked": 8,
+  "errors_found": 0,
+  "fixes": "none; SIL PFH/PFD bands, Route 1H SFF table, ISO 26262-5 SPFM/LFM/PMHF, ISO 13849 MTTFd/DC/CCF, Machinery Reg 20 Jan 2027 consistent; IEC 62304 Ed2 (rigor levels replace A/B/C, ~2027) matches VDE",
+  "unverifiable": "IEC 61508 Ed3 voting status late 2026"
+ },
+ "fuzzing": {
+  "claims_checked": 8,
+  "errors_found": 1,
+  "fixes": "AFL++ CmpLog: -c takes a separately built cmplog binary (AFL_LLVM_CMPLOG=1), not a bare flag (AFL++ instrumentation/README.cmplog.md). Verified persistent mode, MSan full instrumentation, cargo-fuzz nightly, Atheris, Go native fuzzing",
+  "unverifiable": "24 h plateau heuristic is practice, not spec"
+ },
+ "gdpr-compliance": {
+  "claims_checked": 5,
+  "errors_found": 0,
+  "fixes": "none; CNIL pixel recommendation (published 14 Apr 2026) and NIS2 bill status (AN 1st reading 17 Nov 2026, CMP pending) confirmed",
+  "unverifiable": "Digital Omnibus GDPR Council mandate status"
+ },
+ "hiring-interviewing": {
+  "claims_checked": 6,
+  "errors_found": 0,
+  "fixes": "none; verified pay-transparency bill (Conseil des ministres 10 Sept 2026), AI Act omnibus provisional deal (Annex III to 2 Dec 2027), CNIL HR retention référentiel (2 Apr 2026), Cass. soc. 21 Sept 2017.",
+  "unverifiable": "2-year vivier line inside the 2026 CNIL PDF not read directly; formal adoption of AI omnibus."
+ },
+ "immigration-france": {
+  "claims_checked": 7,
+  "errors_found": 2,
+  "fixes": "Regroupement familial for Algerians is 12 months not 24 (service-public F11166/F11167, 1968 agreement art. 4); added warning that implicit refusal arises at 4 months even with a valid attestation de prolongation (CE avis 499904, 6 May 2025); added that B2 + examen civique also apply to declaration by marriage (décret 2025-648). OQTF delays 1 month/7 days/48 h confirmed (F18366)",
+  "unverifiable": "7-day OQTF delay for persons in prison not covered by F18366"
+ },
+ "incident-response": {
+  "claims_checked": 6,
+  "errors_found": 0,
+  "fixes": "",
+  "unverifiable": ""
+ },
+ "industrial-automation-plc": {
+  "claims_checked": 6,
+  "errors_found": 0,
+  "fixes": "none (IEC 60204-1 colours, NE43 3.6/21 mA, Modbus offsets, IL dropped in 61131-3 ed4, safety-chain warnings)",
+  "unverifiable": "TIA Portal V21.1 and OpenPLC v3 archive dates"
+ },
+ "intellectual-property-france": {
+  "claims_checked": 6,
+  "errors_found": 0,
+  "fixes": "none; INPI fees (patent 26/90, mark 190/40, tariffs of 2 Jul 2026) and e-Soleau (€15/50 MB, 5 y extendable to 20) confirmed on inpi.fr",
+  "unverifiable": "search report €520 and design fees not in fetched page"
+ },
+ "laser-cutting-cnc": {
+  "claims_checked": 6,
+  "errors_found": 0,
+  "fixes": "none (Class 4 open diode, wavelength-matched eyewear, PVC/PTFE bans, Code du travail R.4452-1 to -31, Machinery Reg date)",
+  "unverifiable": "EN ISO 19818-1 replacing EN 207 status (marked check)"
+ },
+ "legal-research-france": {
+  "claims_checked": 3,
+  "errors_found": 0,
+  "fixes": "none",
+  "unverifiable": "Point-justice 3039 from memory"
+ },
+ "llm-security": {
+  "claims_checked": 3,
+  "errors_found": 0,
+  "fixes": "",
+  "unverifiable": ""
+ },
+ "mobile-app-security": {
+  "claims_checked": 1,
+  "errors_found": 0,
+  "fixes": "",
+  "unverifiable": ""
+ },
+ "motor-control-drives": {
+  "claims_checked": 5,
+  "errors_found": 0,
+  "fixes": "none; 2019/1781 IE3/IE4 75-200 kW from Jul 2023, VSD IE2 confirmed (IEA 4E, ABB)",
+  "unverifiable": "-"
+ },
+ "pentest-methodology": {
+  "claims_checked": 6,
+  "errors_found": 1,
+  "fixes": "Cloud pentest policy incomplete for red-team scope: AWS requires prior approval (Simulated Events form) for red/purple-team and any C2 hosting; flooding prohibited (aws.amazon.com/security/penetration-testing). GCP no-notice and Azure RoE verified; CVSS v4 nomenclature and C. pénal 323-1 correct",
+  "unverifiable": "PASSI requirement per sector (marked verify current)"
+ },
+ "personal-cybersecurity": {
+  "claims_checked": 6,
+  "errors_found": 0,
+  "fixes": "none; CC 2026-911 DC (14 Aug 2026) censure of under-15 social-media ban and opt-in canvassing from 11 Aug 2026 confirmed",
+  "unverifiable": "13-month card-contest delay not re-fetched"
+ },
+ "personal-finance-france": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "none; Livret A 1.7%/LEP 2.5% from 1 Aug 2026 (economie.gouv.fr), usure Q4 2026 4.09/4.68/5.40 (Banque de France), PEA social charges at withdrawal-date rate confirmed",
+  "unverifiable": "Livret jeune, PEA-PME caps not re-fetched (long-standing)"
+ },
+ "personal-tax-france": {
+  "claims_checked": 8,
+  "errors_found": 4,
+  "fixes": "Late-filing majorations corrected to 10%/20% (filed within 30 d of mise en demeure)/40%/80% (service-public F34175, CGI 1758 A); taxe foncière réclamation deadline is 31 Dec N+1 not N+2 (LPF R*196-2, BOFiP BOI-CTX-PREA-10-30); PFNL exemption thresholds for interest are 25k/50k, not 50k/75k (impots.gouv); PAS downward modulation threshold is 5% with no €200 minimum (BOFiP BOI-IR-PAS-20-30-20-10)",
+  "unverifiable": "LF 2026 promulgation date (19 Feb 2026) not fetched; barème values consistent with +0.9% indexation of 2025 bands"
+ },
+ "power-supply-design": {
+  "claims_checked": 5,
+  "errors_found": 0,
+  "fixes": "none (formulas, EU 2019/1782, DoE Level VI, mains-primary warning present)",
+  "unverifiable": "-"
+ },
+ "product-compliance-eu": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "none; Toys Reg 2025/2509 applies 1 Aug 2030, Del. Reg 2026/339 repeals 2022/30 on 11 Dec 2027 (EUR-Lex)",
+  "unverifiable": "Batteries Del. Reg 2026/1770 and Reg 2026/1738 not fetched"
+ },
+ "public-procurement-france": {
+  "claims_checked": 8,
+  "errors_found": 0,
+  "fixes": "none; verified dispense €60k/€100k and CE 19 Oct 2026 n°513188, EU thresholds 2026-27, décret 2025-1383 (avance repayment R2191-11), retenue 3% PME (décret 2024-1251), payment delays/intérêts moratoires, référé timings.",
+  "unverifiable": "none material"
+ },
+ "real-estate-housing-france": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "Encadrement des loyers: replaced 'check promulgated text' with loi n° 2026-1072 du 21 novembre 2026 (Sénat loi en clair). PTZ ancien B2/C confirmed (service-public F34966)",
+  "unverifiable": "MaPrimeRénov' reopening date 23 Feb 2026 not fetched"
+ },
+ "reverse-engineering": {
+  "claims_checked": 6,
+  "errors_found": 0,
+  "fixes": "none; strings -el, readelf/rabin2 flags, capa/floss, qemu-arm -g, entropy ~7.2 heuristic (Lyda & Hamrock) consistent",
+  "unverifiable": "checksec syntax differs between checksec.sh (--file=) and Go checksec v3"
+ },
+ "secure-code-review": {
+  "claims_checked": 8,
+  "errors_found": 0,
+  "fixes": "none; OWASP Top 10:2025 A10 = Mishandling of Exceptional Conditions verified (top10.owasp.org/2025); os.path.join / path.resolve absolute-path behaviour, CORS credentials rule, PyYAML SafeLoader, deserialization sinks correct",
+  "unverifiable": "none"
+ },
+ "security-compliance": {
+  "claims_checked": 9,
+  "errors_found": 0,
+  "fixes": "",
+  "unverifiable": "ISO/IEC 27000:2026, EBIOS RM v1.5 date not re-checked"
+ },
+ "smart-contract-auditing": {
+  "claims_checked": 3,
+  "errors_found": 0,
+  "fixes": "",
+  "unverifiable": ""
+ },
+ "social-benefits-france": {
+  "claims_checked": 8,
+  "errors_found": 1,
+  "fixes": "Rupture conventionnelle ARE caps: 20.5 months at 55+, legal basis is avenant n°2 (10 Apr 2026) agreed by arrêté 19 Jun 2026, not a 'loi du 11 juin 2026' (unedic.org). RSA 651.69, AAH 1,041.59, prime 638.28 confirmed (solidarites.gouv.fr); retirement suspension table matches Unédic",
+  "unverifiable": "dégressivité threshold ~€92/day not fetched"
+ },
+ "software-defined-radio": {
+  "claims_checked": 7,
+  "errors_found": 1,
+  "fixes": "Quarter-wave formula applied the 0.95 velocity factor twice (71.3/f x 0.95); now 75/f free space, ~71/f trimmed (physics; matches the skill's own 17 cm @433 MHz example)",
+  "unverifiable": "ERC 70-03 Annex 1 SRD power table not fetched (values match my knowledge: 25 mW 868, 500 mW/10% 869.4-869.65, 10/100 mW 2.4 GHz); HackRF Pro specs"
+ },
+ "system-hardening": {
+  "claims_checked": 8,
+  "errors_found": 1,
+  "fixes": "Missing critical warning: TPM2 auto-unlock bound to PCR 7 only, no PIN, is bypassable with physical access (initrd/filesystem-swap attack); added --tpm2-with-pin=yes. Sources: systemd-cryptenroll(1), news.opensuse.org 2025-07-18. Verified OK: OpenSSH 10 mlkem768x25519 default and DSA removal, Secure Boot 2011 CA expiries Jun-Oct 2026, Win10 consumer ESU Oct 2026, native Sysmon feature name (learn.microsoft.com), ASR 1121/1122.",
+  "unverifiable": "KB 5062710 number not re-fetched"
+ },
+ "threat-modeling": {
+  "claims_checked": 5,
+  "errors_found": 0,
+  "fixes": "none; Shostack four questions, STRIDE-property mapping, LINDDUN, lethal trifecta, OWASP LLM/ATLAS consistent",
+  "unverifiable": "none"
+ },
+ "vehicle-admin-france": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "none; ZFE censure (CC 2026-903 DC, 21 May 2026, art. 37 cavalier) confirmed",
+  "unverifiable": "Used-EV CEE sheet TRA-EQ-133 date not fetched; points/fines rules checked from memory only"
+ },
+ "vulnerability-disclosure": {
+  "claims_checked": 6,
+  "errors_found": 0,
+  "fixes": "",
+  "unverifiable": "Project Zero Full 90/60/30 dates (13 Nov 2026 / 2 Feb 2027 / 3 Jan 2028) confirmed via press, live policy page appeared stale"
+ },
+ "web-app-security-testing": {
+  "claims_checked": 6,
+  "errors_found": 0,
+  "fixes": "none; JWT alg:none/RS-HS confusion, Burp single-packet attack, GraphQL alias batching, request smuggling caution consistent with PortSwigger research",
+  "unverifiable": "none"
+ }
+}

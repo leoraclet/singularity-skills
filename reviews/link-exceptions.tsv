@@ -1,0 +1,385 @@
+# url<TAB>kind<TAB>reason<TAB>date — links checked by hand and deliberately kept (kinds: bot-blocked [Wayback-confirmed], unconfirmed, stable, archived-kept, placeholder)
+https://github.com/Cyfrin/aderyn	archived-kept	archived, skill text says archived, still canonical	2026-11-30
+https://github.com/esynr3z/corsair	archived-kept	archived, skill text says archived, still canonical	2026-11-30
+https://academy.nordicsemi.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://agir.ademe.fr/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-10)	2026-11-30
+https://annuaire-entreprises.data.gouv.fr/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://api.githubcopilot.com/mcp/	bot-blocked	exists: verified by search (GitHub docs/changelog name api.githubcopilot.com/mcp/ as the remote GitHub MCP server)	2026-11-30
+https://apps.fcc.gov/oetcf/kdb/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-09)	2026-11-30
+https://asq.org/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://asq.org/quality-resources	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://asq.org/quality-resources/eight-disciplines-8d	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://blogs.mathworks.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://commission.europa.eu/system/files/2023-11/styleguide_english_dgt_en.pdf	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-01)	2026-11-30
+https://community.ultimaker.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-05)	2026-11-30
+https://ctms.engin.umich.edu/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://data.inpi.fr/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://dev.mysql.com/doc/refman/8.4/en/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://developer.arm.com/Architectures/AMBA	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://developer.arm.com/documentation	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-07)	2026-11-30
+https://developer.arm.com/documentation/dui0553/latest/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-11)	2026-11-30
+https://developer.arm.com/documentation/ihi0031/latest	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-07)	2026-11-30
+https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-07)	2026-11-30
+https://devzone.nordicsemi.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://devzone.nordicsemi.com/power/w/opp	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://dmp.opidor.fr/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://doaj.org/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-08)	2026-11-30
+https://docs.nordicsemi.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://docs.redhat.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-04)	2026-11-30
+https://docs.splunk.com/Documentation/Splunk/latest/SearchReference	bot-blocked	exists: verified by search (docs.splunk.com Search Reference pages under /Documentation/Splunk/latest/SearchReference/ and versioned SearchReference roots returned)	2026-11-30
+https://doi.org/10.1037/0003-066X.57.9.705	bot-blocked	exists: DOI registered (Crossref API 200)	2026-11-30
+https://doi.org/10.1111/peps.12183	bot-blocked	exists: DOI registered (Crossref API 200)	2026-11-30
+https://doi.org/10.1177/0018726702551004	bot-blocked	exists: DOI registered (Crossref API 200)	2026-11-30
+https://doi.org/10.1177/1529100612453266	bot-blocked	exists: DOI registered (Crossref API 200)	2026-11-30
+https://doi.org/10.1207/s15516709cog0702_3	bot-blocked	exists: DOI registered (Crossref API 200)	2026-11-30
+https://doi.org/10.5465/amp.2009.37007999	bot-blocked	exists: DOI registered (Crossref API 200)	2026-11-30
+https://echa.europa.eu/candidate-list-table	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-05)	2026-11-30
+https://echa.europa.eu/scip	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-09)	2026-11-30
+https://eur-lex.europa.eu/	bot-blocked	exists: verified by search (eur-lex.europa.eu site pages (ELI/summary) returned)	2026-11-30
+https://eur-lex.europa.eu/eli/C/2025/214/oj/eng	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://eur-lex.europa.eu/eli/dec_impl/2025/138/oj/eng	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-02)	2026-11-30
+https://eur-lex.europa.eu/eli/dir/1998/6/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: Dir 98/6/EC /oj/eng)	2026-11-30
+https://eur-lex.europa.eu/eli/dir/2006/114/oj	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://eur-lex.europa.eu/eli/dir/2014/24/oj	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://eur-lex.europa.eu/eli/dir/2014/35/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: LVD 2014/35 /oj exact)	2026-11-30
+https://eur-lex.europa.eu/eli/dir/2019/882/oj	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://eur-lex.europa.eu/eli/dir/2022/2555/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: NIS2 2022/2555 /oj (www.) and dated /eng)	2026-11-30
+https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: NIS2 2022/2555 /oj (www.) and dated /eng)	2026-11-30
+https://eur-lex.europa.eu/eli/dir/2023/2673/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: Dir 2023/2673 /oj/fra)	2026-11-30
+https://eur-lex.europa.eu/eli/dir/2023/970/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: Dir 2023/970 /oj/eng)	2026-11-30
+https://eur-lex.europa.eu/eli/dir/2024/2853/oj	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2004/1935/oj	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2011/10/oj	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2016/679/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: GDPR /oj/eng)	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2019/1020/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: MSR 2019/1020 /oj exact)	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2019/1781/oj	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2019/1782/oj	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-08)	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2022/2065/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: DSA 2022/2065 /oj (www.))	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2022/2554/oj	bot-blocked	exists: verified by search (EUR-Lex/EP summaries confirm DORA Reg 2022/2554 (ELI scheme; page itself not returned))	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng	bot-blocked	exists: verified by search (EUR-Lex/EP summaries confirm DORA Reg 2022/2554 (ELI scheme; page itself not returned))	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2023/1230/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: Machinery 2023/1230 (eli/reg/2023/1230))	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2023/1542/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: Batteries 2023/1542 /oj/eng)	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2023/2854/oj	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2023/988/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: GPSR 2023/988 /oj exact)	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2024/1689/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: AI Act 2024/1689 /oj/esp)	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2024/2847/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: CRA 2024/2847 /oj exact)	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2025/2509/oj	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2025/351/oj	bot-blocked	exists: verified by search (TUV pages confirm Commission Reg 2025/351 (21 Feb 2025, food-contact plastics); EUR-Lex page not returned)	2026-11-30
+https://eur-lex.europa.eu/eli/reg/2026/1744/oj	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://eur-lex.europa.eu/eli/reg_del/2018/389/oj	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://eur-lex.europa.eu/eli/reg_del/2019/945/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: Del Reg 2019/945 /oj/eng)	2026-11-30
+https://eur-lex.europa.eu/eli/reg_del/2022/30/oj	bot-blocked	exists: verified by search (ELI reg_del/2022/30/oj cited in results; repealed from Dec 2027 by 2026/339)	2026-11-30
+https://eur-lex.europa.eu/eli/reg_del/2022/30/oj/eng	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-06)	2026-11-30
+https://eur-lex.europa.eu/eli/reg_del/2023/2444/oj	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-11)	2026-11-30
+https://eur-lex.europa.eu/eli/reg_del/2026/339/oj/eng	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: Del Reg 2026/339 /oj/eng exact)	2026-11-30
+https://eur-lex.europa.eu/eli/reg_impl/2019/947/oj	bot-blocked	exists: verified by search (EUR-Lex result for the same ELI/act returned: Impl Reg 2019/947 /oj exact)	2026-11-30
+https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022XC0629(04)	bot-blocked	exists: verified by search (unmz.cz and Commission news point to Blue Guide 2022 notice (OJ C 247/1, CELEX 52022XC0629(04)))	2026-11-30
+https://forums.autodesk.com/t5/autocad/ct-p/8	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (202,202602); check by hand	2026-11-30
+https://forums.autodesk.com/t5/fusion/ct-p/2000006	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://forums.raspberrypi.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-03)	2026-11-30
+https://github.com/ThrowTheSwitch/Unity/blob/master/docs/UnityAssertionsReference.md	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-08)	2026-11-30
+https://github.com/espressif/esp-idf/blob/master/SUPPORT_POLICY.md	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://github.com/luarocks/luarocks/blob/main/docs/index.md	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-09)	2026-11-30
+https://help.splunk.com/en/splunk-cloud-platform/mcp-server-for-splunk-platform/2.2/about-splunk-mcp-server/about-mcp-server-for-splunk-platform	bot-blocked	exists: verified by WebFetch	2026-11-30
+https://huggingface.co/mcp	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://incompliancemag.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://invite.slack.golangbridge.org/	bot-blocked	exists: verified by WebFetch (301 redirect to join.slack.com/t/gophers invite)	2026-11-30
+https://journals.sagepub.com/doi/10.1111/j.1467-9280.2006.01693.x	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-08)	2026-11-30
+https://journals.sagepub.com/doi/10.1177/1529100612453266	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-07)	2026-11-30
+https://journals.sagepub.com/doi/10.3102/0013189X013006004	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-06)	2026-11-30
+https://layers.openembedded.org/	bot-blocked	exists: verified by search (layers.openembedded.org/layerindex pages (OpenEmbedded Layer Index) returned)	2026-11-30
+https://lightburnsoftware.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://love2d.org/wiki/Main_Page	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-10)	2026-11-30
+https://mcp.data.gouv.fr/mcp	bot-blocked	exists: verified by search (official data.gouv.fr post names hosted endpoint mcp.data.gouv.fr/mcp)	2026-11-30
+https://mcp.linear.app/mcp	bot-blocked	exists: verified by search (linear.app/docs/mcp names https://mcp.linear.app/mcp)	2026-11-30
+https://moodle.org/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://nandland.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://netflixtechblog.com/linux-performance-analysis-in-60-000-milliseconds-accc10403c55	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://observablehq.com/plot/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-08)	2026-11-30
+https://observatoire-dpe-audit.ademe.fr/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-01)	2026-11-30
+https://octave.discourse.group/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-02)	2026-11-30
+https://omnexus.specialchem.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-06)	2026-11-30
+https://publicationethics.org/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://pubmed.ncbi.nlm.nih.gov/19076480/	bot-blocked	exists: verified by WebFetch	2026-11-30
+https://register.epo.org/	bot-blocked	exists: verified by search (search result register.epo.org/ "Smart search" European Patent Register)	2026-11-30
+https://report-uri.com/	bot-blocked	exists: verified by search (report-uri.com product/docs pages returned (CSP reporting service))	2026-11-30
+https://slack-chats.kotlinlang.org/	bot-blocked	exists: verified by search (slack-chats.kotlinlang.org/ root returned (Kotlin Slack archive))	2026-11-30
+https://slack.nats.io/	bot-blocked	exists: verified by WebFetch (302 redirect to join.slack.com/t/natsio invite)	2026-11-30
+https://softwareengineering.stackexchange.com/questions/tagged/tdd	bot-blocked	exists: verified by search (mirror of softwareengineering.stackexchange.com/questions/tagged/tdd tag page returned)	2026-11-30
+https://solodit.cyfrin.io/	bot-blocked	exists: verified by search (docs.solodit.cyfrin.io, cyfrin.io/products/solodit and solodit.cyfrin.io API returned)	2026-11-30
+https://spinroot.com/gerard/pdf/P10.pdf	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (err,None); check by hand	2026-11-30
+https://stackoverflow.com/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (err,None); check by hand	2026-11-30
+https://stackoverflow.com/questions/tagged/c	bot-blocked	exists: tag present (Stack Exchange API)	2026-11-30
+https://stackoverflow.com/questions/tagged/c%23	bot-blocked	exists: tag present (Stack Exchange API)	2026-11-30
+https://stackoverflow.com/questions/tagged/c%2b%2b	bot-blocked	exists: tag present (Stack Exchange API)	2026-11-30
+https://stackoverflow.com/questions/tagged/css	bot-blocked	exists: tag present (Stack Exchange API)	2026-11-30
+https://stackoverflow.com/questions/tagged/ffmpeg	bot-blocked	exists: tag present (Stack Exchange API)	2026-11-30
+https://stackoverflow.com/questions/tagged/git	bot-blocked	exists: tag present (Stack Exchange API)	2026-11-30
+https://stackoverflow.com/questions/tagged/html	bot-blocked	exists: tag present (Stack Exchange API)	2026-11-30
+https://stackoverflow.com/questions/tagged/java	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://stackoverflow.com/questions/tagged/javascript	bot-blocked	exists: tag present (Stack Exchange API)	2026-11-30
+https://stackoverflow.com/questions/tagged/kotlin	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://stackoverflow.com/questions/tagged/lua	bot-blocked	exists: tag present (Stack Exchange API)	2026-11-30
+https://stackoverflow.com/questions/tagged/matlab	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://stackoverflow.com/questions/tagged/matplotlib	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://stackoverflow.com/questions/tagged/performance	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://stackoverflow.com/questions/tagged/php	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-09)	2026-11-30
+https://stackoverflow.com/questions/tagged/python	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://stackoverflow.com/questions/tagged/r	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://stackoverflow.com/questions/tagged/regex	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://stackoverflow.com/questions/tagged/svg	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://stackoverflow.com/questions/tagged/swift	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-07)	2026-11-30
+https://stackoverflow.com/questions/tagged/typescript	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://stackoverflow.com/questions/tagged/visual-studio-code	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-08)	2026-11-30
+https://stats.stackexchange.com/questions/tagged/forecasting	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-04)	2026-11-30
+https://superuser.com/questions/tagged/ffmpeg	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://support.industry.siemens.com/forum/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-12)	2026-11-30
+https://unece.org/transport/dangerous-goods	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-10)	2026-11-30
+https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-141-160	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2024-12)	2026-11-30
+https://unix.stackexchange.com/questions/tagged/serial-port	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-12)	2026-11-30
+https://updraft.cyfrin.io/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2024-10)	2026-11-30
+https://wiki.gnuradio.org/	bot-blocked	exists: verified by search (wiki.gnuradio.org returned (GNU Radio wiki))	2026-11-30
+https://wiki.gnuradio.org/index.php/Chat	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-11)	2026-11-30
+https://wiki.gnuradio.org/index.php/Tutorials	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-05)	2026-11-30
+https://wiki.linuxfoundation.org/realtime/documentation/howto/tools/rt-tests	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-02)	2026-11-30
+https://wiki.linuxfoundation.org/realtime/start	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-06)	2026-11-30
+https://worldwide.espacenet.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-05)	2026-11-30
+https://www.adobe.com/products/framemaker.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.anylogic.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.apec.fr/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.autodesk.com/learn	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.autodesk.com/products/fusion-360/	bot-blocked	exists: verified by search (autodesk.com/products/fusion-360 returned (Autodesk Fusion page))	2026-11-30
+https://www.autodesk.com/products/fusion-360/blog/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.autodesk.com/products/fusion-360/personal	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.autodesk.com/products/fusion-360/startups	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.autodesk.com/shortcuts/autocad	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.autodesk.com/shortcuts/fusion-360	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-08)	2026-11-30
+https://www.blender.org/lab/mcp-server/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.bpifrance.fr/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.bpifrance.fr/catalogue-offres	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.bpifrance.fr/catalogue-offres/bourse-french-tech	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-01)	2026-11-30
+https://www.bpifrance.fr/nos-solutions/garanties	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.btb.termiumplus.gc.ca/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.cci.fr/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-05)	2026-11-30
+https://www.cnczone.com/forums/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-03)	2026-11-30
+https://www.codesys.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.coilcraft.com/en-us/tools/	bot-blocked	exists: verified by search (www.coilcraft.com/ja-jp/tools/ and coilcraft.com/tools returned (same tools page, other locale))	2026-11-30
+https://www.crowdsupply.com/guide	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.csselectronics.com/pages/can-bus-simple-intro-tutorial	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.digikey.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.economie.gouv.fr/daj/cahiers-clauses-administratives-generales-et-techniques	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-04)	2026-11-30
+https://www.economie.gouv.fr/daj/commande-publique	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.economie.gouv.fr/daj/delais-de-paiement-et-interets-moratoires	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.economie.gouv.fr/daj/formulaires-declaration-du-candidat	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-05)	2026-11-30
+https://www.economie.gouv.fr/daj/guide-pme-commande-publique	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.economie.gouv.fr/dgccrf	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/annonces-de-reduction-de-prix-ce-que-vous-devez-savoir	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-09)	2026-11-30
+https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-regles-du-demarchage-telephonique-simposant-aux-entreprises	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-08)	2026-11-30
+https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/materiaux-au-contact-des-denrees-alimentaires-la-reglementation-pour-les-professionnels	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.economie.gouv.fr/entreprises	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.economie.gouv.fr/entreprises/gerer-sa-micro-entreprise/micro-entreprises-quel-est-le-montant-de-vos-cotisations-sociales	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.economie.gouv.fr/entreprises/mecenat-dons-entreprise	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-04)	2026-11-30
+https://www.economie.gouv.fr/mediateur	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-05)	2026-11-30
+https://www.economie.gouv.fr/mediateur-des-entreprises	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.economie.gouv.fr/mediation-conso	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.economie.gouv.fr/mediation-conso/vous-etes-un-professionnel/choisir-un-mediateur-de-la-consommation/mediateurs	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-09)	2026-11-30
+https://www.economie.gouv.fr/particuliers/impot-sur-revenu-calendrier	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-07)	2026-11-30
+https://www.economie.gouv.fr/particuliers/reduction-impot-don-associations	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (200,201911); check by hand	2026-11-30
+https://www.economie.gouv.fr/tout-savoir-sur-la-facturation-electronique-pour-les-entreprises	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.elmerfem.org/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2024-04)	2026-11-30
+https://www.enseignementsup-recherche.gouv.fr/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (200,202110); check by hand	2026-11-30
+https://www.enseignementsup-recherche.gouv.fr/fr/strategie-science-ouverte-2026-2033	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.euipo.europa.eu/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-01)	2026-11-30
+https://www.euipo.europa.eu/en/academy	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.facebook.com/ads/library/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.fcc.gov/engineering-technology/laboratory-division/general/equipment-authorization	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.fcc.gov/oet/ea/fccid	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.feynmanlectures.caltech.edu/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (err,None); check by hand	2026-11-30
+https://www.flir.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.glassdoor.fr/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (200,202308); check by hand	2026-11-30
+https://www.helloasso.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.hottconsultants.com/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (err,None); check by hand	2026-11-30
+https://www.immigration.interieur.gouv.fr/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.info.gouv.fr/actualite/transparence-des-salaires-regles-et-evolutions-prevues	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.info.gouv.fr/france-2030	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2024-06)	2026-11-30
+https://www.intel.com/content/www/us/en/developer/articles/system-requirements/oneapi-dpcpp/2025.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-06)	2026-11-30
+https://www.intel.com/content/www/us/en/developer/tools/oneapi/fpga-download.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-05)	2026-11-30
+https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.intel.com/content/www/us/en/docs/programmable/683706/24-3-1/deprecated-features-and-functions.html	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.iso.org/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (204,202611); check by hand	2026-11-30
+https://www.iso.org/ISO-IEC-17025-testing-and-calibration-laboratories.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.iso.org/iso-4217-currency-codes.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.iso.org/iso-9001-quality-management.html	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (200,202311); check by hand	2026-11-30
+https://www.iso.org/standard/45975.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.iso.org/standard/59149.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.iso.org/standard/62085.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.iso.org/standard/70918.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.iso.org/standard/72089.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.iso.org/standard/72311.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.iso.org/standard/72424.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.iso.org/standard/72439.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.iso.org/standard/73481.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.iso.org/standard/73934.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.iso.org/standard/74947.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.iso.org/standard/78907.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.joulescope.com/blogs/blog	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.keysight.com/us/en/lib/resources/software-releases/keysight-mcp-server-for-instrument-control.html	bot-blocked	exists: verified by WebFetch	2026-11-30
+https://www.keysight.com/us/en/products/software/pathwave-design-software/pathwave-advanced-design-system.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-07)	2026-11-30
+https://www.legifrance.gouv.fr/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042193573	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-01)	2026-11-30
+https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044944995	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-02)	2026-11-30
+https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/	bot-blocked	exists: verified by WebFetch	2026-11-30
+https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-12)	2026-11-30
+https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-08)	2026-11-30
+https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-04)	2026-11-30
+https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000037701019/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-07)	2026-11-30
+https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000349929	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2024-12)	2026-11-30
+https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032587086	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-03)	2026-11-30
+https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006069570/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-03)	2026-11-30
+https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-11	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.makeitfrom.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.malt.fr/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-09)	2026-11-30
+https://www.mathworks.com/help/matlab/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.mathworks.com/help/matlab/call-python-libraries.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.mathworks.com/help/matlab/matlab-engine-for-python.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.mathworks.com/help/matlab/matlab-unit-test-framework.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-09)	2026-11-30
+https://www.mathworks.com/help/matlab/matlab_prog/plain-text-file-format-for-live-scripts.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-07)	2026-11-30
+https://www.mathworks.com/help/matlab/release-notes.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.mathworks.com/matlabcentral/answers/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.mathworks.com/products/control.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.mathworks.com/products/fixed-point-designer.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-09)	2026-11-30
+https://www.mathworks.com/products/matlab.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.mathworks.com/products/motor-control.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-08)	2026-11-30
+https://www.mathworks.com/products/polyspace.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.mathworks.com/products/signal.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.matweb.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-02)	2026-11-30
+https://www.merriam-webster.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.microchip.com/en-us/products/fpgas-and-plds	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-08)	2026-11-30
+https://www.microchip.com/en-us/products/fpgas-and-plds/fpga-and-soc-design-tools/smarthls-compiler	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-07)	2026-11-30
+https://www.microchip.com/en-us/products/microcontrollers-and-microprocessors/8-bit-mcus/avr-mcus	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2024-09)	2026-11-30
+https://www.modbus.org/specs.php	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-08)	2026-11-30
+https://www.nema.org/standards/view/american-national-standard-for-product-safety-information-in-product-manuals-instructions-and-other-collateral-materials	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-01)	2026-11-30
+https://www.nordicsemi.com/Products/Development-hardware/Power-Profiler-Kit-2	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.nordicsemi.com/Products/Development-tools/nRF-Sniffer-for-Bluetooth-LE	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.pemnet.com/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (202,202611); check by hand	2026-11-30
+https://www.plctalk.net/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.pmi.org/standards/pmbok	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.pnas.org/doi/10.1073/pnas.2422633122	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-07)	2026-11-30
+https://www.printables.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.proz.com/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.raspberrypi.com/documentation/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.raspberrypi.com/documentation/computers/camera_software.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.raspberrypi.com/documentation/computers/config_txt.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#raspberry-pi-bootloader-configuration	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.raspberrypi.com/documentation/microcontrollers/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.raspberrypi.com/documentation/microcontrollers/debug-probe.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.raspberrypi.com/documentation/pico-sdk/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-03)	2026-11-30
+https://www.raspberrypi.com/software/operating-systems/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.scaleway.com/en/pricing/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.scimagojr.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.screamingfrog.co.uk/seo-spider/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.siliconexpert.com/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.tek.com/en/documents/primer/abcs-probes	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.theswamp.org/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-09)	2026-11-30
+https://www.ti.com/lit/slyw038	bot-blocked	exists: verified by WebFetch (302 to TI literature resolver baseLitId=slyw038 (login wall))	2026-11-30
+https://www.ti.com/lit/slyy137	bot-blocked	exists: verified by WebFetch (302 to TI literature resolver baseLitId=slyy137 (login wall))	2026-11-30
+https://www.traceparts.com/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (202,202610); check by hand	2026-11-30
+https://www.trados.com/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (202,202611); check by hand	2026-11-30
+https://www.unrealengine.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.unrealengine.com/en-US/faq	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-04)	2026-11-30
+https://www.upwork.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.visale.fr/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.webpagetest.org/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-08)	2026-11-30
+https://www.wordfence.com/threat-intel/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (202,202611); check by hand	2026-11-30
+https://crates.io/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.fda.gov/regulatory-information/search-fda-guidance-documents/applying-human-factors-and-usability-engineering-medical-devices	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.nxp.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.nxp.com/docs/en/user-guide/UM10204.pdf	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+http://app	placeholder	example/template URL, not a link	2026-11-30
+http://host:port/v1	placeholder	example/template URL, not a link	2026-11-30
+http://up	placeholder	example/template URL, not a link	2026-11-30
+http://up/	placeholder	example/template URL, not a link	2026-11-30
+http://x/b/c	placeholder	example/template URL, not a link	2026-11-30
+https://$host$request_uri	placeholder	example/template URL, not a link	2026-11-30
+https://book.hacktricks.wiki/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://euipo.europa.eu/ec2/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-09)	2026-11-30
+https://ez.analog.com/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://ez.analog.com/design-tools-and-calculators/ltspice/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-07)	2026-11-30
+https://gerber-viewer.ucamco.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-07)	2026-11-30
+https://host/	placeholder	example/template URL, not a link	2026-11-30
+https://host/owner/repo#tag	placeholder	example/template URL, not a link	2026-11-30
+https://host/path	placeholder	example/template URL, not a link	2026-11-30
+https://isabelle.in.tum.de/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://new.example	placeholder	example/template URL, not a link	2026-11-30
+https://old.example	placeholder	example/template URL, not a link	2026-11-30
+https://wiki.st.com/stm32mcu/wiki/Main_Page	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-04)	2026-11-30
+https://wiki.st.com/stm32mcu/wiki/STM32StepByStep:Getting_started_with_STM32_:_STM32_step_by_step	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-04)	2026-11-30
+https://www.analog.com/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (200,200904); check by hand	2026-11-30
+https://www.analog.com/en/product-category/battery-management.html	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.analog.com/en/product-category/motor-and-motion-control.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-07)	2026-11-30
+https://www.analog.com/en/resources/analog-dialogue.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-08)	2026-11-30
+https://www.analog.com/en/resources/app-notes.html	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.analog.com/en/resources/design-tools-and-calculators/ltpowercad.html	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-09)	2026-11-30
+https://www.analog.com/en/resources/reference-designs.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-03)	2026-11-30
+https://www.analog.com/en/resources/technical-articles.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2024-12)	2026-11-30
+https://www.analog.com/en/resources/technical-articles/ltspice-using-meas-and-step-commands-to-calculate-efficiency.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-02)	2026-11-30
+https://www.analog.com/en/resources/technical-books/linear-circuit-design-handbook.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-02)	2026-11-30
+https://www.analog.com/en/resources/technical-books/mixed-signal-dsp-design-techniques.html	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.analog.com/en/resources/technical-books/op-amp-applications-handbook.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-07)	2026-11-30
+https://www.autoentrepreneur.urssaf.fr/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.cea.urssaf.fr/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2025-12)	2026-11-30
+https://www.cesu.urssaf.fr/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (200,201710); check by hand	2026-11-30
+https://www.chiark.greenend.org.uk/~sgtatham/putty/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (None,None); check by hand	2026-11-30
+https://www.chiark.greenend.org.uk/~sgtatham/putty/docs.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.dguv.de/ifa/praxishilfen/practical-solutions-machine-safety/software-sistema/index.jsp	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.languefrancaise.cfwb.be/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.softwareheritage.org/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.st.com/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-06)	2026-11-30
+https://www.st.com/content/st_com/en/support/learning/stm32-education.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-03)	2026-11-30
+https://www.st.com/content/st_com/en/support/learning/stm32-education/stm32-moocs.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-04)	2026-11-30
+https://www.st.com/en/development-tools/stm32cubeclt.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.st.com/en/development-tools/stm32cubeide.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.st.com/en/development-tools/stm32cubemx.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.st.com/en/development-tools/stm32cubeprog.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.st.com/en/development-tools/stsw-link007.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-07)	2026-11-30
+https://www.st.com/en/embedded-software/x-cube-mcsdk.html	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-11)	2026-11-30
+https://www.stylemanual.gov.au/	bot-blocked	exists: blocks scripts; Wayback snapshot HTTP 200 (2026-10)	2026-11-30
+https://www.toastmasters.org/	bot-blocked	exists: verified by WebFetch	2026-11-30
+https://www.urssaf.fr/	unconfirmed	blocks scripts; no recent Wayback 200 snapshot (200,202107); check by hand	2026-11-30
+https://…	placeholder	example/template URL, not a link	2026-11-30
+https://…/1200x630.png	placeholder	example/template URL, not a link	2026-11-30
+https://github.com/FocusedObjective/FocusedObjective.Resources	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/OTRF/Security-Datasets	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/RazrFalcon/cargo-bloat	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/ThePhD/sol2	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/arkypita/LaserGRBL	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/azonenberg/pcb-checklist	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/brendangregg/FlameGraph	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/btford/write-good	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/cmsis-svd/cmsis-svd-data	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/danvk/source-map-explorer	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/dastergon/postmortem-templates	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/ers35/luastatic	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/giltene/wrk2	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/google-research/tuning_playbook	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/jameslzhu/riscv-card	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/jlevy/the-art-of-command-line	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/kelseyhightower/kubernetes-the-hard-way	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/leveldown-security/SVD-Loader-Ghidra	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/mathnet/mathnet-numerics	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/meekrosoft/fff	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/nccgroup/PMapper	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/npat-efault/picocom	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/npryce/adr-tools	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/openhwgroup/force-riscv	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/platformio/platformio-vscode-ide	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/pond3r/ggpo	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/rcolyer/threads-scad	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/rxi/classic	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/rxi/json.lua	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/ticarpi/jwt_tool	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/tiran/defusedxml	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/wg/wrk	stable	finished/stable reference; not archived, still canonical	2026-11-30
+https://github.com/redpanda-data/redpanda	archived-kept	cited as an example of an archived repo found by the catalog check	2026-11-30
+https://github.com/riscv-software-src/riscof	archived-kept	cited as an example of an archived repo found by the catalog check	2026-11-30

@@ -1,0 +1,5099 @@
+{
+ "3d-printing": {
+  "date": "2026-11-30",
+  "references": [
+   "Prusa Knowledge Base",
+   "OrcaSlicer calibration wiki",
+   "Klipper docs: pressure advance / resonance compensation"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 5,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "3d-scanning-photogrammetry": {
+  "date": "2026-11-30",
+  "references": [
+   "COLMAP documentation",
+   "Meshroom manual",
+   "VDI/VDE 2634 Part 2/3 (catalogue)",
+   "Epic Games: realityscan.com/license",
+   "Creaform HandySCAN 3D technical specifications",
+   "Revopoint MINI 2 specifications",
+   "ZEISS Quality Forum: VDI/VDE 2634 acceptance per measuring volume"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed | 2026-11-30 open-issue pass: Accuracy column tied to vendor sheets (Revopoint MINI 2 0.05 mm accuracy/0.02 mm precision; Creaform HandySCAN BLACK Elite 0.025 mm + volumetric term); ATOS limits stated as per-sensor VDI/VDE 2634-3 acceptance values; LiDAR and photogrammetry figures labelled rule of thumb; RealityScan terms verified (free < US$1M revenue past 12 months, ~US$1,250/seat/yr).",
+  "open_issues": ""
+ },
+ "academic-writing": {
+  "date": "2026-11-30",
+  "references": [
+   "ANR: La science ouverte (anr.fr)",
+   "MESRE: Stratégie de science ouverte 2026-2033 (launch release, Sept 2026)",
+   "arXiv: TeX submission guide",
+   "ICMJE Recommendations"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added ICMJE to resources (authorship/AI disclosure source); claims on L533-4, ANR CC BY/HAL and SSO 2026-2033 verified",
+  "open_issues": ""
+ },
+ "accounting-tax-france": {
+  "date": "2026-11-30",
+  "references": [
+   "service-public: F31808 facturation électronique (verified 11 Aug 2026)",
+   "service-public: F21746 franchise en base TVA (2026)",
+   "service-public: F23575 impôt sur les sociétés (Feb 2026)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; e-invoicing calendar and mentions, VAT franchise thresholds, IS 15%/42,500/€10M and €3,000 acompte threshold verified",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 1
+  }
+ },
+ "administrative-procedures-france": {
+  "date": "2026-11-30",
+  "references": [
+   "Légifrance: CRPA art. L231-1 (silence vaut acceptation)",
+   "Conseil d'État: CE Ass. 13 juillet 2016 Czabaj",
+   "service-public.gouv.fr: recours administratifs"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "Sources not re-fetched this pass (stable law checked from known texts); no Télérecours/ANTAI deadline figures re-verified",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 5,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "ai-act-compliance": {
+  "date": "2026-11-30",
+  "references": [
+   "EUR-Lex: Reg. 2024/1689 and Reg. 2026/1744 (OJ 24 July 2026, in force 27 July 2026)",
+   "Cuatrecasas summary of Omnibus dates (Annex III 2 Dec 2027, Annex I 2 Aug 2028, Art 50(2) legacy 2 Dec 2026)",
+   "Commission AI Act Service Desk"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; Omnibus dates confirmed",
+  "open_issues": "French national authority designation still pending; nudifier-ban application date taken from secondary sources",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "altium-designer": {
+  "date": "2026-11-30",
+  "references": [
+   "Altium: Release notes for Altium Designer (26.12.2, 19 Nov 2026; 26.8-26.11 entries)",
+   "Altium: Query Language Reference / PCB query functions",
+   "Altium: Scripting docs (running scripts)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Attributed 128 signal layers to 26.8 and OrCAD engine to 26.9 (not 26.10); Rule Sets no longer labelled open beta",
+  "open_issues": ""
+ },
+ "analog-circuit-design": {
+  "date": "2026-11-30",
+  "references": [
+   "TI: Analog Engineer's Pocket Reference (SLYW038)",
+   "TI SBOA128 EMIRR",
+   "ADI: Op Amp Applications Handbook",
+   "Horowitz & Hill AoE 3rd ed."
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; recomputed CMRR (0.1%, G=1 -> 54 dB), 1 kOhm noise 4.07 nV/rtHz, 1.57 ENBW factor",
+  "open_issues": ""
+ },
+ "analog-ic-design": {
+  "date": "2026-11-30",
+  "references": [
+   "Jespers & Murmann: Systematic Design of Analog CMOS Circuits Using Pre-Computed Lookup Tables (gm/ID ranges, 1/(n·U_T) ceiling)",
+   "Pelgrom 1989 IEEE JSSC: matching model",
+   "Razavi: Design of Analog CMOS ICs 2nd ed. (Miller OTA compensation)",
+   "Jespers & Murmann, CUP 2017, doi:10.1017/9781108125840",
+   "Pelgrom et al. IEEE JSSC 1989, doi:10.1109/JSSC.1989.572629",
+   "NIST/SEMATECH e-Handbook 7.2.3.1",
+   "Hanley & Lippman-Hand JAMA 1983"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed | 2026-11-30 open-issue pass: Added DOI-linked Jespers & Murmann (CUP 2017) and Pelgrom 1989 JSSC; MC guidance now traced: σ-precision from NIST e-Handbook 7.2.3.1 chi-square interval, yield run count from the rule of three (Hanley & Lippman-Hand 1983), with worked 3σ example (~1,100 runs).",
+  "open_issues": ""
+ },
+ "api-design": {
+  "date": "2026-11-30",
+  "references": [
+   "IETF: draft-ietf-httpapi-idempotency-key-header-09",
+   "Standard Webhooks: spec/standard-webhooks.md",
+   "IETF: RFC 9457 Problem Details",
+   "OpenAPI Initiative: OAS 3.2.0"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added 400 for missing required Idempotency-Key (per draft-09)",
+  "open_issues": ""
+ },
+ "application-notes": {
+  "date": "2026-11-30",
+  "references": [
+   "NIST SP 811 (units)",
+   "BIPM SI Brochure",
+   "TI and ADI application-note libraries (structure practice)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added hazard/limits and tested-standards rule (no implied certification)",
+  "open_issues": ""
+ },
+ "arduino-development": {
+  "date": "2026-11-30",
+  "references": [
+   "GitHub releases: arduino/arduino-ide (2.3.11)",
+   "GitHub releases: arduino/arduino-cli (1.6.0, 1.4 profile cmds, 1.3 dir: libs)",
+   "GitHub releases: espressif/arduino-esp32 (4.0.0)",
+   "Arduino: docs.arduino.cc sketch project file"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (versions verified)",
+  "open_issues": ""
+ },
+ "asic-implementation": {
+  "date": "2026-11-30",
+  "references": [
+   "FOSSi Foundation: LibreLane announcement (2025-08-17)",
+   "github.com/fossi-foundation/ciel README",
+   "OpenROAD-flow-scripts docs (flow variables)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (LibreLane/Efabless shutdown/ciel verified)",
+  "open_issues": "IR-drop 5-10% and ATPG 98-99% are practitioner rules of thumb, not standard-sourced"
+ },
+ "asking-clarifying-questions": {
+  "references": [
+   "Anthropic: Claude Code best practices (interview-me / SPEC.md pattern)",
+   "Pew Research: Writing survey questions",
+   "NN/g: survey best practices (leading, double-barreled questions)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "association-france": {
+  "date": "2026-11-30",
+  "references": [
+   "BOFiP: franchise impôts commerciaux 81,051 € (actu 5 Aug 2026)",
+   "BOFiP: BOI-IR-RICI-250-30 (75% ceiling €2,000, LF 2026 art. 28)",
+   "Code du travail L1272-1 / URSSAF CEA (secondary sources)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "CEA: replaced unverified 'up to 9 FTE' with 'long limited to 9 FTE, cap may have been lifted, check cea.urssaf.fr'",
+  "open_issues": "CEA current size cap not confirmed on an official page (cea.urssaf.fr unreachable)",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "audacity": {
+  "references": [
+   "Audacity changelog (audacityteam.org/changelog: 4.0.2 2 Nov 2026, 3.7.9 1 Sep 2026)",
+   "Audacity source au3-dynamic-range-processor (3.6+ Compressor/Limiter params) and LegacyCompressorBase.cpp",
+   "Audacity Manual: Scripting Reference / Legacy Compressor / Legacy Limiter",
+   "EBU R128 / Apple and Spotify loudness specs (-23 / -16 / -14 LUFS, -1 dBTP)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Pipe script used pre-3.6 Compressor/Limiter parameter names that fail in 3.6+/3.7: rewritten with thresholdDb/compressionRatio/attackMs/makeupTargetDb, LegacyCompressor/LegacyLimiter noted; sources added",
+  "open_issues": "New-limiter scripting params verified from source, not from an official scripting doc",
+  "date": "2026-11-30"
+ },
+ "authentication-authorization": {
+  "date": "2026-11-30",
+  "references": [
+   "OWASP: Password Storage Cheat Sheet",
+   "NIST: SP 800-63B-4 (final, Aug 2025)",
+   "IETF: RFC 9700 OAuth 2.0 Security BCP"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; Argon2id/scrypt/bcrypt/PBKDF2 parameters and 800-63B-4 length/AAL2/PSTN rules verified",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 1
+  }
+ },
+ "autocad": {
+  "date": "2026-11-30",
+  "references": [
+   "Autodesk: What's New in AutoCAD 2027 (help.autodesk.com)",
+   "Autodesk: About Managed .NET Compatibility 2027",
+   "Autodesk blog: AutoCAD 2027 SDK for plugin developers"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (2027 / .NET 10 / binary break confirmed)",
+  "open_issues": ""
+ },
+ "automotive-electronics": {
+  "date": "2026-11-30",
+  "references": [
+   "ISO: ISO 16750-2:2023 catalogue page (5th ed., load dump clause 4.6.4)",
+   "AUTOSAR: R25-11 release notice",
+   "UNECE WP.29 R155/R156",
+   "AEC-Q104 Rev A (2025) via trade press"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added AUTOSAR R25-11 notice to resources",
+  "open_issues": "aecouncil.com unreachable (TLS failure); AEC-Q104 Rev A confirmed only via secondary source; AUTOSAR R26-11 may have shipped late Nov 2026"
+ },
+ "backup-disaster-recovery": {
+  "date": "2026-11-30",
+  "references": [
+   "NIST: SP 800-34 Rev.1 Contingency Planning Guide",
+   "AWS: S3 Object Lock docs (governance vs compliance)",
+   "PostgreSQL: pg_combinebackup / backup docs (PG 17 incrementals)",
+   "CISA: #StopRansomware guide",
+   "AWS S3 Object Lock docs",
+   "PostgreSQL docs 25.3.3 and WAL summarization settings",
+   "CISA #StopRansomware Guide",
+   "NIST SP 800-34 Rev.1"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; RPO/RTO/MTD, Object Lock modes and PG17 incremental commands verified | 2026-11-30 open-issue pass: Fetched and verified AWS Object Lock (governance bypass needs permission + header, console sends it by default; compliance not shortenable even by root), PostgreSQL 25.3.3 incremental backup + summarize_wal, CISA ransomware guide, NIST SP 800-34 Rev.1 still final; added the fetched pages to resources.md.",
+  "open_issues": ""
+ },
+ "battery-systems": {
+  "date": "2026-11-30",
+  "references": [
+   "IATA: DGR 66 significant changes (PI 966 30% SoC > 2.7 Wh mandatory 2026)",
+   "IATA Lithium Battery Guidance Document",
+   "EUR-Lex: Regulation (EU) 2023/1542 Art. 11 (18 Feb 2027)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added IATA DGR 66 significant-changes source to resources",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 6,
+   "errors_found_and_fixed": 1
+  }
+ },
+ "blender": {
+  "references": [
+   "Blender developer docs: 5.0 Python API release notes (BLENDER_EEVEE id, scene.compositing_node_group, Z->Depth, bpy.props dict access removed)",
+   "Blender developer docs: 5.2 LTS Python API notes (GN modifier properties.inputs, gpu.init, Compare/Random Value sockets)",
+   "Blender 5.3 release coverage (10 Nov 2026: Vulkan default, macOS 13 min, Gaussian splats)",
+   "Blender Manual: command line arguments"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Removed unverifiable 5.3 'PropertyGroup.name read-only' breaking change; replaced with verified 5.3 changes (Vulkan default, macOS 13); 5.2/5.3 notes added to resources",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "bootloaders-ota": {
+  "date": "2026-11-30",
+  "references": [
+   "GitHub releases: mcu-tools/mcuboot (v2.4.0)",
+   "Arm: ARMv7-M ARM (VTOR alignment)",
+   "EUR-Lex: Regulation (EU) 2024/2847 CRA application dates"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "branching-and-versioning": {
+  "date": "2026-11-30",
+  "references": [
+   "DORA: Trunk-based development capability",
+   "SemVer 2.0.0",
+   "GitHub Docs: managing a merge queue"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (DORA thresholds verified)",
+  "open_issues": ""
+ },
+ "build-systems": {
+  "date": "2026-11-30",
+  "references": [
+   "Kitware: cmake-presets(7) CMake 4.5.1",
+   "Bazel: Bzlmod migration guide",
+   "Apache Maven: 4.0.0 release-candidate notes"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (presets schema 6/8/13 and CMake 4.5 current verified; Bazel 9 WORKSPACE removal verified; Maven 4 still RC)",
+  "open_issues": ""
+ },
+ "business-inquiries-quotes": {
+  "date": "2026-11-30",
+  "references": [
+   "entreprendre.service-public.gouv.fr: F31144 Devis obligatoire",
+   "impots.gouv.fr / economie.gouv.fr: facturation électronique calendar",
+   "service-public.gouv.fr: F31187 acompte/arrhes"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added car rental to devis-obligatoire list; e-invoicing issuance calendar (large/ETI 2026, SMEs 2027); impots.gouv ref",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "business-strategy-planning": {
+  "date": "2026-11-30",
+  "references": [
+   "Practice canon: Lean Canvas / Business Model Canvas (Strategyzer)",
+   "Sean Ellis PMF survey (40% rule)",
+   "Bpifrance Création: business plan guidance",
+   "justice.fr: achat à distance, livraison",
+   "DGCCRF: Livraison",
+   "entreprendre.service-public.gouv.fr"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None | 2026-11-30 open-issue pass: Added Limits section: not legal/tax/investment advice, regulated-activity and personal-guarantee check, French consumer-law rules for pre-orders/deposits (30-day default delivery, 14-day refund, Code de la consommation L216-1 to L216-8), forecasts labelled as assumptions.",
+  "open_issues": ""
+ },
+ "c-programming": {
+  "date": "2026-11-30",
+  "references": [
+   "OpenSSF: Compiler Options Hardening Guide for C and C++",
+   "GCC: C status page",
+   "SEI: CERT C Coding Standard"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Hardening row aligned with OpenSSF baseline: added -fstrict-flex-arrays=3, -ftrivial-auto-var-init=zero, -z noexecstack, and the _FORTIFY_SOURCE/ASan incompatibility",
+  "open_issues": ""
+ },
+ "cad-modeling": {
+  "date": "2026-11-30",
+  "references": [
+   "ISO 22081:2021 (replaces ISO 2768-2)",
+   "ISO 10303-242 STEP AP242",
+   "build123d / CadQuery GitHub releases"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "career-correspondence": {
+  "date": "2026-11-30",
+  "references": [
+   "service-public.gouv.fr: F19030 Rupture conventionnelle",
+   "Unédic: assurance chômage, ce qui change le 1er septembre 2026",
+   "Légifrance: Code du travail L1221-26, L1243-2"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "RC indemnity floor now legal or conventional if higher; added Unédic 2026 RC/ARE source",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 6,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "cdc-reset-design": {
+  "date": "2026-11-30",
+  "references": [
+   "AMD UG903: Exceptions priority (clock groups > false path > max/min delay > multicycle)",
+   "Cummings SNUG 2002: Simulation and Synthesis Techniques for Asynchronous FIFO Design (full condition)",
+   "AMD UG949: CDC constraints, active-high sync reset"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "cfd-simulation": {
+  "date": "2026-11-30",
+  "references": [
+   "ASME V&V 20",
+   "Celik et al. 2008 ASME JFE GCI procedure",
+   "OpenFOAM ESI and Foundation user guides",
+   "NASA Turbulence Modeling Resource"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "ci-cd-pipelines": {
+  "date": "2026-11-30",
+  "references": [
+   "GitHub Docs: Securely using pull_request_target (2 Dec 2026 enforcement)",
+   "GitHub Docs: Lock workflow dependencies + changelog 2026-10-28 lockfiles GA",
+   "actions/cache RELEASES (Feb 2025 cache service cutover)",
+   "SLSA v1"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "actions/cache cutoff corrected (v3.4.0/v4.2.0+ still work, not v4-only); lockfile verify step made concrete (gh actions-lock --verify, pre-1.0 pin); 2 refs added",
+  "open_issues": ""
+ },
+ "citizen-rights-france": {
+  "date": "2026-11-30",
+  "references": [
+   "service-public.gouv.fr: A19003 appels commerciaux (opt-in since 11 Aug 2026, end of Bloctel)",
+   "economie.gouv.fr/DGCCRF: démarchage téléphonique fiches (loi 2025-594, décret 2026-662)",
+   "service-public.gouv.fr: F2042 logement décent (DPE G/F/E calendar)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added A19003 source for the phone-canvassing opt-in rule",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 6,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "cloud-architecture-finops": {
+  "date": "2026-11-30",
+  "references": [
+   "ANSSI: SecNumCloud referential 3.2 and qualified list",
+   "Thales/S3NS: SecNumCloud qualification Dec 2025",
+   "EUR-Lex: Data Act Reg. 2023/2854 Art. 29 (switching charges from 12 Jan 2027)",
+   "AWS Well-Architected / DR whitepaper"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added S3NS qualification source; Bleu still in qualification (target end-2026) confirmed",
+  "open_issues": "Bleu status may change within weeks; skill already says check live ANSSI list"
+ },
+ "cloud-security-review": {
+  "date": "2026-11-30",
+  "references": [
+   "CIS: Benchmarks",
+   "AWS: IAM root access management and Organizations RCP docs",
+   "GitHub: OIDC hardening for cloud trust policies"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Removed duplicate CIS Benchmarks entry in resources.md",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "code-review": {
+  "date": "2026-11-30",
+  "references": [
+   "Google eng-practices: code review developer guide (looking-for, speed, standard)",
+   "OWASP: Code Review Guide"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (approval bar and one-business-day response match Google eng-practices)",
+  "open_issues": ""
+ },
+ "codebase-migration": {
+  "date": "2026-11-30",
+  "references": [
+   "Google: Software Engineering at Google ch.22 Large-Scale Changes",
+   "Go: Go 1.26 release notes (go fix modernizers, //go:fix inline)",
+   "OpenRewrite docs"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (500-edit threshold, unfunded mandates and go fix 1.26 verified)",
+  "open_issues": ""
+ },
+ "codebase-onboarding": {
+  "date": "2026-11-30",
+  "references": [
+   "AGENTS.md: agents.md (nearest file precedence)",
+   "GitHub Docs: CODEOWNERS and linguist-generated",
+   "Tornhill: Your Code as a Crime Scene (hotspots)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added safety line: read install/build scripts before running in an unfamiliar repo; never echo or commit found secrets",
+  "open_issues": ""
+ },
+ "cold-outreach-networking": {
+  "date": "2026-11-30",
+  "references": [
+   "CNIL: recommandation pixels de suivi dans les courriels (14 Apr 2026)",
+   "CNIL: prospection commerciale par téléphone (opt-in 11 Aug 2026)",
+   "CNIL: sanction KASPR 240 000 EUR",
+   "Google: email sender guidelines"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "No error found; added CNIL phone-prospecting source",
+  "open_issues": ""
+ },
+ "collaborative-checkpoints": {
+  "references": [
+   "Anthropic: Building effective agents (human checkpoints)",
+   "Microsoft: Guidelines for Human-AI Interaction",
+   "Basecamp Shape Up: Show Progress (hill charts)",
+   "MADR (adr.github.io)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "company-creation-france": {
+  "date": "2026-11-30",
+  "references": [
+   "service-public: F36232 cotisations micro-entrepreneur (2026 rates 12.3/21.2/25.6/23.2%)",
+   "service-public: F11677 ACRE 2026",
+   "impots.gouv.fr: versement libératoire RFR ceiling"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Versement libératoire ceiling: added 2026 value €29,315 (RFR 2024) next to €29,579 for 2027; added F36232 and VL sources",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "complaints-claims-correspondence": {
+  "date": "2026-11-30",
+  "references": [
+   "service-public.gouv.fr: A15398 taux de l'intérêt légal (arrêté 26 juin 2026)",
+   "entreprendre.service-public.gouv.fr: A19062 / décret 2026-96 injonction de payer",
+   "entreprendre.service-public.gouv.fr: F23211 pénalités de retard B2B"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "No error found; H2 2026 rates (2.75/6.84, 8.25, 12.40) and 3-month IP service verified",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "computer-vision": {
+  "date": "2026-11-30",
+  "references": [
+   "Roboflow: rf-detr README License section (GitHub, Nov 2026)",
+   "Ultralytics: ultralytics README/AGPL-3.0 license (YOLOv8/11/26)",
+   "GitHub license metadata: SAM 2 (Apache-2.0), SAM 3/DINOv3 (custom), AlbumentationsX (AGPL-3.0), albumentations (MIT, archived)",
+   "EUR-Lex: Regulation (EU) 2024/1689 Art. 5"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "RF-DETR licence row made precise: Atto/Femto/Pico/XL/2XL detection are PML 1.0, not Apache; added RF-DETR and Ultralytics licence links",
+  "open_issues": ""
+ },
+ "concise-communication": {
+  "references": [
+   "Google eng-practices: How to write code review comments (Nit/Optional/FYI)",
+   "digital.gov Federal Plain Language Guidelines",
+   "Microsoft Writing Style Guide"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "concurrency-programming": {
+  "date": "2026-11-30",
+  "references": [
+   "Python: free-threading HOWTO",
+   "Go: race detector article and Go 1.25 release notes",
+   "OpenJDK: JEP 491"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Free-threaded single-thread overhead corrected from ~5-10% to ~1-8% (HOWTO pyperformance figure)",
+  "open_issues": ""
+ },
+ "containers-kubernetes": {
+  "date": "2026-11-30",
+  "references": [
+   "Kubernetes: v1.35 release (in-place resize GA, cgroup v1 failCgroupV1=true)",
+   "Kubernetes blog: Ingress NGINX retirement (Mar 2026)",
+   "Kubernetes: releases page (1.37/1.36/1.35 supported)",
+   "Kubernetes: Pod Security Standards"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added releases page and cgroup v2 shift blog to resources; content verified correct",
+  "open_issues": ""
+ },
+ "context-efficiency": {
+  "references": [
+   "Anthropic docs: Prompt caching (tools->system->messages hierarchy, 5 min default TTL, 1 h option, tool changes invalidate all)",
+   "Claude Code docs: Best practices (/clear after two failed corrections)",
+   "Anthropic: Effective context engineering for AI agents",
+   "Liu et al. 2023 Lost in the Middle (TACL 2024)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed (cache order, TTL and restart rule verified)",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "contracts-france": {
+  "date": "2026-11-30",
+  "references": [
+   "Légifrance: Code civil art. 1112-1, 1171, 1195, 2224",
+   "Légifrance: Code de la consommation L218-2; Code de commerce L442-1, L133-6"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "Articles checked against known current text, not re-fetched this pass",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 5,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "control-systems": {
+  "date": "2026-11-30",
+  "references": [
+   "python-control docs: stability_margins (gm, pm, sm=1/Ms)",
+   "Skogestad: SIMC PID tuning rules (J. Process Control 2003)",
+   "Åström & Murray: Feedback Systems (margins, sampling, anti-windup)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added first-hardware-run safety line (limits, low gains, independent e-stop); linked python-control stability_margins | 2026-11-30 follow-up: added safety/legal limits line.",
+  "open_issues": "Safety: only one line on hardware/actuator hazards; no functional-safety pointer (IEC 61508/ISO 13849) for machines"
+ },
+ "cpp-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "isocpp.org: Standard status (C++26 not yet published)",
+   "GCC: GCC 16 porting guide (gnu++20 default)",
+   "C++ Core Guidelines",
+   "OpenSSF: Compiler Options Hardening Guide"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (GCC 16 gnu++20 default and C++26 status verified; hardening delegates to c-programming, updated there)",
+  "open_issues": ""
+ },
+ "crypto-review": {
+  "date": "2026-11-30",
+  "references": [
+   "NIST: IR 8547 Transition to PQC Standards (final, Oct 2026)",
+   "OWASP: Password Storage Cheat Sheet",
+   "NIST: SP 800-38D (GCM nonce limits)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; IR 8547 confirmed final Oct 2026 (deprecate 2030, disallow 2035)",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "csharp-dotnet": {
+  "date": "2026-11-30",
+  "references": [
+   "Microsoft: .NET support policy (.NET 10 LTS, .NET 11 STS GA 2026-11-10, .NET 8/9 EOS 2026-11-10)",
+   "Microsoft Learn: What's new in C# 15",
+   "OWASP: Password Storage Cheat Sheet (PBKDF2 600k)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (versions and support dates verified)",
+  "open_issues": ""
+ },
+ "css-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "W3C WebDX: web-features data (Baseline statuses, Nov 2026)",
+   "MDN: CSS reference",
+   "web.dev: Baseline"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (every Baseline widely/newly/not-Baseline claim matched web-features data)",
+  "open_issues": ""
+ },
+ "cultural-adaptation": {
+  "date": "2026-11-30",
+  "references": [
+   "W3C Internationalization: Personal names around the world",
+   "Unicode CLDR: week and calendar data",
+   "EUR-Lex: Directive 98/6/EC art. 6a (Omnibus prior-price rule)",
+   "European Commission: adequacy decisions",
+   "DigiChina PIPL translation",
+   "State Council Gazette: Map Management Regulations 2016",
+   "India Criminal Law Amendment Act 1961"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "No error found | 2026-11-30 follow-up: added safety/legal limits line. | 2026-11-30 open-issue pass: Added data-transfer decision rule (EU adequacy list incl. Brazil Jan 2026, SCC + TIA, PIPL transfer routes) and map-law rule with sources (China Map Management Regulations 2016, India Criminal Law Amendment Act 1961 s.2(2)).",
+  "open_issues": ""
+ },
+ "data-analysis-statistics": {
+  "date": "2026-11-30",
+  "references": [
+   "NIST/SEMATECH e-Handbook: 4-plot (sec. 1.3.3.32)",
+   "SciPy docs: scipy.stats.bootstrap (default BCa, 9999 resamples)",
+   "Kohavi, Tang, Xu: Trustworthy Online Controlled Experiments (SRM, Twyman's law)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "No errors found; verified 4-plot, Welch, bootstrap, SRM threshold against references",
+  "open_issues": ""
+ },
+ "data-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "dbt Labs: licensing FAQ (Sept 2026 update)",
+   "Soda: soda-core LICENSE (ELv2)",
+   "Apache Airflow: releases (3.4.0)",
+   "Apache Iceberg: spec v3"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "dbt licensing corrected: dbt v2 GA = dbt OSS (Apache-2.0) + proprietary dbt; Core 1.x ends at 1.13; resources row updated and licensing FAQ added",
+  "open_issues": ""
+ },
+ "data-visualization": {
+  "date": "2026-11-30",
+  "references": [
+   "W3C: Understanding WCAG 2.2 SC 1.4.11 Non-text Contrast",
+   "matplotlib docs: Choosing colormaps",
+   "GitHub license metadata: Grafana AGPL-3.0, Superset Apache-2.0, Evidence MIT, Plot ISC, Altair BSD-3, Plotly MIT"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "No errors found; licences and WCAG thresholds verified",
+  "open_issues": ""
+ },
+ "databases-sql": {
+  "date": "2026-11-30",
+  "references": [
+   "PostgreSQL: versioning policy (19.0 released 2026-11-19)",
+   "PostgreSQL: 18 and 19 release notes",
+   "PgBouncer: config docs (max_prepared_statements)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added PG19 REPACK (CONCURRENTLY) / pg_repack for bloat without blocking; PG19 release notes added to resources",
+  "open_issues": ""
+ },
+ "datasheet-component-selection": {
+  "date": "2026-11-30",
+  "references": [
+   "TI SPRA953 thermal metrics",
+   "JEDEC J-STD-020/J-STD-033",
+   "AEC documents list"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": ""
+ },
+ "decision-briefs": {
+  "references": [
+   "MADR 4 template (adr.github.io/madr: decision drivers, considered options, consequences, confirmation)",
+   "Nygard: Documenting Architecture Decisions",
+   "AWS S3 pricing (Standard ~0.023 USD/GB-month)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "deep-research": {
+  "date": "2026-11-30",
+  "references": [
+   "PRISMA: PRISMA 2020 statement site",
+   "Cochrane Handbook (training.cochrane.org/handbook)",
+   "SIFT (Caulfield)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; PRISMA 2020 confirmed current",
+  "open_issues": ""
+ },
+ "design-for-manufacturing": {
+  "date": "2026-11-30",
+  "references": [
+   "ISO 2768-1 / ISO 22081 (catalogue)",
+   "Protolabs design guidelines",
+   "PEM self-clinching fastener tables"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": "Process thresholds are rules of thumb from bureau guides, not standards"
+ },
+ "design-verification": {
+  "date": "2026-11-30",
+  "references": [
+   "IEEE SA: IEEE 1800.2-2020 active standard page",
+   "cocotb docs: Upgrading to cocotb 2.0",
+   "CHIPS Alliance: initial four-state implementation in Verilator (--fourstate experimental)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (1800.2-2020 still current; cocotb 2.0 API claims verified)",
+  "open_issues": ""
+ },
+ "desktop-gui-development": {
+  "date": "2026-11-30",
+  "references": [
+   "CA/Browser Forum: Code Signing Baseline Requirements (ballot CSC-31, 460 days)",
+   "Microsoft Learn: Azure Artifact Signing quickstart/FAQ (eligibility)",
+   "Apple: Notarizing macOS software before distribution",
+   "Electron: security checklist"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added 460-day max code-signing cert validity since 2026-03-01 to packaging-signing.md; CA/B Forum BR added to resources",
+  "open_issues": ""
+ },
+ "detection-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "MITRE: ATT&CK updates page (v20 current, Oct 2026)",
+   "SigmaHQ: Sigma specification v2",
+   "Suricata docs"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; ATT&CK v18 Detection Strategies/Analytics model still current in v20",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 1
+  }
+ },
+ "digital-logic-design": {
+  "date": "2026-11-30",
+  "references": [
+   "NXP UM10204 I2C spec (R_max = t_r/0.8473 C_b, 3 mA I_OL)",
+   "ST AN2867 oscillator design (gain margin >= 5)",
+   "TI SCEA035 level translation",
+   "ADI MT-008 jitter/SNR"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; recomputed jitter SNR (64 dB) and flight time",
+  "open_issues": ""
+ },
+ "digital-marketing": {
+  "date": "2026-11-30",
+  "references": [
+   "CNIL: audience measurement exemption conditions",
+   "EUR-Lex: Directive 2024/825 (EmpCo, applies 27 Sept 2026)",
+   "EUR-Lex: Regulation 2024/900 (TTPA)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": ""
+ },
+ "distributed-systems": {
+  "date": "2026-11-30",
+  "references": [
+   "Apache Kafka: 4.2 upgrade notes and release announcement (share groups production-ready, 4.2.1 fix)",
+   "AWS Builders' Library: timeouts, retries and backoff with jitter",
+   "Google SRE book: handling overload / addressing cascading failures"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (Kafka share-group status and 4.2.1 advice verified)",
+  "open_issues": ""
+ },
+ "docs-as-code": {
+  "date": "2026-11-30",
+  "references": [
+   "Material for MkDocs blog: MkDocs 2.0 (2026-02-18, Sept 2026 update)",
+   "Diátaxis",
+   "Write the Docs: Docs as Code guide"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Corrected Material for MkDocs maintenance end (extended to 5 May 2027, not Nov 2026); Zensical plugin-coverage caveat",
+  "open_issues": ""
+ },
+ "drones-uav": {
+  "date": "2026-11-30",
+  "references": [
+   "DGAC/ecologie.gouv.fr: Exploitation des drones en catégorie ouverte",
+   "service-public.gouv.fr F34630 Drone de loisir (verified 23 Sep 2025)",
+   "Regulation (EU) 2019/947 and 2019/945",
+   "GitHub releases Betaflight 2026.6, INAV 9.1, PX4 1.18, ArduPilot 4.7.3, ELRS 4.1, EdgeTX 2.12.6"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Replaced dead/wrong service-public link F35675 with F34630 (Drone de loisir); all France rules (250/800 g, 14 yrs, 40/30-question exams 75%, BAPD invalid since 1 Jan 2026, night ban, 120 m) confirmed",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 1
+  }
+ },
+ "e-commerce-store": {
+  "date": "2026-11-30",
+  "references": [
+   "EUR-Lex: Directive 2023/2673 (withdrawal function 19 June 2026)",
+   "European Commission: ODR platform closure 20 July 2025",
+   "EU Council: €3 customs duty on low-value parcels from 1 July 2026",
+   "service-public: e-commerce obligations"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "edge-ai-tinyml": {
+  "date": "2026-11-30",
+  "references": [
+   "GitHub releases: pytorch/executorch (1.6.0)",
+   "GitHub releases: tensorflow/tflite-micro (active)",
+   "GitHub releases: google-coral/edgetpu, libedgetpu, pycoral (archived)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Coral note corrected: compiler unmaintained since 2021, runtime repos archived 2024",
+  "open_issues": ""
+ },
+ "educational-writing": {
+  "date": "2026-11-30",
+  "references": [
+   "Dunlosky et al. 2013 PSPI",
+   "Cepeda et al. 2008 Psychological Science (spacing)",
+   "Mayer, Multimedia Learning 3rd ed."
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; spacing ratios and Mayer principles verified against cited sources",
+  "open_issues": ""
+ },
+ "electrical-safety": {
+  "date": "2026-11-30",
+  "references": [
+   "Consuel: InfoConsuel April 2026 (new NF C 15-100 series by default from 1 Apr 2026)",
+   "Schneider/CAPEB: NF C 15-100 2024 series in force 1 Sep 2025, reference date rules",
+   "EU LVD 2014/35/EU scope",
+   "IEC 62368-1:2023 catalogue (ES1 limits)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added Consuel default application of the new NF C 15-100 series from 1 Apr 2026 + source",
+  "open_issues": "IEC 60479-1, 61010, 62368-1 texts paywalled; thresholds checked via catalogue/secondary summaries",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "email-reading-triage": {
+  "date": "2026-11-30",
+  "references": [
+   "FBI IC3: 2025 Internet Crime Report (BEC ~3.0 bn USD)",
+   "Légifrance: Code civil art. 1359, 1366, 1367, 2224",
+   "cybermalveillance.gouv.fr / 17Cyber: phishing and FOVI guidance"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "No error found",
+  "open_issues": ""
+ },
+ "email-tools-automation": {
+  "date": "2026-11-30",
+  "references": [
+   "Google Workspace: Gmail MCP reference (gmailmcp.googleapis.com)",
+   "Microsoft Learn / Tech Community: EWS retirement and SMTP AUTH basic auth timeline (MC786329)",
+   "Google: Email sender guidelines (bulk senders)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Noted /mcp/v1self variant (25 tools, no send); added EWS and Gmail MCP reference sources",
+  "open_issues": ""
+ },
+ "email-writing": {
+  "date": "2026-11-30",
+  "references": [
+   "Harvard Kennedy School: Rogers and Lasky-Fink, Writing for Busy Readers / Write shorter messages",
+   "Légifrance: Code du travail L2242-17 (droit à la déconnexion)",
+   "Imprimerie nationale: Lexique des règles typographiques (espaces, guillemets)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Quantified the Rogers/Lasky-Fink result (4.8% vs 2.7%)",
+  "open_issues": ""
+ },
+ "embedded-c-firmware": {
+  "date": "2026-11-30",
+  "references": [
+   "Arm: ARMv7-M Architecture Reference Manual (NVIC priority, barriers)",
+   "FreeRTOS: RTOS-Cortex-M3-M4 interrupt priority doc",
+   "Arm CMSIS-Core docs"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "embedded-linux": {
+  "date": "2026-11-30",
+  "references": [
+   "Yocto Project: wiki Releases page",
+   "Yocto Project: migration-6.0 and release-notes-6.0",
+   "kernel.org: arch/arm/Kconfig ARCH_SUPPORTS_RT at v7.1 (torvalds/linux)",
+   "kernel.org: releases.html"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "PREEMPT_RT on 32-bit Arm is mainline from 7.1 (still out-of-tree on 6.18 LTS); Wrynose date Apr 2026, LTS to Apr 2030",
+  "open_issues": ""
+ },
+ "embedded-protocols": {
+  "date": "2026-11-30",
+  "references": [
+   "NXP: UM10204 I2C-bus specification (rise time, Cb, IOL, Rp formula)",
+   "Modbus Organization: Modbus over Serial Line V1.02 (1.75 ms/750 us, parity/stop bits)",
+   "ISO 11898-1:2024 catalogue (CAN XL)",
+   "USB-IF: USB 2.0 spec (FS clock tolerance)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "embedded-rust": {
+  "date": "2026-11-30",
+  "references": [
+   "GitHub releases: rust-embedded/embedded-hal (1.0.0)",
+   "GitHub releases: probe-rs/probe-rs (0.32.0)",
+   "GitHub releases: knurling-rs/defmt (1.2.0)",
+   "GitHub releases: probe-rs/embedded-test (0.7.3)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "emc-compliance": {
+  "date": "2026-11-30",
+  "references": [
+   "eCFR 47 CFR 15.33 (upper scan frequency)",
+   "CISPR 16-1-1 RBW settings (via R&S/Keysight notes)",
+   "EU RED Delegated Reg. 2022/30 / EN 18031 (applicable 1 Aug 2025)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "EN 55035 immunity levels from paywalled standard (typical values, marked confirm)"
+ },
+ "employment-hr-france": {
+  "date": "2026-11-30",
+  "references": [
+   "code.travail.gouv.fr: SMIC +1.6% au 1er décembre 2026 (12.51 €/h)",
+   "service-public: SMIC actualité A16528",
+   "Légifrance: Code du travail (trial period, rupture conventionnelle)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; SMIC June/Dec 2026 values confirmed",
+  "open_issues": "Dec 2026 SMIC décret not yet published at audit date (announced figure)",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 1
+  }
+ },
+ "english-language-variants": {
+  "date": "2026-11-30",
+  "references": [
+   "Unicode CLDR (via Babel): en-US/GB/CA/AU/IN/ZA date, time and number formats",
+   "Australian Government Style Manual",
+   "GOV.UK style guide",
+   "Canada.ca Content Style Guide"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "No error found; CLDR format table verified programmatically",
+  "open_issues": ""
+ },
+ "esp32-development": {
+  "date": "2026-11-30",
+  "references": [
+   "GitHub releases: espressif/esp-idf (v6.1.1)",
+   "GitHub releases: espressif/esptool (v5.7.0)",
+   "GitHub releases: espressif/arduino-esp32 (4.0.0)",
+   "Espressif: esp-idf v6.1.1 source tree (esp_sleep.h get_wakeup_causes; legacy driver/i2c.h still present, others removed)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "explaining-concepts": {
+  "date": "2026-11-30",
+  "references": [
+   "Gentner 1983 Structure-mapping (Cognitive Science)",
+   "Mayer, Multimedia Learning 3rd ed.",
+   "Diátaxis explanation"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added Gentner 1983 and Mayer to resources to trace analogy and diagram rules",
+  "open_issues": ""
+ },
+ "family-succession-france": {
+  "date": "2026-11-30",
+  "references": [
+   "Légifrance: CGI art. 779, 790 G, 790 A bis, 990 I, 757 B",
+   "service-public.gouv.fr: droits de succession and donation pages",
+   "PLF 2027 debates on 790 A bis extension (Oct 2026, not final)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "Allowances checked from known current CGI, not re-fetched; 790 A bis temporary exemption ends 31 Dec 2026 unless LF 2027 extends it: re-check after promulgation",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 1
+  }
+ },
+ "fea-simulation": {
+  "date": "2026-11-30",
+  "references": [
+   "ASME V&V 10",
+   "NAFEMS benchmarks / publications",
+   "CalculiX and FreeCAD FEM docs"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "financial-planning-analysis": {
+  "date": "2026-11-30",
+  "references": [
+   "Bpifrance: garantie and prêt d'honneur product pages",
+   "Banque de France: legal interest rate / company finance",
+   "Canonical: Koller et al., Valuation (McKinsey) for DCF/terminal value"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None",
+  "open_issues": ""
+ },
+ "firmware-security": {
+  "date": "2026-11-30",
+  "references": [
+   "European Commission: CRA reporting obligations (Art. 14)",
+   "EUR-Lex: RED Delegated Regulation 2022/30 and Decision 2025/138",
+   "NIST: SP 800-193"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; CRA 11 Sep 2026 reporting / 11 Dec 2027 full application and RED 1 Aug 2025 verified",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 4,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "firmware-testing": {
+  "date": "2026-11-30",
+  "references": [
+   "Zephyr: Twister docs",
+   "labgrid docs",
+   "ThrowTheSwitch: Unity/CMock/Ceedling docs"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "formal-verification": {
+  "date": "2026-11-30",
+  "references": [
+   "YosysHQ SBY reference (modes, engines, depth semantics)",
+   "IEEE 1800-2023 ch.16 assertions (from knowledge)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (live mode only aiger suprove, smtbmc depth = k-induction length verified)",
+  "open_issues": ""
+ },
+ "fpga-development": {
+  "date": "2026-11-30",
+  "references": [
+   "AMD UG903/UG949 (reset and constraints guidance)",
+   "AMD UG906: Last Mile Timing Closure (WNS criteria, via resources.md)",
+   "AMD UG1700: utilization ceilings (via resources.md)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": "UG906/UG1700 numbers not re-fetched this pass (already cited)"
+ },
+ "fr-en-translation": {
+  "date": "2026-11-30",
+  "references": [
+   "Imprimerie nationale: Lexique des règles typographiques (via OQLF/BDL summaries)",
+   "FranceTerme (Ministère de la Culture): official terms",
+   "OQLF Vitrine linguistique: GDT and BDL",
+   "IATE (EU termbase)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "No error found",
+  "open_issues": ""
+ },
+ "freecad": {
+  "date": "2026-11-30",
+  "references": [
+   "FreeCAD GitHub releases (1.1.4 Sep 2026, 26.3rc3 27 Nov 2026)",
+   "FreeCAD wiki: Power users hub, Topological naming"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (versions confirmed)",
+  "open_issues": ""
+ },
+ "freelancing-france": {
+  "date": "2026-11-30",
+  "references": [
+   "service-public: F36232 micro social rates 2026 (BNC 25.6%)",
+   "Légifrance: Code du travail L8222-1/D8222-5 (attestation de vigilance €5,000)",
+   "service-public: F31808 e-invoicing calendar"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 1
+  }
+ },
+ "french-language-variants": {
+  "date": "2026-11-30",
+  "references": [
+   "Unicode CLDR via Babel 2.17: fr-FR/BE/CH/LU/CA formats",
+   "Gouvernement du Québec: nouvelles obligations Charte de la langue française au 1er juin 2025",
+   "OQLF Vitrine linguistique (typographie, épicène)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "No error found; CLDR table verified programmatically; added Québec.ca 2025 obligations source",
+  "open_issues": ""
+ },
+ "frontend-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "web.dev: Core Web Vitals thresholds and Optimize LCP subparts",
+   "W3C WebDX: web-features data (scheduler.yield Chromium+Firefox 142, not Safari)",
+   "React: React Compiler 1.0 announcement",
+   "OWASP: HTML5 Security and XSS Prevention cheat sheets"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added frontend security line (HTML sinks + sanitizer, CSP, no tokens in localStorage, pointer to secure-code-review) and OWASP cheat sheets to resources",
+  "open_issues": ""
+ },
+ "functional-safety": {
+  "date": "2026-11-30",
+  "references": [
+   "IEC project status: IEC 61508 Ed3 parts at FDIS/close of vote Nov 2026",
+   "ISO catalogue: ISO/DIS 26262 3rd ed. parts",
+   "VDE/Johner: IEC 62304 Ed2 status (rigour levels replace A/B/C, publication ~2027)",
+   "EUR-Lex: Regulation (EU) 2023/1230 (20 Jan 2027)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; edition statuses match current drafts",
+  "open_issues": "Re-audit when IEC 61508 Ed3, IEC 62304 Ed2 and ISO 26262 Ed3 publish (2027)",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "fundraising-france": {
+  "date": "2026-11-30",
+  "references": [
+   "service-public: F23533 CIR and F35494 CII (CII 20% since 2025)",
+   "BOFiP: JEI conditions (R&D ≥ 20% since 2025)",
+   "Bpifrance Création: synthèse loi de finances 2026 (JEII)",
+   "AMF: règlement européen financement participatif, dates clés",
+   "Regulation (EU) 2020/1503",
+   "SeedLegals BSA AIR data (practitioner)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added 'information, not legal, tax or investment advice' disclaimer | 2026-11-30 open-issue pass: Added ECSP crowdfunding subsection (PSFP licence via AMF, EUR 5M/12 months, 6-page KIIS, non-sophisticated investor protections, 4-day reflection) and BSA AIR mechanics (payment upfront, cap/discount/floor, AGE decision, L228-91, dilution modelling).",
+  "open_issues": ""
+ },
+ "fusion-360": {
+  "date": "2026-11-30",
+  "references": [
+   "Autodesk blog.autodesk.io: Fusion Python upgrade 3.12 to 3.14",
+   "Autodesk Fusion API help: Python specific issues",
+   "Autodesk Fusion monthly product update blog",
+   "Autodesk Fusion personal use page",
+   "Autodesk blog: 10-document limit explained",
+   "Fusion January 2026 product update",
+   "Autodesk help: Connecting to the Fusion MCP Server"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed | 2026-11-30 open-issue pass: Verified: personal use < US$1,000/yr, 3-year term, 10 editable documents (Autodesk blog); Intent-Driven Design default since January 2026 update (Autodesk release notes); Fusion MCP server enable path and default http://127.0.0.1:27182/mcp (Autodesk help). Sources added.",
+  "open_issues": ""
+ },
+ "fuzzing": {
+  "date": "2026-11-30",
+  "references": [
+   "AFL++: Fuzzing in depth guide",
+   "LLVM: libFuzzer docs",
+   "Google: OSS-Fuzz/ClusterFuzzLite docs"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; CmpLog/-c, persistent mode, -M/-S verified against AFL++ guide",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 1
+  }
+ },
+ "game-development": {
+  "date": "2026-11-30",
+  "references": [
+   "Unity: pricing updates (Pro USD 2,310/seat/yr from 2026-01-12, Personal USD 200k)",
+   "Godot: 4.6 release notes (Jolt default)",
+   "Valve: Steamworks docs (Steam Direct, review times)",
+   "Epic: Unreal Engine license FAQ"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (Unity, Godot 4.6, Steam figures verified); Godot 4.6 release notes added to resources",
+  "open_issues": ""
+ },
+ "gdpr-compliance": {
+  "date": "2026-11-30",
+  "references": [
+   "EUR-Lex: GDPR 2016/679",
+   "CNIL: recommandation pixels de suivi (14 Apr 2026, délib. 2026-042)",
+   "European Commission: NIS2 referral of FR/IE/ES/NL to CJEU (8 July 2026)",
+   "EP Legislative Observatory 2025/0360(COD) Digital Omnibus"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "NIS2 FR transposition: Sénat vote was March 2025 (not 2026), Assemblée 1st reading 17 Nov 2026, CMP pending; CJEU referral dated 8 July 2026; Digital Omnibus status (Council mandate, EP pending); added Commission source",
+  "open_issues": "NIS2 law not yet final; re-check after CMP",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 5,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "gis-geospatial": {
+  "date": "2026-11-30",
+  "references": [
+   "data.gouv.fr: API Géoplateforme géocodage (data.geopf.fr/geocodage, 50 req/s)",
+   "OSMF: Nominatim usage policy",
+   "EPSG registry: 2154, 5490, 2972, 2975, 4471, 3857",
+   "IETF: RFC 7946 GeoJSON"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added Géoplateforme geocoding rate limit (50 req/s per IP) and precise Nominatim policy (max 1 req/s, single thread, cache)",
+  "open_issues": ""
+ },
+ "git-advanced": {
+  "date": "2026-11-30",
+  "references": [
+   "git-scm.com: git download page (2.56.1, Oct 2026)",
+   "GitHub Docs: Removing sensitive data from a repository",
+   "git-scm.com: git-bisect, BreakingChanges"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; filter-repo --sensitive-data-removal procedure, Git 2.56 currency and bisect exit codes verified",
+  "open_issues": ""
+ },
+ "git-workflow": {
+  "date": "2026-11-30",
+  "references": [
+   "git-scm.com: git-push (--force-with-lease, --force-if-includes)",
+   "git-scm.com: git-fsck / git-reflog",
+   "GitHub Docs: Removing sensitive data from a repository"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; force-push safety, recovery table and rotate-first rule verified",
+  "open_issues": ""
+ },
+ "go-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "go.dev: Release history (go1.27.4, 2026-11-10)",
+   "go.dev: Go 1.27 release notes",
+   "go.dev: Go 1.26 release notes"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Corrected vet %w rule: flags wrapping *E when E implements error (not value-receiver specific)",
+  "open_issues": ""
+ },
+ "go-to-market-sales": {
+  "date": "2026-11-30",
+  "references": [
+   "DGCCRF/economie.gouv.fr: démarchage téléphonique opt-in from 11 Aug 2026 (loi 30 juin 2025)",
+   "CNIL: recommendation on email tracking pixels (2026)",
+   "CNIL: B2B/B2C prospecting rules"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": ""
+ },
+ "grant-proposals": {
+  "date": "2026-11-30",
+  "references": [
+   "European Commission EIC: EIC Accelerator page (eic.ec.europa.eu)",
+   "ANR: AAPG 2027 page (anr.fr/fr/aapg-2027)",
+   "UKRO / EC webinar: Horizon Europe 2026-2027 page limits",
+   "Infogreffe Mes aides publiques: Bourse French Tech Emergence",
+   "EIC Pathfinder and Transition pages",
+   "Infogreffe Mes aides publiques: Bourse French Tech",
+   "UKRO EC webinar summary 2026-2027"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "AAPG 2027 step-1 date corrected to 14 Oct 2026 (+PRC/PRME instruments, results mid-Feb 2027); EIC Accelerator 2027 cut-offs and once-only grant rule; BFT Emergence up to EUR 90k; BFT base amount flagged 30k vs 50k | 2026-11-30 open-issue pass: Bourse French Tech set to up to EUR 30k, 50-70% of costs (Infogreffe, updated Sep 2026); EIC Pathfinder corrected to grants up to EUR 4M (more if justified) per EIC page; EIC Transition up to EUR 2.5M + EUR 50k boosters, TRL 4→5-6; HE page limits traced to DG RTD/UKRO 2026, WP2025 calls keep old templates.",
+  "open_issues": "bpifrance.fr refuses automated fetches; BFT figure taken from Infogreffe (flagged in text). Per-strand Pathfinder caps should be checked in the current EIC Work Programme."
+ },
+ "hardware-debugging": {
+  "date": "2026-11-30",
+  "references": [
+   "Keysight 5989-5733 oscilloscope bandwidth",
+   "Tektronix ABCs of Probes",
+   "Saleae docs: Logic 2 MCP getting started (127.0.0.1:10530, Streamable HTTP)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; recomputed rise-time error (2% at 5x, 41% at 1x)",
+  "open_issues": ""
+ },
+ "hardware-product-development": {
+  "date": "2026-11-30",
+  "references": [
+   "IPC-A-610 / J-STD-001 catalogue",
+   "EUR-Lex: Product Liability Directive 2024/2853",
+   "Kickstarter fees page",
+   "Framework: full cost of a hardware product",
+   "Hackaday: Your BOM is not your COGS",
+   "Crowd Supply: properly pricing products",
+   "Kickstarter fees"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed | 2026-11-30 open-issue pass: Replaced fixed price multipliers by a margin-stacking formula (worked example ≈4.8× retail, 2.5× DTC); warranty reserve as failure rate × cost per claim; FPY target from rework cost and rolled throughput yield; remaining numbers explicitly labelled practitioner rules of thumb; cert budget marked not publicly verifiable (lab quotes). Practitioner sources added (Framework, Hackaday, Crowd Supply).",
+  "open_issues": ""
+ },
+ "high-level-synthesis": {
+  "date": "2026-11-30",
+  "references": [
+   "Intel: oneAPI DPC++/C++ Compiler 2025 system requirements and FPGA Support Package download page",
+   "Intel: Quartus Prime Pro 24.3.1 release notes, removed features (i++ HLS Compiler)",
+   "AMD UG1399: vitis, v++, and vitis-run Commands",
+   "Altera: HLS IP Gen (oneAPI Base Toolkit discontinued notice, via search)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Corrected Altera path: oneAPI FPGA support ended at compiler 2025.0 and the replacement is Altera HLS IP Gen (was vaguely 'Altera ships the SYCL flow'); added Intel sources",
+  "open_issues": "altera.com pages returned 403; HLS IP Gen name confirmed only via search snippets, marked verify current"
+ },
+ "hiring-interviewing": {
+  "date": "2026-11-30",
+  "references": [
+   "vie-publique/info.gouv: Conseil des ministres 10 Sept 2026, pay transparency bill",
+   "EUR-Lex: Directive 2023/970",
+   "Sackett et al. 2022, Journal of Applied Psychology",
+   "CNIL: recruitment data retention"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; pay-transparency bill status confirmed",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 6,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "home-automation": {
+  "date": "2026-11-30",
+  "references": [
+   "GitHub releases: home-assistant/core (2026.11.3)",
+   "GitHub releases: esphome/esphome (2026.11.1)",
+   "GitHub releases: Koenkk/zigbee2mqtt (2.14.3)",
+   "GitHub releases: home-assistant-libs/python-matter-server (archived) and matter-js/matterjs-server"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "html-authoring": {
+  "date": "2026-11-30",
+  "references": [
+   "WHATWG: HTML Living Standard",
+   "MDN: Trusted Types API (Baseline newly available Feb 2026)",
+   "MDN: Content Security Policy guide"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Trusted Types note updated: Baseline newly available 2026 plus tinyfill fallback",
+  "open_issues": ""
+ },
+ "immigration-france": {
+  "date": "2026-11-30",
+  "references": [
+   "service-public.gouv.fr: F34501 French level for titles (A2/B1) and naturalisation B2 since 1 Jan 2026",
+   "interieur.gouv.fr / France Éducation international: examen civique 40 MCQ, 32/40 pass",
+   "service-public.gouv.fr: F18366 OQTF delays (loi 26 janvier 2024)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Décret reference corrected (2025-647 for titles, 2025-648 for naturalisation); added F34501 source",
+  "open_issues": "Prefecture silence delay (R.432-2) not re-checked; a 50-question examen civique reform was floated but not confirmed",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 2
+  }
+ },
+ "incident-response": {
+  "date": "2026-11-30",
+  "references": [
+   "NIST: SP 800-61 Rev. 3",
+   "ESAs: JC 2024 33 final RTS on DORA incident reporting",
+   "EUR-Lex: NIS2 Art. 23"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; DORA 4 h/24 h, NIS2 24/72 h/1 month, GDPR 72 h verified",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 6,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "industrial-automation-plc": {
+  "date": "2026-11-30",
+  "references": [
+   "IEC: IEC 61131-3:2025 Ed4 catalogue (UTF-8 strings, Annex B)",
+   "Siemens press: TIA Portal V21 (Nov 2025) and V21.1 (19 Nov 2026)",
+   "GitHub: thiagoralves/OpenPLC_v3 archived; Autonomy-Logic/openplc-runtime GPL-3.0 active",
+   "NAMUR NE43 / IEC 60204-1 colours"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "IL marked dropped in edition 4; named USTRING/UCHAR; added IEC 61131-3:2025 and Siemens sources",
+  "open_issues": "IL removal confirmed via secondary summary of Annex B only",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 6,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "infrastructure-as-code": {
+  "date": "2026-11-30",
+  "references": [
+   "HashiCorp: Terraform S3 backend (use_lockfile, DynamoDB deprecation)",
+   "HashiCorp: write-only arguments",
+   "OpenTofu: 1.11.0 release (ephemeral, write-only)",
+   "HashiCorp: CDKTF deprecation Dec 2025"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; versions (1.7/1.10/1.11) verified",
+  "open_issues": ""
+ },
+ "inkscape": {
+  "references": [
+   "inkscape.org/release (1.4.4 current, 6 May 2026; 1.5 multipage format, <1.4.3 cannot read it)",
+   "Inkscape man page / wiki: Using the command line (1.x actions, export-id, export-do, --shell)",
+   "Inkscape 1.4 release notes"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "CLI example used select-by-id before export (selection is not the export target); changed to export-id:logo",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "integration-guides": {
+  "date": "2026-11-30",
+  "references": [
+   "OpenAPI Specification (spec.openapis.org)",
+   "AsyncAPI",
+   "Accellera SystemRDL",
+   "NASA Systems Engineering Handbook (interface management)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": ""
+ },
+ "intellectual-property-france": {
+  "date": "2026-11-30",
+  "references": [
+   "INPI: Tarifs des procédures applicables au 2 juillet 2026 (brevet 26/520/90, marque 190/40, opposition 400, D&M 39/23/47)",
+   "INPI: Tarifs des prestations 2 juillet 2026 (e-Soleau 15 EUR/50 Mo)",
+   "INPI: Proroger une e-Soleau (5 y, up to 20 y)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; all INPI fees confirmed",
+  "open_issues": "EUIPO and EPO fees not re-fetched",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 6,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "iot-connectivity": {
+  "date": "2026-11-30",
+  "references": [
+   "CEPT: ERC Recommendation 70-03 Annex 1 (868 MHz sub-bands)",
+   "ETSI: EN 303 645 V3.1.3",
+   "EUR-Lex: Delegated Regulation (EU) 2022/30 and CRA 2024/2847",
+   "The Things Network: fair use policy"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "java-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "OpenJDK: JEP 525/533/543 Structured Concurrency (preview through JDK 27, final in 28)",
+   "Oracle: The arrival of Java 27 / JDK 27 release notes",
+   "OpenJDK: JEP index"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Structured concurrency line now names JEP 533 (7th preview in 27) and JEP 543 finalizing in JDK 28 (Mar 2027)",
+  "open_issues": "JEP 543 finalization seen via InfoQ, openjdk.org returned 403"
+ },
+ "javascript-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "pnpm.io: Build settings / pnpm 11 release notes (allowBuilds)",
+   "Node.js: previous releases (LTS schedule)",
+   "ECMA-262 / TC39 finished proposals"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; pnpm allowBuilds, require(esm), supply-chain controls verified",
+  "open_issues": ""
+ },
+ "kicad": {
+  "date": "2026-11-30",
+  "references": [
+   "KiCad blog: 10.0.0 (Mar 2026) to 10.0.7/10.0.8 (Oct 2026)",
+   "KiCad 10 kicad-cli reference",
+   "PyPI: kicad-python 0.9.2"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": ""
+ },
+ "kotlin-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "kotlinlang.org: Kotlin release process (2.x.0 / 2.x.20 cadence)",
+   "kotlinlang.org: Stability of supported platforms (Compose web on Wasm = Beta)",
+   "kotlinlang.org: Coroutines guide (cancellation, exceptions)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; release cadence, K2, coroutine cancellation rules and KMP web Beta status verified",
+  "open_issues": ""
+ },
+ "laser-cutting-cnc": {
+  "date": "2026-11-30",
+  "references": [
+   "IEC/EN 60825-1 and EN ISO 19818-1:2021 (CEN catalogue)",
+   "INRS rayonnement laser / Code du travail R.4452-1 to R.4452-31",
+   "Machinery Regulation (EU) 2023/1230",
+   "GRBL / LinuxCNC G-code reference"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": "EN ISO 19818-1 supersedes EN 207 per national bodies; harmonised status under PPE Regulation unconfirmed (skill says check current)",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 6,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "latex": {
+  "date": "2026-11-30",
+  "references": [
+   "arXiv: TeX submission guide (info.arxiv.org/help/submit_tex)",
+   "LaTeX Project: LaTeX2e news index"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Kernel currency: latest listed release is 2026-06-01, 2026-11-01 marked verify",
+  "open_issues": ""
+ },
+ "legal-research-france": {
+  "date": "2026-11-30",
+  "references": [
+   "Légifrance (versions en vigueur)",
+   "justice.gouv.fr: Point-justice (3039)",
+   "EUR-Lex / EP Legislative Observatory"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 3,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "linux-kernel-development": {
+  "date": "2026-11-30",
+  "references": [
+   "kernel.org: releases.html (LTS EOL dates)",
+   "kernel.org: Documentation/process (submitting patches)",
+   "b4 docs (b4.docs.kernel.org)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (LTS table matches kernel.org)",
+  "open_issues": ""
+ },
+ "linux-troubleshooting": {
+  "date": "2026-11-30",
+  "references": [
+   "Brendan Gregg: USE method / Linux Performance Analysis in 60s",
+   "Linux kernel docs: PSI",
+   "sysstat/iostat man page (%util caveat)",
+   "systemd docs",
+   "Netflix Tech Blog/Gregg: Linux Performance Analysis in 60,000 ms (PDF)",
+   "man7: iostat(1)",
+   "docs.kernel.org: PSI"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed | 2026-11-30 open-issue pass: Fetched and verified: Netflix 60s checklist (Gregg PDF copy), iostat(1) %util/aqu-sz/await/-z, kernel PSI doc (some/full, windows, cgroup files, system CPU full=0). Labelled st>~5% and PSI memory some>~10% as rules of thumb; added note that system-wide CPU full is always 0; 'Claims verified' section in resources.md.",
+  "open_issues": ""
+ },
+ "llm-application-development": {
+  "date": "2026-11-30",
+  "references": [
+   "Anthropic Engineering: Introducing Contextual Retrieval (35/49/67%, 150->20, 200k tokens)",
+   "Anthropic docs: Structured outputs, Strict tool use, Prompt caching",
+   "OWASP GenAI: Top 10 for LLM Applications 2025 and Agentic Top 10"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; contextual retrieval numbers, structured-output and caching guidance verified",
+  "open_issues": ""
+ },
+ "llm-security": {
+  "date": "2026-11-30",
+  "references": [
+   "OWASP: Top 10 for LLM Applications 2025 and Agentic Top 10 2026",
+   "MCP: Security Best Practices (spec 2026-07-28)",
+   "arXiv: Design Patterns for Securing LLM Agents (2506.08837)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Updated MCP security link to latest spec; added SSRF via OAuth metadata and state-handle hijacking to MCP risks",
+  "open_issues": "ASI01-ASI10 titles not re-verified verbatim (OWASP page only links the PDF)",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 3,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "local-llm-inference": {
+  "date": "2026-11-30",
+  "references": [
+   "Ollama docs: Context length (VRAM-based default)",
+   "ggml-org: llama.cpp tools/server README (flags -hf, -fa, --api-key, --jinja)",
+   "Google Open Source Blog: Gemma 4 under Apache 2.0 (April 2026)",
+   "Hugging Face: Llama-3.1-8B config.json (KV cache arithmetic)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Ollama default context made precise (4k under 24 GiB VRAM, 32k at 24-48 GiB); added Ollama context and Gemma 4 licence links",
+  "open_issues": ""
+ },
+ "logic-analyzers": {
+  "date": "2026-11-30",
+  "references": [
+   "PyPI: logic2-automation 1.0.11",
+   "Saleae docs: Logic 2 MCP server",
+   "sigrok wiki: sigrok-cli, srzip v2, PD API"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added PyPI link for logic2-automation",
+  "open_issues": ""
+ },
+ "low-power-embedded": {
+  "date": "2026-11-30",
+  "references": [
+   "Nordic: Online Power Profiler / PPK2 docs",
+   "ST: AN4621 STM32L4 ultra-low-power features",
+   "FreeRTOS: tickless idle docs"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "low-power-ic-design": {
+  "date": "2026-11-30",
+  "references": [
+   "IEEE SA: IEEE 1801 (UPF) revisions incl. 1801-2024 UPF 4.0",
+   "DVCon: IEEE 1801-2024 (UPF 4.0) improvements",
+   "Keating et al.: Low Power Methodology Manual (power-gating sequence)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "ltspice": {
+  "date": "2026-11-30",
+  "references": [
+   "ADI: LTspice release notes https://ltspice.analog.com/download/updates.txt",
+   "PyPI: spicelib 1.6.4 (GPL-3.0)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Corrected inductor Rser statement: default is 1 mOhm, 26.0 removed the Rser=0 hack, .options thev_induc=1 restores Rser=0 | 2026-11-30 follow-up: added safety/legal limits line.",
+  "open_issues": "Safety n/a mostly (simulation tool); no note that simulation does not replace bench/safety testing of mains designs"
+ },
+ "lua-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "lua.org: Lua 5.5 Reference Manual, section 8 incompatibilities",
+   "lua.org: Lua version history (5.5.1, 03 Aug 2026)",
+   "LuaJIT: extensions and status pages"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; 5.5 incompatibilities (global, read-only for vars, collectgarbage param, lua_newstate seed), table.create and 5.5.1 currency verified",
+  "open_issues": ""
+ },
+ "management-leadership": {
+  "date": "2026-11-30",
+  "references": [
+   "Code du travail (code.travail.gouv.fr): L4121-1/2/3, R4121-2, L1152-1/4, L1153-5-1, L6315-1 (loi 2025-989), L6323-13, L2312-8, L2242-17, L1222-3/4/9, L1121-1, L1332-1",
+   "INRS: risques psychosociaux, burnout, télétravail, évaluation des risques; service-public Entreprendre F35360 (DUERP)",
+   "Google re:Work: Project Aristotle team effectiveness, OKRs, onboarding; Edmondson 1999 ASQ; Locke & Latham 2002; Ordóñez et al. 2009",
+   "Team Topologies key concepts; HBR (Delizonna 2017)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Rewrote to 185 lines: hard rules, 1:1s, SBI with example, goals with OKR caveats, 5 delegation levels, DACI/RACI and CSE consultation trigger, meetings, documented improvement plan separated from discipline, remote/hybrid (L1222-9, no covert monitoring), psychological safety and Team Topologies, onboarding, conflict/harassment/RPS/DUERP/déconnexion; entretien professionnel updated to 2025 reform (first year, every 4 years, recap 8 years); 'information not legal advice'; resources rebuilt with verified official links, bot-blocked marked",
+  "open_issues": "travail-emploi.gouv.fr, ANACT, CCL and DOI links bot-blocked (not verifiable by curl); no L4 behaviour eval"
+ },
+ "manim": {
+  "references": [
+   "PyPI manim JSON (0.22.1 stable 27 Oct 2026, Python >=3.11; 0.30.0a1 22 Nov 2026); PyPI manimgl 1.7.2",
+   "Manim Community 0.22.0 changelog (--format, removed flags, cache clear, encoder options)",
+   "docs.manim.community: installation and configuration"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed (versions and 0.22 CLI changes verified)",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "materials-selection": {
+  "date": "2026-11-30",
+  "references": [
+   "EUR-Lex Regulation (EU) 10/2011 consolidated",
+   "EUR-Lex Regulation (EU) 2025/351",
+   "Regulation (EC) 1935/2004",
+   "EC DG SANTE food contact materials pages"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Corrected 2025/351 dates: in force 16 Mar 2025, transition ended 16 Sep 2026 (was 'applies from'); added 2025/351 to resources",
+  "open_issues": ""
+ },
+ "mathematical-reasoning": {
+  "date": "2026-11-30",
+  "references": [
+   "SymPy docs: Assumptions guide (default commutative only, None means unknown)",
+   "SymPy docs: Gotchas and pitfalls",
+   "NIST: Digital Library of Mathematical Functions (DLMF)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "No errors found; SymPy assumption claims verified against the official guide",
+  "open_issues": ""
+ },
+ "matlab-octave": {
+  "date": "2026-11-30",
+  "references": [
+   "MathWorks: Live Code File Formats (.m) help page",
+   "MathWorks: MATLAB R2025a and R2026b release notes",
+   "NumPy: NumPy for MATLAB users"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Live script plain-text .m format dated precisely: added R2025a (opt-in), default since R2026b",
+  "open_issues": ""
+ },
+ "mcp-servers": {
+  "references": [
+   "MCP specification 2026-07-28 changelog (stateless, HTTP+SSE and DCR deprecated)",
+   "Claude Code docs: MCP (claude mcp add syntax, scopes, .mcp.json env expansion, -p loads project servers without prompt, --strict-mcp-config)",
+   "MCP security best practices",
+   "OWASP Top 10 for LLM Applications"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed (all CLI and spec claims verified current)",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "mcu-bringup-debug": {
+  "date": "2026-11-30",
+  "references": [
+   "Arm: ARMv7-M/ARMv8-M ARM (CFSR/HFSR/MMFAR/BFAR/SFSR addresses, EXC_RETURN)",
+   "Raspberry Pi: RP2040/RP2350 datasheets",
+   "Espressif: ESP32 datasheet strapping pins"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "mechanical-design": {
+  "date": "2026-11-30",
+  "references": [
+   "Shigley's Mechanical Engineering Design (fatigue, preload)",
+   "NASA-STD-5020 and NASA-STD-5001",
+   "ISO 286 / ISO 22081:2021 / ASME Y14.5-2018"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "media-processing": {
+  "references": [
+   "FFmpeg Changelog (9.1 AAC encoder, 9.0 NVENC deprecated options removed, 8.0 whisper filter) and ffmpeg.org news (9.1 20 Nov 2026)",
+   "FFmpeg filters documentation (loudnorm, ebur128)",
+   "EBU R128 / ITU-R BS.1770 loudness",
+   "GitHub releases: libvips 8.19.0, HandBrake 1.11.2, ImageMagick 7.1.2"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "libvips version bumped to 8.19 (released 30 Nov 2026); FFmpeg changelog and loudness standard added to resources",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "message-queues-streaming": {
+  "date": "2026-11-30",
+  "references": [
+   "Apache Kafka: downloads (4.4.0 Oct 2026, 4.3.2) and 4.2 upgrade notes (share groups production-ready)",
+   "RabbitMQ: release information (4.4.1, 4.3.8 Nov 2026)",
+   "GitHub API: redpanda-data/redpanda archived=true"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Version line updated to Kafka 4.4.0/4.3.2 and RabbitMQ 4.4/4.3; added Kafka downloads and RabbitMQ release-information refs",
+  "open_issues": ""
+ },
+ "ml-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "scikit-learn: Probability calibration (isotonic needs ~1000+ samples)",
+   "scikit-learn: Tuning the decision threshold (TunedThresholdClassifierCV)",
+   "PyTorch: Reproducibility notes"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; claims verified | 2026-11-30 follow-up: added safety/legal limits line.",
+  "open_issues": "Safety 1: no mention of privacy/PII in training data or fairness/legal limits (e.g. EU AI Act) beyond per-slice metrics; PyTorch randomness page not machine-readable, verified from prior knowledge"
+ },
+ "mobile-app-development": {
+  "date": "2026-11-30",
+  "references": [
+   "Google Play: Target API level requirements (API 36 from 31 Aug 2026)",
+   "Android Developers: Android vitals core vitals thresholds",
+   "Apple Developer: Upcoming requirements (Xcode 26 since 28 Apr 2026, iOS 13 min since 9 Sep 2026)",
+   "Apple newsroom Aug 2026: changes for apps in the EU; Android developer verification timeline"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "EU commission tiers corrected (26/20/15%, reduced 15/10/10%, 12-month lock); limited-distribution accounts = 20 devices; iOS 13 deployment minimum; added wake-lock 5% and memory core vitals (Feb 2027)",
+  "open_issues": ""
+ },
+ "mobile-app-security": {
+  "date": "2026-11-30",
+  "references": [
+   "OWASP: MASVS v2 (8 control groups) and MASWE",
+   "OWASP: MASTG tests",
+   "Google: Play Integrity API docs"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Removed duplicated 'PendingIntent mutability' in Platform row",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 1,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "motor-control-drives": {
+  "date": "2026-11-30",
+  "references": [
+   "TI: SLUA887 Bootstrap Circuitry Selection for Half-Bridge Configurations",
+   "EUR-Lex: Regulation (EU) 2019/1781 as amended by 2021/341 (via European Commission electric motors product page)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Ecodesign: added 2021/341 amendment, IE3/IE4 tiers and VSD IE2 loss limit; added DC-bus/mains shock warning; EC page in resources",
+  "open_issues": "IEC 61800 editions not checked (paywalled)",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 5,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "multilingual-interaction": {
+  "references": [
+   "OQLF Vitrine linguistique: Espacement avant et apres les signes de ponctuation",
+   "W3C i18n: Choosing a language tag",
+   "FranceTerme"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "French spacing rule split: non-breaking space before colon; thin/none before ; ! ? and fr-CA (OQLF) variant; OQLF source added",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "negotiation": {
+  "date": "2026-11-30",
+  "references": [
+   "Harvard PON / Fisher & Ury, Getting to Yes",
+   "Légifrance: C. com. L441-10 payment terms",
+   "info.gouv: pay transparency bill 10 Sept 2026"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Pay transparency: replaced unverified 'planned entry into force 2028' with 'staged by company size, not yet voted'",
+  "open_issues": ""
+ },
+ "network-debugging": {
+  "date": "2026-11-30",
+  "references": [
+   "CA/B Forum: Ballot SC-081v3 (200/100/47-day schedule)",
+   "Let's Encrypt: OCSP service end of life (Aug 2025)",
+   "Everything curl: -w timing variables",
+   "OpenSSL s_client docs"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; SC-081 dates and LE OCSP shutdown verified",
+  "open_issues": ""
+ },
+ "network-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "OPNsense: docs and 26.1 notes (ISC DHCP EOL/plugin, dnsmasq)",
+   "ARCEP: 6 GHz RLAN rules (LPI 200 mW)",
+   "IEEE 802.3at/bt PoE classes",
+   "RIPE-690 IPv6 planning"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "OPNsense default DHCP engine reported inconsistently by third parties (dnsmasq vs Kea); skill wording matches official docs"
+ },
+ "numerical-computing": {
+  "date": "2026-11-30",
+  "references": [
+   "Python docs: built-in sum (3.12 compensated summation)",
+   "NumPy: numpy.sum (partial pairwise summation)",
+   "NumPy: finfo"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added NumPy/Python sum references to resources.md backing the summation claims",
+  "open_issues": ""
+ },
+ "obs-studio": {
+  "references": [
+   "OBS Studio GitHub release notes 33.0.0 (plugin loading overhaul, Safe Mode no WebSocket, Ubuntu 24.04, FFmpeg 6/7 and Qt<6.10 dropped), 33.0.3 latest 22 Nov 2026",
+   "OBS release notes 32.0/32.1 (Hybrid MP4 default, 6000 kbps, mixer overhaul) and 31.0 (NVENC refactor, Kepler dropped)",
+   "obs-websocket 5 protocol docs",
+   "OBS KB: legacy plugin locations"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed (all version claims verified against release notes)",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "observability-incident-response": {
+  "date": "2026-11-30",
+  "references": [
+   "Google SRE Workbook: Alerting on SLOs (14.4/6/1 burn rates)",
+   "OpenTelemetry semantic conventions (deployment.environment.name)",
+   "Google SRE Book: Managing Incidents / Postmortem Culture",
+   "OpenTelemetry: sampling"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; burn-rate table and error-budget math verified",
+  "open_issues": ""
+ },
+ "openscad": {
+  "date": "2026-11-30",
+  "references": [
+   "OpenSCAD GitHub tags (2026.11-RC1)",
+   "OpenSCAD User Manual: command line, $fn/$fa/$fs"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed (2026.11 RC status confirmed)",
+  "open_issues": ""
+ },
+ "operations-supply-chain": {
+  "date": "2026-11-30",
+  "references": [
+   "ICC: Incoterms 2020",
+   "ISO/LRQA: ISO 9001:2026 published 16 Sept 2026, transition to ~30 Sept 2029",
+   "douane.gouv.fr: EORI, low-value consignments €3 duty"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "ISO 9001: was 'scheduled for Sept 2026', now 'published 16 Sept 2026' with transition date; added LRQA transition source",
+  "open_issues": "IAF official transition end date not fetched (certification-body source)"
+ },
+ "optimization-operations-research": {
+  "date": "2026-11-30",
+  "references": [
+   "HiGHS: option definitions (mip_rel_gap default 1e-4)",
+   "Google OR-Tools: cp_model.py (current snake_case CP-SAT API)",
+   "Gurobi: parameter reference (MIPGap)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "CP-SAT method names updated to current snake_case API (new_interval_var, add_no_overlap, add_cumulative, add_no_overlap_2d, only_enforce_if); default MIP gap stated per solver",
+  "open_issues": "Gurobi parameter page not machine-readable; MIPGap 1e-4 from prior knowledge"
+ },
+ "payments-integration": {
+  "date": "2026-11-30",
+  "references": [
+   "European Payments Council: SEPA Direct Debit Core rulebook (8 weeks / 13 months, 36-month lapse)",
+   "Commission Delegated Regulation (EU) 2018/389 RTS on SCA",
+   "Stripe docs: webhooks (300 s tolerance, 3-day retries) and idempotent requests",
+   "PCI SSC: SAQ A eligibility FAQ; law-firm briefings on PSD3/PSR status (2026)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "PSD3/PSR status updated: compromise texts Apr 2026, application expected around 2028",
+  "open_issues": "PSD3/PSR Official Journal publication not confirmed on EUR-Lex (secondary sources only)"
+ },
+ "pcb-layout": {
+  "date": "2026-11-30",
+  "references": [
+   "TI: SLVA680 ESD Protection Layout Guide",
+   "TI: SLYT614 Five steps to a great PCB layout for a step-down converter",
+   "IPC-2221 external-conductor formula (cross-check of 0.5 mm/1 oz ~1.5 A at 10 C)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; trace-current example, stitching-via spacing, TVS and hot-loop placement verified",
+  "open_issues": "IPC-2152 chart and IEC 62368-1 tables not checked directly (paywalled)"
+ },
+ "pcb-manufacturing-assembly": {
+  "date": "2026-11-30",
+  "references": [
+   "JLCPCB: PCB capabilities page (Nov 2026)",
+   "European Commission DG TAXUD: guidance on temporary flat fee for low-value imports (until 1 July 2028)",
+   "IPC-7525 area/aspect ratio and IPC-A-610J (catalogue)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Updated budget-fab limits to current JLCPCB numbers (trace 0.10 mm 2L, via 0.15/0.25, V-cut edge 0.4, mask dam by colour, silk 0.15/1.0); EU flat duty stated as 3 EUR per item 1 Jul 2026 to 1 Jul 2028",
+  "open_issues": "Reflow/iron numbers checked against common paste datasheets only by recall; J-STD-020/033 not fetched (JEDEC login)"
+ },
+ "pentest-methodology": {
+  "date": "2026-11-30",
+  "references": [
+   "NIST: SP 800-115 (2008, no revision found)",
+   "FIRST: CVSS v4.0 specification (CVSS-B/BT/BE/BTE)",
+   "OWASP: WSTG"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 6,
+   "errors_found_and_fixed": 1
+  }
+ },
+ "performance-optimization": {
+  "date": "2026-11-30",
+  "references": [
+   "web.dev: Web Vitals (LCP 2.5 s, INP 200 ms, CLS 0.1 at p75)",
+   "Brendan Gregg: USE method / active benchmarking",
+   "python.org: profiling package (3.15, PEP 799)",
+   "Linux perf wiki"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; CWV thresholds, coordinated-omission guidance and Python 3.15 sampling profiler verified",
+  "open_issues": ""
+ },
+ "personal-cybersecurity": {
+  "date": "2026-11-30",
+  "references": [
+   "cybermalveillance.gouv.fr / 17cyber.gouv.fr",
+   "service-public.gouv.fr: F31324 card fraud, Perceval",
+   "Conseil constitutionnel: décision 2026-911 DC (14 Aug 2026) on under-15 social-network ban"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Under-15 social-network ban: loi du 24 août 2026 censured by décision 2026-911 DC, replacement text pending; added source",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 6,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "personal-finance-france": {
+  "date": "2026-11-30",
+  "references": [
+   "service-public.gouv.fr A15818 / info.gouv.fr: Livret A 1.7%, LEP 2.5% from 1 Aug 2026",
+   "Banque de France: taux d'usure T4 2026 (4.09 / 4.68 / 5.40)",
+   "LFSS 2026: CSG 10.6% on capital income"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; livret and usure rates confirmed",
+  "open_issues": "Next livret revision 1 Feb 2027 and usure Q1 2027",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "personal-letters-emails": {
+  "date": "2026-11-30",
+  "references": [
+   "service-public.gouv.fr: A16599 résiliation en 3 clics (loi 2022-1158, décret 2023-417)",
+   "CNIL: droit d'accès and prospection téléphonique (opt-in since 11 Aug 2026)",
+   "AFNOR: NF Z10-011 (postal address, catalogue abstract)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Replaced obsolete Bloctel advice (closed 11 Aug 2026) with consent rule + SignalConso",
+  "open_issues": ""
+ },
+ "personal-tax-france": {
+  "date": "2026-11-30",
+  "references": [
+   "service-public.gouv.fr: F1419 barème revenus 2025 and QF cap 1,807 (vérifié 12 Nov 2026)",
+   "economie.gouv.fr / impots.gouv.fr: calendrier déclaration 2026 (9 Apr, 19 May paper, 21/28 May, 4 June)",
+   "BOFiP: déduction 10% revenus 2025 (509 / 14,555)",
+   "Sources on LFSS 2026 CSG 10.6% / PFU 31.4%"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; barème, calendar, 10% bounds, PFU confirmed",
+  "open_issues": "Micro-BIC long-term furnished ceiling rises for 2026 income (reported 83,600, not confirmed on official page); PFU exclusions list (PEL/CEL, PEP) varies between sources",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 4
+  }
+ },
+ "php-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "php.net: Supported versions (8.2 EOL 31 Dec 2026, 8.6 released 19 Nov 2026)",
+   "php.net: PHP 8.6 release page and migration86",
+   "OWASP: PHP configuration / injection cheat sheets"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; version support dates and 8.4/8.5/8.6 feature lists verified",
+  "open_issues": ""
+ },
+ "physical-modeling": {
+  "date": "2026-11-30",
+  "references": [
+   "NIST: SP 811 Guide for the Use of the SI (version note)",
+   "NIST SP 330 / BIPM SI Brochure 9th ed.",
+   "TI SPRA953 thermal metrics (PDF, not parsed)",
+   "BIPM JCGM publications (JCGM 100:2008, 101:2008, GUM-6:2020)",
+   "NIST TN 1297",
+   "ASME V&V 20-2009 (catalogue; formulas via Sandia/OSTI summaries)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "resources.md notes SP 811 predates the 2019 SI redefinition and points to SP 330 (2019) | 2026-11-30 follow-up: added safety/legal limits line. | 2026-11-30 open-issue pass: Added 'Uncertainty and validation' section: GUM first-order propagation, relative form, Monte Carlo (JCGM 101), expanded U=k·u; verification vs validation; ASME V&V 20 E=S−D vs u_val; separate calibration/validation data, no extrapolation. Sources added (JCGM 100:2008 + Amd.1:2026, NIST TN 1297, ASME V&V 20-2009 marked paid/paraphrased). Safety line already present.",
+  "open_issues": ""
+ },
+ "platformio": {
+  "date": "2026-11-30",
+  "references": [
+   "GitHub releases: platformio/platformio-core (6.2.0)",
+   "GitHub releases: platformio/platform-espressif32 (v9.0.0, 30 Nov 2026; v8.0.0)",
+   "GitHub releases: platformio/platform-ststm32 (v20.1.0)",
+   "GitHub releases: pioarduino/platform-espressif32 (61.04.00)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Official espressif32 9.0.0 (Arduino 4.0.0, IDF 6.1.1) and ststm32 20.1.0 released today: version table, decision rule and trap updated",
+  "open_issues": ""
+ },
+ "power-supply-design": {
+  "date": "2026-11-30",
+  "references": [
+   "TI: SLVA477B Basic Calculation of a Buck Converter's Power Stage",
+   "EUR-Lex: Ecodesign Regulation (EU) 2019/1782 external power supplies (title/scope)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added offline/mains primary-side safety line (isolation transformer, discharge, differential probes)",
+  "open_issues": "IEC 62368-1 edition not checked (paywalled)",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 5,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "presentations-slides": {
+  "date": "2026-11-30",
+  "references": [
+   "Minto, The Pyramid Principle",
+   "Microsoft: make PowerPoint presentations accessible",
+   "W3C WCAG 2.2 contrast"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None",
+  "open_issues": ""
+ },
+ "processor-architecture-riscv": {
+  "date": "2026-11-30",
+  "references": [
+   "RISC-V International: riscv-arch-test README (ACT4 replaces deprecated RISCOF)",
+   "RISC-V Unprivileged ISA (M-extension division semantics, from knowledge)",
+   "RISC-V profiles RVA23 (V mandatory, H in RVA23S64)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "resources.md tools table still recommended RISCOF; now points to riscv-arch-test with ACT4 and marks RISCOF deprecated",
+  "open_issues": ""
+ },
+ "product-compliance-eu": {
+  "date": "2026-11-30",
+  "references": [
+   "EUR-Lex: Del. Reg. 2026/339 (repeal of 2022/30 from 11 Dec 2027)",
+   "EUR-Lex: Del. Reg. 2026/1770 (battery removability derogations)",
+   "EUR-Lex: Reg. 2026/1744 (AI Omnibus, machinery to Annex I section B)",
+   "Commission CRA pages (reporting 11 Sep 2026, full 11 Dec 2027)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "Reg. 2026/1738 described as batteries amendment not confirmed in sources; read consolidated text",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "product-management": {
+  "date": "2026-11-30",
+  "references": [
+   "SVPG (Cagan) four risks",
+   "Intercom: RICE",
+   "Evan Miller: A/B sample size"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None",
+  "open_issues": ""
+ },
+ "project-management": {
+  "date": "2026-11-30",
+  "references": [
+   "Scrum Guide 2020",
+   "PMI: PMBOK Guide 8th edition (Nov 2025)",
+   "Flyvbjerg: reference class forecasting",
+   "Code du travail art. L4532-2 (code.travail.gouv.fr)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "resources: PMBOK entry updated to 8th edition (Nov 2025) | 2026-11-30 open-issue pass: Added 'Legal and safety limits' paragraph: regulatory obligations are constraints (SPS coordination per Code du travail L4532-2, GDPR, product safety, contracts, working time) with cross-links and 'not legal advice'; L4532-2 cited (code.travail.gouv.fr).",
+  "open_issues": ""
+ },
+ "public-procurement-france": {
+  "date": "2026-11-30",
+  "references": [
+   "economie.gouv.fr/daj: seuils 2026-2027 (avis ECOM2600976V)",
+   "Légifrance: Code de la commande publique (R2191-7 avance, délai de paiement)",
+   "service-public: marchés publics fiches"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; EU thresholds 140k/216k/432k/5.404M, avance €50k/2 months, standstill 11/16 days consistent with sources",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "python-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "devguide.python.org: Status of Python versions (3.15 released 2026-10-09, 3.10 EOL 2026-10)",
+   "docs.python.org: What is new in 3.14 / 3.15 (PEP 649, PEP 686, forkserver, free-threading)",
+   "GitHub/PyPI: pyrefly 1.0.0 (2026-05-12), ty 0.0.114"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Type-checker note corrected: pyrefly is stable since 1.0 (May 2026), ty still pre-1.0; resources row updated",
+  "open_issues": ""
+ },
+ "r-programming": {
+  "date": "2026-11-30",
+  "references": [
+   "CRAN: latest release R 4.6.2 (2026-10-29)",
+   "CRAN Repository Policy",
+   "Posit: renv, Positron and ggplot2 4.0 documentation"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; R 4.6.2 currency, R 4.2 if-condition error, renv workflow verified",
+  "open_issues": ""
+ },
+ "rapid-domain-learning": {
+  "date": "2026-11-30",
+  "references": [
+   "Dunlosky et al. 2013, PSPI (learning techniques review)",
+   "Diátaxis"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added Dunlosky 2013 to resources (backs self-test over rereading)",
+  "open_issues": ""
+ },
+ "raspberry-pi-sbc": {
+  "date": "2026-11-30",
+  "references": [
+   "GitHub releases: raspberrypi/pico-sdk (2.3.1)",
+   "GitHub releases: micropython/micropython (1.29.0)",
+   "GitHub releases: raspberrypi/picamera2 (0.3.39)",
+   "GitHub releases: raspberrypi/rpi-imager (2.0.12)",
+   "Raspberry Pi: RP2350 datasheet erratum E9 / A4 stepping"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": "Raspberry Pi OS kernel 6.18 on Trixie images not re-verified"
+ },
+ "real-estate-housing-france": {
+  "date": "2026-11-30",
+  "references": [
+   "service-public.gouv.fr: F2042 logement décent / DPE ban calendar",
+   "service-public.gouv.fr: F1314 encadrement des loyers",
+   "Parliament final vote 19 Nov 2026 on two-year rent-control extension (press, promulgation pending)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Rent control: Parliament definitively adopted 19 Nov 2026 a two-year extension to Nov 2028 for existing communes, no new ones; added F1314 source",
+  "open_issues": "Promulgation of the rent-control extension to confirm on Légifrance; PTZ 2026 zones not re-fetched",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "refactoring": {
+  "date": "2026-11-30",
+  "references": [
+   "Martin Fowler: Refactoring catalog",
+   "Martin Fowler bliki: Parallel Change, Branch by Abstraction, Strangler Fig",
+   "Google SWE book: Large-scale changes"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; parallel change phases and process verified against Fowler",
+  "open_issues": ""
+ },
+ "regular-expressions": {
+  "date": "2026-11-30",
+  "references": [
+   "Python docs: re module (3.15)",
+   "The Open Group: POSIX.1-2024 Base Definitions ch.9 Regular Expressions",
+   "MDN: RegExp.escape()"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Python 3.14+ \\z anchor; POSIX ERE backrefs are a GNU extension, not standard",
+  "open_issues": ""
+ },
+ "release-and-dependencies": {
+  "date": "2026-11-30",
+  "references": [
+   "pnpm: Mitigating supply chain attacks (pnpm.io/supply-chain-security)",
+   "npm Docs: CLI v11 config (min-release-age, ignore-scripts)",
+   "European Commission: CRA reporting obligations",
+   "SemVer 2.0.0 spec"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed; supply-chain settings and CRA dates verified",
+  "open_issues": ""
+ },
+ "reliability-fmea": {
+  "date": "2026-11-30",
+  "references": [
+   "AIAG: AIAG & VDA FMEA Handbook 1st ed. 2019 release notice and June 2020 errata (still current)",
+   "FIDES: FIDES 2022 Edition A announcement (fides-reliability.org)",
+   "Success-run, Arrhenius constant and Weibull rules recomputed"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed: AP/7-step FMEA, FIDES 2022A as latest edition, success-run n=22 and Arrhenius k verified",
+  "open_issues": "IEC 60812/61709 and SN 29500 editions not fetched (paywalled)"
+ },
+ "reverse-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "Ghidra docs (BSim, FunctionID)",
+   "Mandiant: capa/FLOSS docs",
+   "Frida docs"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 6,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "rf-design": {
+  "date": "2026-11-30",
+  "references": [
+   "eCFR: 47 CFR 15.247 (1 W conducted, 6 dBi)",
+   "ETSI EN 300 328 (20 dBm EIRP)",
+   "EUR-Lex: Implementing Decision (EU) 2025/138 (EN 18031 citation) and Delegated Reg. 2026/339 repeal notice",
+   "Recomputed VSWR/RL/FSPL/lambda numbers"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "RED cybersecurity: added 2022/30 applicability 1 Aug 2025, EN 18031 parts, repeal from 11 Dec 2027 under CRA; Implementing Decision 2025/138 in resources",
+  "open_issues": "Repeal act 2026/339 OJ details seen only via secondary sources, marked verify current"
+ },
+ "robotics-mechatronics": {
+  "date": "2026-11-30",
+  "references": [
+   "ISO 10218-1:2025 / 10218-2:2025",
+   "ISO 13849-1:2023, IEC 60204-1, ISO 13850",
+   "Machinery Regulation (EU) 2023/1230"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "robotics-ros2": {
+  "date": "2026-11-30",
+  "references": [
+   "ROS 2 documentation: Releases page (ros2_documentation source)",
+   "REP 2000 source (ros-infrastructure/rep)",
+   "Gazebo: Installing Gazebo with ROS (pairing table)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; distro dates (Lyrical May 2031, Jazzy May 2029, Humble May 2027, Kilted Dec 2026) and Gazebo pairings (Lyrical-Jetty) verified",
+  "open_issues": "REP 2000 source still lists Kilted EOL as Nov 2026 vs Dec 2026 on the releases page; Kilted reaches EOL now, recheck next audit"
+ },
+ "rtos-concurrency": {
+  "date": "2026-11-30",
+  "references": [
+   "GitHub releases: FreeRTOS/FreeRTOS-Kernel (V11.3.3)",
+   "GitHub releases: zephyrproject-rtos/zephyr (v4.5.0)",
+   "Liu & Layland 1973 (RM bound)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "rust-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "Rust Blog: release index (1.100.1 latest, no 2027 edition)",
+   "Rust Blog: Announcing Rust 1.100.0",
+   "Rust Blog: Announcing Rust 1.97.0 (CARGO_BUILD_WARNINGS)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed; versions and 1.97/1.100 features verified",
+  "open_issues": "cfg_select! 1.95 not re-verified"
+ },
+ "schematic-review": {
+  "date": "2026-11-30",
+  "references": [
+   "NXP: UM10204 I2C-bus specification Rev. 7.0 (2021), tr = 0.8473 RC",
+   "ST: AN2867 oscillator gm_crit/gain-margin rule (as cited)",
+   "USB-IF: Type-C Rd 5.1 kOhm"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added mains/HV isolation-barrier part rating item to the sign-off checklist",
+  "open_issues": "ST AN2867 not re-fetched this audit"
+ },
+ "secure-code-review": {
+  "date": "2026-11-30",
+  "references": [
+   "OWASP: Top 10:2025 (A10 Mishandling of Exceptional Conditions)",
+   "MITRE: CWE Top 25",
+   "NIST: SSDF SP 800-218"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "security-compliance": {
+  "date": "2026-11-30",
+  "references": [
+   "ISO: ISO/IEC 27000:2026 catalogue (Ed. 6, July 2026)",
+   "EUR-Lex: NIS2 Directive 2022/2555 and DORA 2022/2554",
+   "Assemblée nationale / vie-publique: projet de loi résilience (AN vote 17 Nov 2026, CMP pending)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "ISO/IEC 27000:2026 described as overview with terms in an annex (not vocabulary)",
+  "open_issues": "CJEU referral date (July 2026) and ANSSI 2028 target not re-verified against primary sources; re-check after CMP and promulgation",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 9,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "sensors-instrumentation": {
+  "date": "2026-11-30",
+  "references": [
+   "BIPM/JCGM: publications page (GUMsuite:2026, JCGM 100 Amd.1:2026, GUM-6:2020)",
+   "IEC 60751 class A tolerance and NAMUR NE 43 limits (as paraphrased by vendor docs, cross-checked)",
+   "NIST ITS-90 thermocouple database (type K sensitivity)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added current GUM document set (Amd.1:2026, GUM-1, GUM-6, JCGM 106) to SKILL and resources",
+  "open_issues": "IEC 60751/60584 not fetched directly (paywalled)"
+ },
+ "seo-optimization": {
+  "date": "2026-11-30",
+  "references": [
+   "Google Search Central: FAQPage structured data doc (FAQ rich result removed May 2026)",
+   "web.dev: Web Vitals thresholds",
+   "Anthropic: Does Anthropic crawl data from the web (support.claude.com 8896518)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "FAQ rich result retirement dated May 2026; added Claude-Agent user agent",
+  "open_issues": ""
+ },
+ "serial-terminals": {
+  "date": "2026-11-30",
+  "references": [
+   "GitHub releases: TeraTermProject/teraterm (5.7.1)",
+   "GitHub releases: tio/tio (3.9)",
+   "GitHub releases: dorssel/usbipd-win (5.3.0)",
+   "Debian salsa: minicom tags (2.11.1)",
+   "the.earth.li/~sgtatham/putty/latest/ (official PuTTY mirror)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed | 2026-11-30 open-issue pass: PuTTY 0.85 confirmed via official mirror the.earth.li latest/ redirect (files dated 2026-08-14); source added.",
+  "open_issues": ""
+ },
+ "shell-for-agents": {
+  "references": [
+   "GNU Coreutils manual: timeout (exit 124)",
+   "GNU Bash manual / BashFAQ 105 (set -e caveats)",
+   "Docker Compose CLI reference (up --wait --wait-timeout)",
+   "sudoers manual (env_reset)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "shell-scripting": {
+  "date": "2026-11-30",
+  "references": [
+   "Google: Shell Style Guide",
+   "The Open Group: POSIX.1-2024 Shell Command Language",
+   "Greg's Wiki: BashFAQ/105 (set -e)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Switch-to-Python threshold aligned to Google guide (~100 lines)",
+  "open_issues": "GNU Bash manual fetch rate-limited (429); errexit rules checked from knowledge and BashFAQ"
+ },
+ "signal-integrity": {
+  "date": "2026-11-30",
+  "references": [
+   "TI: SPRAAR7J High-Speed Interface Layout Guidelines (stitching 200 mil, 90 mil plane edge, 15 mil stubs, 10-35 deg weave)",
+   "Bogatin rules: stripline delay ~170 ps/in, 0.35/tr bandwidth (recomputed)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed: TI layout numbers, delays and impedance targets verified",
+  "open_issues": "PCIe/USB impedance targets not checked against the member-only specs"
+ },
+ "signal-processing": {
+  "date": "2026-11-30",
+  "references": [
+   "MPG/AEI: Heinzel, Ruediger, Schilling, Spectrum and spectral density estimation by the DFT (2002) window table",
+   "SciPy: scipy.signal reference (sos, welch scaling, resample_poly)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed: window CG/ENBW/sidelobe table, SNR/ENOB/jitter formulas and SciPy API names verified",
+  "open_issues": ""
+ },
+ "skill-authoring": {
+  "references": [
+   "Agent Skills specification (agentskills.io)",
+   "agentskills/skills-ref validator.py (ALLOWED_FIELDS)",
+   "Claude docs: Agent Skills overview (reserved words, XML tags, <5k token body)",
+   "Claude Code docs: Skills (5,000 tokens per skill re-attached after compaction, 25,000 combined; 1,536-char listing cap)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Extra-key rejection attributed to skills-ref validator (verified) instead of unverified claude.ai/API claim; added 25,000-token combined compaction budget",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "slicers-orcaslicer-cura": {
+  "date": "2026-11-30",
+  "references": [
+   "GitHub releases: OrcaSlicer 2.5.3, Cura 5.14.0, PrusaSlicer 2.9.7, Bambu Studio 2.9.2",
+   "OrcaSlicer wiki (CLI, calibration)",
+   "OrcaSlicer v2.5.3 source: PrintConfig.cpp, Shortcuts.cpp, GUI_App.cpp, utils.cpp, PresetBundle.hpp",
+   "Ultimaker Uranium UM/Resources.py",
+   "GitHub releases: OrcaSlicer 2.5.3, Cura 5.14.0"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Updated current OrcaSlicer to 2.5.3 (released 28 Nov 2026) | 2026-11-30 open-issue pass: Verified every OrcaSlicer CLI flag in the skill against PrintConfig.cpp @ v2.5.3 (CLI*ConfigDef), all shortcuts against Shortcuts.cpp @ v2.5.3, data-dir logic (user/default, XDG, portable data_dir override: added) and Cura paths against Uranium Resources.py (added macOS path, XDG note). Sources listed.",
+  "open_issues": ""
+ },
+ "smart-contract-auditing": {
+  "date": "2026-11-30",
+  "references": [
+   "Ethereum: EIP-7702 and EIP-6780",
+   "Chainlink: Data Feeds API reference (latestRoundData, deprecated answeredInRound)",
+   "OWASP: Smart Contract Top 10"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "Chainlink API page is client-rendered; deprecation of answeredInRound checked from prior knowledge, not page text",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 3,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "social-benefits-france": {
+  "date": "2026-11-30",
+  "references": [
+   "service-public.gouv.fr: F1069 remboursement consultation (base 30 EUR, 19 EUR refunded)",
+   "service-public.gouv.fr: A18825 suspension réforme retraites (age/quarters table)",
+   "code.travail.gouv.fr / Unédic: rupture conventionnelle durations since 1 Sept 2026 (loi 2026-470)",
+   "CAF: barème RSA 1 April 2026 (651.69 EUR)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "GP visit reimbursement corrected 60% -> 70% (30 EUR -> 19 EUR after 2 EUR forfait); added F1069 and code.travail sources",
+  "open_issues": "AAH 1,041.59 EUR confirmed only by secondary source; franchise amounts not re-checked",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 1
+  }
+ },
+ "software-architecture": {
+  "date": "2026-11-30",
+  "references": [
+   "C4 model: Notation checklist",
+   "ISO 25000 portal: ISO/IEC 25010 product quality model",
+   "SEI: ATAM quality attribute scenarios",
+   "Google (Industrial Empathy): Design docs at Google"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "resources: ISO/IEC 25010:2023 edition noted",
+  "open_issues": ""
+ },
+ "software-defined-radio": {
+  "date": "2026-11-30",
+  "references": [
+   "CEPT ECC: ERC Recommendation 70-03 (amended 9 Oct 2026), Annex 1 and Annex 3 limits",
+   "GitHub: gnuradio/gnuradio releases (3.10.12 latest stable), jopohl/urh archived Dec 2025, greatscottgadgets/hackrf (HackRF Pro)",
+   "Legifrance: Code penal art. 226-15 (as linked)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Corrected 2.4 GHz licence-exempt limit (10 mW EIRP non-specific SRD; 100 mW only wideband data per EN 300 328); pinned GNU Radio 3.10.12 as latest stable; ERC 70-03 edition date in resources",
+  "open_issues": "ANFR exam fees/format not re-checked",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 1
+  }
+ },
+ "software-internationalization": {
+  "date": "2026-11-30",
+  "references": [
+   "Unicode CLDR: Downloads (CLDR 49, 2026-10-22)",
+   "IANA: Time Zone Database (2026f)",
+   "Unicode Consortium: latest version (18.0)",
+   "MDN: Temporal (limited availability)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed; baselines (Unicode 18, CLDR 49, tzdb 2026f, Temporal support) verified",
+  "open_issues": "Temporal Stage 4 date and Chrome/Firefox versions not re-verified (tc39 repo 503)"
+ },
+ "solar-energy-systems": {
+  "date": "2026-11-30",
+  "references": [
+   "Legifrance/CRE: arrete du 1er juin 2026 modifying S21 (via CRE avis 2026-92, Banque des Territoires, CAPEB summaries)",
+   "BOFiP BOI-TVA-LIQ-30-20-97 and arrete du 8 sept 2025 (via CAPEB/FFB/Que Choisir summaries; BOFiP returned 403)",
+   "photovoltaique.info: arrete tarifaire en vigueur (page structure only)",
+   "UTE C 15-712-1 (2010 public copy, §8.1; 2013 ed. free at AFNOR)",
+   "IEC 62548-1:2023+AMD1:2025 webstore (paid)",
+   "Légifrance JORF n°0129 4 June 2026",
+   "CRE délibération 2026-92",
+   "BOFiP BOI-TVA-LIQ-30-20-97-20260610"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed: S21 1.1 c/kWh from 5 June 2026, prime abolished, no total sale <=9 kWc, TVA 5.5% conditions and battery effect all confirmed | 2026-11-30 open-issue pass: String-fuse rule corrected: fuses required when Nc > 1 + I_RM/Isc_STC; France 1.4×Isc_STC ≤ In ≤ I_RM (UTE C 15-712-1 §8.1, read in public 2010 text); IEC 62548-1 1.5-2.4×Isc per fuse-maker paraphrase, flagged unverifiable. Tariff: read Légifrance JORF title of arrêté 1 June 2026 and CRE délibération 2026-92 directly (1.1 c€/kWh paid only when spot ≥ 0; total sale removed incl. 9-100 kWc; skill text corrected). TVA: read BOFiP BOI-TVA-LIQ-30-20-97 (10 June 2026) directly; added the four module criteria and battery rule wording.",
+  "open_issues": "IEC 62548-1:2023+AMD1:2025 fuse window and UTE C 15-712-1 2013 wording not read in the original (paywalled / 2010 copy used); marked in skill and resources"
+ },
+ "solution-exploration": {
+  "references": [
+   "Basecamp Shape Up (appetite, rabbit holes)",
+   "Design Council: Double Diamond",
+   "Extreme Programming: spike solutions"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "source-driven-development": {
+  "references": [
+   "Python docs: datetime.utcnow deprecated in 3.12; fromisoformat accepts Z since 3.11",
+   "Spracklen et al. 2024 package hallucinations (USENIX Security 2025)",
+   "Semantic Versioning 2.0.0"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "spreadsheets-modeling": {
+  "date": "2026-11-30",
+  "references": [
+   "Microsoft Support: XLOOKUP/LET/LAMBDA/GROUPBY, Python in Excel availability",
+   "LibreOffice 24.8 release notes (XLOOKUP, FILTER, LET)",
+   "FAST Standard (financial modelling)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None",
+  "open_issues": ""
+ },
+ "static-timing-sdc": {
+  "date": "2026-11-30",
+  "references": [
+   "AMD UG903: Exceptions priority",
+   "AMD UG949: Timing exceptions precedence; TIMING-24 overridden datapath-only max delay",
+   "Bhasker & Chadha: STA for Nanometer Designs (multicycle hold companion)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "stm32cube-tools": {
+  "date": "2026-11-30",
+  "references": [
+   "ST Community: STM32CubeMX 6.19.0 released (Nov 2026)",
+   "ST Community: STM32CubeIDE 2.3.0 released (Nov 2026)",
+   "ST: RN0114 STM32CubeIDE release notes"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": "CubeIDE for VS Code 3.11, CubeProgrammer 2.23, CubeCLT 1.22 not individually re-verified"
+ },
+ "structured-reasoning": {
+  "references": [
+   "Gema et al. 2025 Inverse Scaling in Test-Time Compute (arXiv 2507.14417)",
+   "Huang et al. 2023 LLMs Cannot Self-Correct Reasoning Yet (ICLR 2024)",
+   "Heuer: Psychology of Intelligence Analysis (ACH)",
+   "Klein: Performing a Project Premortem (HBR 2007)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "subagent-orchestration": {
+  "references": [
+   "Anthropic: How we built our multi-agent research system (4x / 15x token use)",
+   "Claude Code docs: Best practices (subagent cost, read-only reviewer via tools list, skip style)",
+   "Claude Code docs: Subagents"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "svg-vector-graphics": {
+  "references": [
+   "W3C SVG 2 Candidate Recommendation / SVG 1.1",
+   "SVGO 4 changelog and npm metadata (4.1.0, node>=16; removeViewBox/removeTitle off by default)",
+   "DOMPurify README (USE_PROFILES svg/svgFilters), GitHub tags 3.5.0",
+   "resvg 0.50.0, CairoSVG 2.9.1, drawsvg 2.5.1 (PyPI); svgwrite archived"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed (versions and security guidance verified)",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "swift-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "swift.org: Blog index (Swift 6.4, Sep 15 2026",
+   " 6.4.3 current)",
+   "swift.org: Swift 6.4 Released (Subprocess 1.0, std::span bridging, ST-0021 XCTest interop)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed; 6.4 version and features verified",
+  "open_issues": "6.2/6.3 feature attributions (approachable concurrency, Android SDK) checked from knowledge only"
+ },
+ "system-hardening": {
+  "date": "2026-11-30",
+  "references": [
+   "Microsoft Learn: Enable and configure built-in Sysmon (Oct 2026)",
+   "Microsoft: KB 5062710 Secure Boot certificate expiration",
+   "OpenSSH: release notes / pq.html"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Built-in Sysmon: limited to supported Windows 11 (Server 2025 claim not in Microsoft doc), added `sysmon -i config.xml` step and uninstall-standalone-first",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 8,
+   "errors_found_and_fixed": 1
+  }
+ },
+ "systematic-debugging": {
+  "date": "2026-11-30",
+  "references": [
+   "git-scm: git-bisect documentation (run exit codes)",
+   "Python docs: pdb -p and asyncio introspection (3.14+)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed; bisect exit codes verified",
+  "open_issues": ""
+ },
+ "systemverilog-rtl": {
+  "date": "2026-11-30",
+  "references": [
+   "IEEE 1800-2023 SystemVerilog LRM (from knowledge)",
+   "lowRISC Verilog coding style guide",
+   "Cummings: Nonblocking assignments in Verilog synthesis (Paradigm Works library)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": "FPGA ~5-8 LUT levels per cycle is a rule of thumb without a cited source"
+ },
+ "task-planning": {
+  "references": [
+   "Anthropic: Effective harnesses for long-running agents (JSON feature list, progress file, smoke test on resume)",
+   "Claude Code docs: Best practices (interview me, SPEC.md, fresh session)",
+   "Anthropic: Building effective agents"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "technical-diagrams": {
+  "date": "2026-11-30",
+  "references": [
+   "C4 model: notation (c4model.com/diagrams/notation)",
+   "W3C WAI: complex images tutorial",
+   "GitHub docs: creating diagrams (Mermaid)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; C4 notation checklist and WAI long-description rule match sources",
+  "open_issues": ""
+ },
+ "technical-drawing": {
+  "date": "2026-11-30",
+  "references": [
+   "ISO 128-1:2020 / ISO 129-1:2018 catalogue",
+   "ISO 22081:2021 / ISO 2768 / ISO 21920-1",
+   "ASME Y14.5-2018, Y14.35"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed",
+  "open_issues": ""
+ },
+ "technical-editing": {
+  "date": "2026-11-30",
+  "references": [
+   "ASD: ASD-STE100 Issue 9 (Jan 2025) via asd-europe.org / asd-ste100.org",
+   "ISO 24495-1:2023 Plain language",
+   "digital.gov: Federal plain language guidelines",
+   "W3C i18n: text size in translation"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "plainlanguage.gov link moved to digital.gov/guides/plain-language; STE rules verified",
+  "open_issues": ""
+ },
+ "technical-reports": {
+  "date": "2026-11-30",
+  "references": [
+   "JCGM 100:2008 GUM (BIPM)",
+   "ISO/IEC 17025:2017 (decision rule)",
+   "NIST/SEMATECH e-Handbook",
+   "Google SRE book: postmortem culture"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; GUM reporting and 17025 decision-rule statements verified",
+  "open_issues": ""
+ },
+ "technical-writing": {
+  "date": "2026-11-30",
+  "references": [
+   "Diátaxis",
+   "Google developer documentation style guide",
+   "digital.gov: Federal plain language guidelines"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "plainlanguage.gov link moved to digital.gov",
+  "open_issues": ""
+ },
+ "test-driven-development": {
+  "date": "2026-11-30",
+  "references": [
+   "Kent Beck: Canon TDD",
+   "Software Engineering at Google ch.11 Testing Overview"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed; loop and named mistakes match Canon TDD",
+  "open_issues": ""
+ },
+ "testing-strategy": {
+  "date": "2026-11-30",
+  "references": [
+   "Software Engineering at Google ch.11: test sizes, hermeticity",
+   "Playwright: Best practices",
+   "git/CI tooling docs (go test -shuffle, pytest-repeat)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed; test-size definitions verified",
+  "open_issues": ""
+ },
+ "thermal-management": {
+  "date": "2026-11-30",
+  "references": [
+   "TI: SPRA953D Semiconductor and IC Package Thermal Metrics (rev. March 2024)",
+   "Recomputed: thermal-via resistance (~190 K/W), air-rise 1.76 P/Q, sealed-box example, fan laws"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Added SPRA953 rule that psi_JT is not valid with a heatsink fitted (use theta_JC)",
+  "open_issues": "JESD51 and IEC 62368-1 TS limits not fetched (registration/paywall)"
+ },
+ "threat-modeling": {
+  "date": "2026-11-30",
+  "references": [
+   "Threat Modeling Manifesto",
+   "OWASP: Threat Modeling Cheat Sheet",
+   "LINDDUN"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 5,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "time-series-forecasting": {
+  "date": "2026-11-30",
+  "references": [
+   "Hyndman and Athanasopoulos, FPP3: accuracy and time-series cross-validation chapters",
+   "Nixtla statsforecast README (models: ADIDA, CrostonSBA, TSB)",
+   "Amazon Chronos repository (Chronos-2)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; MASE interpretation, model names and foundation models verified",
+  "open_issues": ""
+ },
+ "tool-selection": {
+  "references": [
+   "OSI approved licenses / SPDX list",
+   "Spracklen et al. (USENIX Security 2025) package hallucination 5.2% / 21.7%",
+   "Redis 8 AGPLv3 announcement; HashiCorp BUSL change (2023)",
+   "FOSSi Foundation: LibreLane release (Aug 2025)",
+   "GitHub GraphQL API repository metadata (2026-11-30)",
+   "redpanda-data/redpanda README",
+   "riscv-software-src/riscof README",
+   "fossi-foundation/ciel README"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Catalog: OpenLane 2 -> LibreLane (FOSSi); Quartus now Altera (independent); sources added | 2026-11-30 open-issue pass: Bulk-checked ~240 catalog GitHub repos (archived, last push, licence, latest release) via GraphQL. Fixed: Redpanda (repo archived, source-available licence), RISCOF -> riscv-arch-test ACT 4.x, GF180MCU -> fossi-foundation repo + ciel, dropped/flagged inactive wrk, ScoutSuite, PMapper. Check date and method recorded in catalog and resources.",
+  "open_issues": "Non-GitHub catalog entries (Valgrind, Maxima, OpenVAS, etc.) not bulk-checked; catalog needs periodic re-run",
+  "date": "2026-11-30"
+ },
+ "translation-localization": {
+  "date": "2026-11-30",
+  "references": [
+   "ISO: ISO 17100:2015 catalogue (revision mandatory)",
+   "MQM Council: MQM scoring models (0-1-5-25)",
+   "service-public.gouv.fr: F1400 légalisation/apostille (notaires since 1 May / 1 Sep 2025)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Clarified MQM 0-1-5-25 weights are the scoring-model example, not a fixed default",
+  "open_issues": ""
+ },
+ "tutoring": {
+  "date": "2026-11-30",
+  "references": [
+   "Bastani et al. PNAS 2025 (Generative AI without guardrails can harm learning)",
+   "Cepeda et al. 2008",
+   "Dunlosky et al. 2013",
+   "IES WWC Practice Guide: Organizing Instruction and Study"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; 17% figure and spacing ratios match sources",
+  "open_issues": ""
+ },
+ "typescript-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "Microsoft TypeScript blog: Announcing TypeScript 7.0",
+   "Node.js: Previous releases (LTS 22/24/26, annual cycle from 27)",
+   "TypeScript: TSConfig reference"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed; TS 7 errors, --checkers, API gap and Node LTS lines verified",
+  "open_issues": ""
+ },
+ "typst": {
+  "date": "2026-11-30",
+  "references": [
+   "Typst: changelog index (0.15.1 latest)",
+   "Typst: 0.15.0 changelog (15 June 2026)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "CSL style renames are deprecations with warning, not errors; 0.15.0 release date",
+  "open_issues": ""
+ },
+ "user-manuals-procedures": {
+  "date": "2026-11-30",
+  "references": [
+   "EUR-Lex: Regulation (EU) 2023/1230 Machinery, Art. 10(7) and application date",
+   "EUR-Lex: Regulation (EU) 2023/988 GPSR",
+   "ANSI Z535.6 (NEMA catalogue)",
+   "IEC/IEEE 82079-1:2019 (IEC webstore abstract)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; Machinery Reg digital-instructions rule and 20 Jan 2027 date confirmed",
+  "open_issues": "Z535.6 and 82079-1 checked via catalogue abstracts only (paywalled); possible EU omnibus amendments to digital-instructions rules: verify current"
+ },
+ "ux-ui-design": {
+  "date": "2026-11-30",
+  "references": [
+   "W3C: WCAG 2.2 and WAI WCAG overview",
+   "Design Tokens Community Group: Design Tokens 2025.10 (Final CG Report)",
+   "Nielsen Norman Group: 10 usability heuristics",
+   "GOV.UK Design System"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "none needed; contrast, target size, DTCG status verified",
+  "open_issues": ""
+ },
+ "vehicle-admin-france": {
+  "date": "2026-11-30",
+  "references": [
+   "service-public.gouv.fr: F34014 coup de pouce VE (amount not fixed by regulation, coefficients by decile; page vérifiée 20 Nov 2026)",
+   "service-public.gouv.fr: F34207 amende forfaitaire delays",
+   "Conseil constitutionnel: décision 2026-903 DC (21 May 2026) ZFE censure",
+   "Arrêté of Aug 2026 CEE sheet TRA-EQ-133 (used EV, from 1 Sept 2026)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "EV aid rewritten: no fixed 3,500-5,700 EUR amount, depends on CEE volume, decile coefficient and EU-built bonus; used-EV CEE sheet TRA-EQ-133 since 1 Sept 2026; fine payment delays corrected (45 d, 60 d by telepayment); added sources",
+  "open_issues": "Used-EV premium amount set by operators; ZFE abolition bill pending",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "verification-before-completion": {
+  "references": [
+   "Huang et al. 2023 LLMs Cannot Self-Correct Reasoning Yet",
+   "Kamoi et al. TACL 2024 self-correction survey",
+   "Anthropic: Effective harnesses for long-running agents (end-to-end testing)",
+   "Claude Code docs: Best practices (Stop hook as done-check)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "date": "2026-11-30"
+ },
+ "virtual-machines": {
+  "date": "2026-11-30",
+  "references": [
+   "QEMU docs",
+   "virt-install man page (--osinfo requirement)",
+   "Proxmox VE qm reference (import-from)",
+   "cloud-init NoCloud docs",
+   "virt-manager man/virt-install.rst",
+   "osinfo-db data/os/libosinfo.org",
+   "systemd machine-id(5)",
+   "Proxmox qm(1), Cloud-Init Support wiki, PVE admin guide chapter-qm"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed | 2026-11-30 open-issue pass: Fetched and verified: virt-install.rst (--osinfo requirement since 2022, no detection for --import, detect=on,name= fallback, --cloud-init, --tpm), osinfo-db generic IDs (now suggests linux2024, linux2022 on older DBs), cloud-init NoCloud (CIDATA, both files, instance-id), machine-id(5) (empty file recommended), Proxmox qm(1), Cloud-Init Support wiki and admin guide (x86-64-v2-AES UI default, host vs migration, guest agent). Labelled TCG 10-50× as rule of thumb. 'Claims verified' section added.",
+  "open_issues": ""
+ },
+ "vscode-and-zed": {
+  "date": "2026-11-30",
+  "references": [
+   "VS Code: Updates (1.148, Nov 25 2026",
+   " Local harness deprecation)",
+   "VS Code docs: MCP configuration reference (.mcp.json vs .vscode/mcp.json, inputs, sandbox)",
+   "Zed: Stable releases (1.30.2, checkpoints removed 1.27)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Release cadence corrected: VS Code ships weekly (1.148 by Nov 2026), not monthly",
+  "open_issues": "launch-recipes.md and shortcuts.md not re-verified line by line"
+ },
+ "vulnerability-disclosure": {
+  "date": "2026-11-30",
+  "references": [
+   "Google Project Zero: Vulnerability Disclosure Policy (Full 90, Full 60 Feb 2027, Full 30 Jan 2028)",
+   "European Commission: CRA reporting obligations",
+   "IETF: RFC 9116 security.txt"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Replaced outdated Project Zero 90+30 policy with Full 90 and the planned 60/30-day schedule; updated policy URL",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 6,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "web-accessibility": {
+  "date": "2026-11-30",
+  "references": [
+   "W3C WAI: WCAG standards overview (WCAG 2.2, ISO/IEC 40500:2025, EN 301 549 2026 uses WCAG 2.2)",
+   "ADA.gov: Title II web rule fact sheet (IFR 20 Apr 2026, dates 2027/2028)",
+   "DINUM: accessibilite.numerique.gouv.fr (RGAA 4.1.2, RGAA 5 end 2026)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "France row: RGAA 4.1.2 current, RGAA 5 planned end 2026",
+  "open_issues": "EN 301 549 V4.1.1 exact publication month and OJ citation status not checked on ETSI"
+ },
+ "web-app-security-testing": {
+  "date": "2026-11-30",
+  "references": [
+   "OWASP: WSTG",
+   "OWASP: API Security Top 10 2023",
+   "PortSwigger: request smuggling and race-condition research"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed",
+  "open_issues": "",
+  "adversarial": {
+   "date": "2026-11-30",
+   "claims_checked": 6,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "web-servers-reverse-proxy": {
+  "date": "2026-11-30",
+  "references": [
+   "nginx.org: CHANGES (1.29.7 proxy HTTP/1.1 + keepalive default; 1.27.3 upstream resolve)",
+   "nginx.org: current 1.30.8 stable / 1.31.10 mainline",
+   "Let's Encrypt: certificate lifetimes schedule",
+   "OWASP HTTP Headers Cheat Sheet"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; nginx versions and default changes verified",
+  "open_issues": ""
+ },
+ "windows-powershell": {
+  "date": "2026-11-30",
+  "references": [
+   "Microsoft Learn: PowerShell support lifecycle (7.6 LTS to 14 Nov 2028; 7.4/7.5 end 10 Nov 2026)",
+   "PowerShell Gallery: Pester 6.0.x (Jul 2026)",
+   "Microsoft: KB5065506 PowerShell 2.0 removal",
+   "Microsoft Learn: WSL config"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; lifecycle dates and Pester 6 verified",
+  "open_issues": ""
+ },
+ "wireshark": {
+  "date": "2026-11-30",
+  "references": [
+   "wireshark.org: download page (4.6.10 stable, 4.4.20 old stable)",
+   "Wireshark release notes 4.4/4.6",
+   "Wireshark User's Guide / wireshark-filter man page",
+   "tcpdump pcap-filter(7)"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "None needed; current versions verified",
+  "open_issues": ""
+ },
+ "wordpress-cms": {
+  "date": "2026-11-30",
+  "references": [
+   "WordPress.org: Releases (7.1.5, Nov 18 2026)",
+   "WordPress Hosting Handbook: Server compatibility matrix",
+   "Make WordPress Core: Notes feature in WordPress 6.9",
+   "CNIL: Cookies et autres traceurs"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "PHP guidance aligned to hosting handbook matrix (8.2-8.5), MySQL 8.0 EOL -> 8.4 LTS, Notes is 6.9+ not 7.0+",
+  "open_issues": "CNIL 6/13-month figures not re-fetched this pass (marked verify current in skill)"
+ },
+ "writing-specs": {
+  "date": "2026-11-30",
+  "references": [
+   "IETF: RFC 2119 / RFC 8174 (BCP 14)",
+   "IETF/IAB: RFC 6973 Privacy Considerations (Informational)",
+   "Alistair Mavin: EARS patterns"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Clarified that Security Considerations are mandatory in RFCs while RFC 6973 privacy section is guidance, not an IETF requirement",
+  "open_issues": "ISO/IEC/IEEE 29148 paywalled, not checked"
+ },
+ "zig-engineering": {
+  "date": "2026-11-30",
+  "references": [
+   "ziglang.org: Download (0.17.1, 2026-11-02)",
+   "ziglang.org: 0.17.0 release notes"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "std.builtin is deprecated in favor of std.lang (not removed); all other 0.17 breaking changes verified",
+  "open_issues": "0.16 changes (Juicy Main, std.Io, zig-pkg) not re-fetched; ecosystem.md not re-verified"
+ }
+}

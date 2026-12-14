@@ -1,0 +1,17 @@
+{
+ "agent-core": "Agent Core — reasoning, planning, verification, context & token efficiency, orchestration",
+ "software-engineering": "Software Engineering",
+ "research-writing": "Research, Learning & Writing",
+ "electrical-engineering": "Electrical Engineering",
+ "embedded-systems": "Embedded Systems",
+ "chip-design": "Semiconductor & Chip Design",
+ "security": "Cybersecurity",
+ "science-math": "Mathematics, Physics & Controls",
+ "infrastructure": "DevOps & Infrastructure",
+ "mechanical-engineering": "Mechanical Engineering, CAD, 3D Printing & Robotics Hardware",
+ "business-management": "Business & Management (France focus)",
+ "law-administration": "Law, Administration & Citizen Rights (France focus)",
+ "media-graphics": "Graphics, Media & Visualization (3D, vector, animation, audio/video)",
+ "personal-france": "Personal Finance, Tax, Housing & Family Admin (France focus)",
+ "communication": "Communication, Correspondence & Languages (email, letters, quotes, translation, FR/EN variants)"
+}
