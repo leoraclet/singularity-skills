@@ -322,6 +322,17 @@ Every description gained French trigger terms (`Mots-clés FR`), written origina
 | Platforms | Google Ads / Analytics help, Meta Business Help, LinkedIn Marketing Solutions, Microsoft Advertising, TikTok for Business |
 | Professional bodies and research | ICC/ESOMAR Code 2025, ISO 20252:2026, AMEC Barcelona Principles 4.0, Baymard Institute, Ehrenberg-Bass, IPA |
 
+## Scientific research (Dec 2026)
+
+8 skills; facts from primary sources, text original.
+
+| Area | Primary sources |
+|---|---|
+| Evidence methods | Cochrane Handbook v6.5, Garritty et al. BMJ 2024 (rapid reviews), GRADE / Core GRADE (BMJ 2025), PRISMA 2020 and PRISMA-S, EQUATOR (CONSORT 2025, SPIRIT 2025, STROBE, ARRIVE, TRIPOD+AI), riskofbias.info (RoB 2, ROBINS-I V2), QUADAS-3, AMSTAR 2 |
+| Literature tools | NCBI E-utilities and MeSH, OpenAlex, Crossref (incl. Retraction Watch data), Semantic Scholar, Unpaywall, arXiv, HAL, Zotero docs |
+| Patents | EPO Espacenet and EP Register, WIPO PATENTSCOPE, INPI (base brevets, data.inpi.fr), USPTO Patent Public Search, Lens.org |
+| Fact-checking and research ethics | IFCN, Science Feedback, Debunking Handbook 2020, CNIL methodologies MR-001/MR-003, loi Jardé (service-public), ACM artifact badges |
+
 ## Evaluated and rejected
 
 | Source | Reason |

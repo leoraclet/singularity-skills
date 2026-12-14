@@ -79,6 +79,9 @@ For R projects (renv, tidyverse, Quarto, Shiny, packages), see `r-programming`.
 
 Website A/B test design and CRO process: `conversion-optimization`; marketing attribution, geo tests and MMM: `marketing-analytics`.
 
+Spotting statistical red flags in someone else's paper (p-hacking, relative vs absolute risk, underpowered results): `paper-appraisal`.
+- Planning the study before data exist (power analysis, randomisation, blinding, DOE, pre-registration): `experimental-design`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

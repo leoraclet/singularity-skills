@@ -559,3 +559,19 @@ What's the accepted industry standard for storing passwords, and is it still cur
 Quelle est la pratique recommandée par les références du domaine pour ce cas, et est-elle toujours à jour ?	best-practice-first	fr
 Nobody seems to have solved this; dig through patents, forums and odd corners to find fresh ideas.	exploratory-innovation	en
 Personne n'a l'air d'avoir résolu ça, fouille les brevets et les forums pour trouver des pistes originales.	exploratory-innovation	fr
+Is intermittent fasting actually effective for weight loss, and what do the systematic reviews conclude overall?	evidence-synthesis-consensus	en
+Est-ce que les scientifiques sont vraiment d'accord sur les effets du glyphosate ? Je veux l'état des preuves global.	evidence-synthesis-consensus	fr
+I need to plan a trial comparing two fertilizers on tomato plants, with randomisation and enough replicates to detect a difference.	experimental-design	en
+Comment dimensionner mon expérience sur des souris pour avoir assez de puissance statistique, avec témoins et aveugle ?	experimental-design	fr
+I'm starting a PhD on battery degradation and need to find all relevant papers and get the full texts legally.	literature-search	en
+Je cherche tous les articles publiés sur la microbiote et la dépression, comment construire une bonne équation de recherche PubMed ?	literature-search	fr
+Can you tell me if this study's methodology is solid? The sample seems small and the p-values look suspicious.	paper-appraisal	en
+J'ai lu une étude qui annonce un gros effet, mais je ne sais pas si elle est fiable. Tu peux la critiquer ?	paper-appraisal	fr
+I want to reproduce the results of this arXiv transformer paper from scratch, but the authors left out several hyperparameters.	paper-implementation	en
+Je dois recoder l'algorithme décrit dans cet article de recherche et retrouver leurs résultats, par où commencer ?	paper-implementation	fr
+Before we build our gadget, can we check whether someone already patented something similar to our drone gripper design?	patent-search	en
+Comment vérifier si mon invention existe déjà dans une base de brevets gratuite avant de déposer ?	patent-search	fr
+A viral post says 5G towers cause cancer and cites a study. Is that claim actually true?	scientific-fact-checking	en
+On m'a envoyé un article qui prétend que le sucre rend les enfants hyperactifs, je dois vérifier avant de le publier.	scientific-fact-checking	fr
+Set up a weekly routine so our team keeps up with new developments in solid-state battery research and competitors.	technology-watch	en
+Je veux mettre en place une veille technologique sur l'hydrogène vert pour mon équipe R&D, avec sources et synthèse hebdomadaire.	technology-watch	fr

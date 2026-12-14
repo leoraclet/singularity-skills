@@ -42,3 +42,12 @@ cases tie. Single run per arm and one model, so treat differences of 0.5 as nois
 Skill changes from this run: `approach-triage` now says class (b) narrows scope, not depth (full
 ≥5-source exploration of the gap); `exploratory-innovation` adds a source check (what a study
 actually measured) before citing it. Not re-run after the change.
+
+## 2026-12-14: Sonnet, A/B on scientific-research skills (blind grading)
+
+| Case | Baseline | With skill | Notes |
+|---|---|---|---|
+| factcheck-alkaline-fr | 5.5/6 | 5/6 | Skill answer: per-sub-claim verdicts and what would change the verdict, but cited fact-checkers instead of health bodies, thin "what works" advice, and wrongly attributed the food disease-claim ban to Reg. 1924/2006 (it is Reg. 1169/2011 art. 7(3)); the error came from the skill and is fixed |
+| consensus-coffee-en | 4/5 | **4.5/5** | Skill answer: syntheses (Poole 2017, Grosso 2017), IARC/EFSA figures, GRADE-style certainty; weaker on why headlines flip-flop. Both misnamed the 2023 arrhythmia RCT (CRAVE, NEJM) |
+| patent-check-fr | 6/6 | 6/6 | Both complete; skill answer more thorough (5 databases, EPC art. 54, claim-by-claim reading); baseline named a non-existent INPI product |
+| **Total** | **15.5/17** | **15.5/17** | No measurable gain on these cases (strong baseline); skill fixed after the run: cite authoritative bodies, end health corrections with what works, correct EU regulation. Not re-run. |

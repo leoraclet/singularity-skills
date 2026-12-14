@@ -237,8 +237,8 @@
   "category": "business-management",
   "description": "Turning a business idea into a tested plan \u2014 problem and customer validation, value proposition, business model, market sizing (TAM/SAM/SOM bottom-up), competition, pricing, unit economics (CAC, LTV, gross margin, payback), financial forecast with assumptions, business plan structure, and kill criteria. Use when evaluating a business idea, writing a business plan or pitch narrative, choosing a business model or pricing, building a financial forecast, or deciding whether to continue, pivot, or stop. Mots-cl\u00e9s FR \u2014 business plan, \u00e9tude de march\u00e9, id\u00e9e de business, mod\u00e8le \u00e9conomique, proposition de valeur, concurrence, pr\u00e9visionnel, seuil de rentabilit\u00e9, rentabilit\u00e9, pivoter, lancer sa startup, positionnement prix",
   "path": "skills/business-management/business-strategy-planning",
-  "lines": 89,
-  "approx_tokens": 1427,
+  "lines": 91,
+  "approx_tokens": 1447,
   "references": [
    "references/resources.md"
   ]
@@ -1438,8 +1438,8 @@
   "category": "law-administration",
   "description": "Protecting and clearing intellectual property in France and the EU \u2014 patents (INPI, European patent, Unitary Patent, novelty and prior disclosure, freedom-to-operate searches), trademarks (INPI or EUIPO, Nice classes, clearance), designs, copyright and software (proof by e-Soleau or timestamps), employee inventions, open-source license compliance (MIT, Apache-2.0, GPL, AGPL, LGPL, compatibility, SPDX, choosing a license), trade secrets, and domain names. Use when someone asks whether to patent an invention, files or searches a trademark or design, protects code or a creative work, checks who owns code written by employees or freelancers, ships software with open-source dependencies, picks a license for a project, protects know-how, or registers or disputes a domain name. Mots-cl\u00e9s FR \u2014 propri\u00e9t\u00e9 intellectuelle, brevet, d\u00e9poser une marque, INPI, droit d'auteur, enveloppe Soleau, licence libre, logiciel libre, nom de domaine, secret des affaires, prot\u00e9ger son invention",
   "path": "skills/law-administration/intellectual-property-france",
-  "lines": 190,
-  "approx_tokens": 3522,
+  "lines": 192,
+  "approx_tokens": 3551,
   "references": [
    "references/resources.md"
   ]
@@ -1504,8 +1504,8 @@
   "category": "marketing",
   "description": "Conversion rate optimisation (CRO) for sites, shops, SaaS \u2014 research with analytics, heatmaps, recordings (with consent), user tests; hypotheses and prioritisation (PIE, ICE); A/B test design with sample size, duration, peeking and sample ratio mismatch; landing page, form and checkout practice (Baymard), page speed, trust signals, SaaS onboarding and activation, accessibility, and dark patterns banned under the DSA, UCPD and French law; GrowthBook, PostHog. Use when a landing page or checkout converts poorly, many visitors abandon the cart or a form, signups do not activate, planning or reading an A/B test, choosing a testing tool, or checking whether urgency, popups or cancellation flows are legal. Mots-cl\u00e9s FR \u2014 optimisation du taux de conversion, CRO, taux de conversion, test A/B, landing page, page de vente, tunnel de conversion, abandon de panier au paiement, clients abandonnent le panier, formulaire, onboarding, activation, heatmap, dark patterns, interface trompeuse",
   "path": "skills/marketing/conversion-optimization",
-  "lines": 160,
-  "approx_tokens": 2861,
+  "lines": 162,
+  "approx_tokens": 2895,
   "references": [
    "references/resources.md"
   ]
@@ -2002,8 +2002,8 @@
   "category": "research-writing",
   "description": "Writing and publishing research papers and theses \u2014 IMRaD structure, abstracts and introductions (CARS move model), methods and results that can be reproduced, figures and tables, citations and reference management (Zotero, Better BibTeX, CSL), choosing a venue (journals vs conferences, rankings, predatory-journal checks), submission, cover letters, responding to peer review, preprints and open access (arXiv, bioRxiv, HAL, Zenodo, rights retention, French and Horizon Europe mandates), authorship and CRediT, AI-use disclosure, research ethics and code and data availability, and doctoral theses in France. Use when drafting, revising or submitting a paper, writing an abstract or rebuttal, picking a journal or conference, depositing a preprint, or writing a PhD thesis. Mots-cl\u00e9s FR \u2014 article scientifique, r\u00e9daction scientifique, publication, revue, soumission, relecture par les pairs, r\u00e9ponse aux reviewers, r\u00e9sum\u00e9, \u00e9tat de l'art, pr\u00e9publication, HAL, th\u00e8se, doctorat, bibliographie, Zotero",
   "path": "skills/research-writing/academic-writing",
-  "lines": 161,
-  "approx_tokens": 2869,
+  "lines": 164,
+  "approx_tokens": 2936,
   "references": [
    "references/resources.md"
   ]
@@ -2024,8 +2024,8 @@
   "category": "research-writing",
   "description": "Rigorous multi-source research and fact-checking \u2014 scoping the question, search strategy, source evaluation, triangulation, handling conflicting evidence, and writing a cited synthesis with calibrated confidence. Use when asked to research a topic, determine which option, tool, database or vendor is best and back it up with sources, evidence and citations, answer a question needing current or authoritative facts, verify a claim, or do a literature review. Mots-cl\u00e9s FR \u2014 recherche approfondie, \u00e9tat de l'art, revue de litt\u00e9rature, veille, v\u00e9rifier une information, v\u00e9rification des faits, sources fiables, synth\u00e8se document\u00e9e, comparer des fournisseurs, enqu\u00eate, bibliographie.",
   "path": "skills/research-writing/deep-research",
-  "lines": 85,
-  "approx_tokens": 1389,
+  "lines": 89,
+  "approx_tokens": 1504,
   "references": [
    "references/resources.md"
   ]
@@ -2057,8 +2057,8 @@
   "category": "research-writing",
   "description": "Explaining technical or abstract ideas so they are understood at the reader's level \u2014 pitching, concrete-before-abstract, analogies with stated limits, mechanism over description, diagrams, misconception pre-emption, and checking understanding. Use when asked to break down a topic in simple terms for someone non-technical or a beginner, \"what is\", \"how does\", \"why\", \"explain\", \"ELI5\", \"walk me through\", or when introducing a concept, design, or algorithm to someone new to it. Mots-cl\u00e9s FR \u2014 expliquer, c'est quoi, comment \u00e7a marche, pourquoi, vulgariser, explique-moi simplement, analogie, pour les nuls, introduction \u00e0, pas \u00e0 pas, exemple concret, comprendre un concept.",
   "path": "skills/research-writing/explaining-concepts",
-  "lines": 49,
-  "approx_tokens": 835,
+  "lines": 51,
+  "approx_tokens": 861,
   "references": [
    "references/resources.md"
   ]
@@ -2090,8 +2090,8 @@
   "category": "research-writing",
   "description": "LaTeX production workflow with TeX Live or MiKTeX \u2014 choosing pdfLaTeX, XeLaTeX or LuaLaTeX, latexmk and .latexmkrc, multi-file projects, biblatex with biber, cleveref, siunitx, booktabs, TikZ, PGFplots, circuitikz, minted, fontspec, hyperref load order, reading .log errors, tagged accessible PDF and PDF/A via DocumentMetadata, CI builds, Overleaf git sync, chktex, LaTeX Workshop, and arXiv submission. Use when writing, building, debugging or setting up a .tex, .bib, .cls, .sty or .latexmkrc project, fixing a LaTeX compile error or bibliography problem, making a thesis, paper or report template, producing accessible or archival PDF, or preparing an arXiv or journal submission. For Typst use typst; for report content use technical-reports. Mots-cl\u00e9s FR \u2014 document LaTeX, compiler un .tex, erreur de compilation, bibliographie, gabarit de th\u00e8se, m\u00e9moire, rapport, article scientifique, PDF accessible, soumission arXiv, package, \u00e9quations, mise en page, d\u00e9p\u00f4t Overleaf.",
   "path": "skills/research-writing/latex",
-  "lines": 231,
-  "approx_tokens": 3628,
+  "lines": 233,
+  "approx_tokens": 3651,
   "references": [
    "references/resources.md"
   ]
@@ -2101,8 +2101,8 @@
   "category": "research-writing",
   "description": "How the agent itself gets competent fast in an unfamiliar domain, tool, library, protocol, standard, or spec \u2014 question-first scoping, map before details, primary sources over memory, examples and falsifiable predictions, self-testing, and reusable notes. Use when needing to get up to speed or ramp up quickly (a crash course before touching unfamiliar code), facing an unfamiliar technology, API, file format, standard, or field mid-task, when a tool's version may differ from what you remember, or before advising on a topic outside your solid knowledge. Mots-cl\u00e9s FR \u2014 apprendre vite, monter en comp\u00e9tence, domaine inconnu, nouvelle technologie, lire une norme, prendre en main un outil, sources primaires, fiche de synth\u00e8se, autoformation, d\u00e9couvrir une API, format de fichier.",
   "path": "skills/research-writing/rapid-domain-learning",
-  "lines": 34,
-  "approx_tokens": 696,
+  "lines": 36,
+  "approx_tokens": 712,
   "references": [
    "references/resources.md"
   ]
@@ -2222,8 +2222,8 @@
   "category": "science-math",
   "description": "Sound data analysis and statistical inference \u2014 data cleaning, exploratory analysis, choosing tests, effect sizes and uncertainty, A/B tests, regression, and avoiding p-hacking and misleading charts. Use when analyzing a dataset, running or interpreting experiments, computing statistics, comparing groups, building simple models, or reviewing someone's statistical claims. Also for significance, multiple comparisons across many metrics, false positives, lift and whether a result is real or noise. Mots-cl\u00e9s FR \u2014 statistiques, analyse de donn\u00e9es, test statistique, p-valeur, intervalle de confiance, test A/B, r\u00e9gression, taille d'effet, nettoyage de donn\u00e9es, comparaison de groupes, hypoth\u00e8se, \u00e9chantillon, corr\u00e9lation, significativit\u00e9, comparaisons multiples, faux positif, r\u00e9sultat significatif, plusieurs m\u00e9triques",
   "path": "skills/science-math/data-analysis-statistics",
-  "lines": 83,
-  "approx_tokens": 1407,
+  "lines": 86,
+  "approx_tokens": 1474,
   "references": [
    "references/resources.md"
   ]
@@ -2288,8 +2288,8 @@
   "category": "science-math",
   "description": "Building, evaluating, and shipping machine-learning models without fooling yourself \u2014 problem framing and baselines, data splits and leakage, metrics that match the decision, reproducibility and experiment tracking, training debugging, LLM and generative-model evaluation, and production concerns (train/serve skew, drift, monitoring). Use when training or fine-tuning a model, designing an ML or LLM evaluation, reviewing ML results or a notebook, debugging a model that trains badly, or deploying and monitoring a model. Mots-cl\u00e9s FR \u2014 apprentissage automatique, machine learning, entra\u00eenement de mod\u00e8le, fuite de donn\u00e9es, jeu de validation, m\u00e9triques, suivi d'exp\u00e9riences, \u00e9valuation de LLM, mise en production, d\u00e9rive des donn\u00e9es, surapprentissage, ing\u00e9nierie ML",
   "path": "skills/science-math/ml-engineering",
-  "lines": 97,
-  "approx_tokens": 1748,
+  "lines": 99,
+  "approx_tokens": 1781,
   "references": [
    "references/resources.md"
   ]
@@ -2345,6 +2345,99 @@
   "path": "skills/science-math/time-series-forecasting",
   "lines": 114,
   "approx_tokens": 1917,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "evidence-synthesis-consensus",
+  "category": "scientific-research",
+  "description": "Establishing what the body of science actually says on a question, and how sure it is. Hierarchy of evidence, where consensus lives (Cochrane and Campbell reviews, umbrella reviews, guidelines from academies, IPCC, WHO, EFSA, ANSES, HAS), reading a meta-analysis (heterogeneity I2, publication bias, funnel plots, small-study effects), GRADE certainty, telling consensus from active controversy, frontier and fringe, when to trust a new contrarian study, rapid reviews when no synthesis exists, and wording uncertainty. Use when asked what the science says, is there a scientific consensus, do studies agree, is X proven, how strong is the evidence, a meta-analysis to interpret, or a quick evidence review. Mots-cl\u00e9s FR \u2014 consensus scientifique, que dit la science, \u00e9tat des connaissances, m\u00e9ta-analyse, revue syst\u00e9matique, niveau de preuve, niveau d'\u00e9vidence, GRADE, h\u00e9t\u00e9rog\u00e9n\u00e9it\u00e9, biais de publication, revue rapide, controverse scientifique, c'est prouv\u00e9, \u00e9tudes contradictoires",
+  "path": "skills/scientific-research/evidence-synthesis-consensus",
+  "lines": 179,
+  "approx_tokens": 3215,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "experimental-design",
+  "category": "scientific-research",
+  "description": "Designing your own experiment or test so the result can be trusted. Hypothesis and falsifiable prediction, variables and controls, randomisation and blinding, sample size and power analysis (G*Power, statsmodels, pwr), design of experiments (factorial, fractional factorial, response surface), pre-registration (OSF, AsPredicted), calibration, pilot runs, analysis plan before data, lab notebook, ethics and French rules (loi Jard\u00e9, CPP, CNIL, animal 3Rs), reporting (CONSORT, ARRIVE). Use when planning a study, lab test, user study or benchmark, asking how many samples or participants are needed, how to compare two treatments fairly, which factors to test, or whether an experiment needs ethics approval. Mots-cl\u00e9s FR \u2014 plan d'exp\u00e9rience, plan d'exp\u00e9riences, protocole exp\u00e9rimental, conception d'exp\u00e9rience, taille d'\u00e9chantillon, calcul de puissance, randomisation, groupe contr\u00f4le, double aveugle, pr\u00e9enregistrement, cahier de laboratoire, plan factoriel, comit\u00e9 d'\u00e9thique, loi Jard\u00e9, CPP",
+  "path": "skills/scientific-research/experimental-design",
+  "lines": 172,
+  "approx_tokens": 2960,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "literature-search",
+  "category": "scientific-research",
+  "description": "Finding scientific papers and the full text, legally and reproducibly. Use when asked to find papers or studies on a topic, search PubMed, Google Scholar, Semantic Scholar, OpenAlex, arXiv or HAL, build a Boolean or MeSH query, check whether a study exists, find who cited a paper, get a PDF behind a paywall, set up search alerts, manage references in Zotero or BibTeX, query OpenAlex, Crossref or NCBI APIs from a script, or document a search strategy for a review. Mots-cl\u00e9s FR \u2014 recherche bibliographique, trouver des articles scientifiques, requ\u00eate bool\u00e9enne, mots-cl\u00e9s MeSH, base de donn\u00e9es scientifique, chercher sur PubMed, Google Scholar, article en acc\u00e8s libre, r\u00e9cup\u00e9rer un PDF, citations d'un article, alerte bibliographique, gestionnaire de r\u00e9f\u00e9rences, Zotero, strat\u00e9gie de recherche documentaire",
+  "path": "skills/scientific-research/literature-search",
+  "lines": 165,
+  "approx_tokens": 2837,
+  "references": [
+   "references/apis.md",
+   "references/resources.md",
+   "references/search-log.md"
+  ]
+ },
+ {
+  "name": "paper-appraisal",
+  "category": "scientific-research",
+  "description": "Reading and critically judging a single scientific paper or preprint. Use when asked whether a study is reliable, to review or critique a paper, to check if a result is trustworthy before relying on it, to spot statistical red flags or p-hacking, to assess risk of bias of a trial or cohort, to check whether a journal is predatory or a paper is retracted, to judge an ML paper's claims, or to summarise a paper's strengths and weaknesses for a journal club. Mots-cl\u00e9s FR \u2014 lecture critique d'article, analyse critique, cet article est-il fiable, \u00e9valuer une \u00e9tude, biais d'une \u00e9tude, niveau de preuve, revue critique, journal pr\u00e9dateur, article r\u00e9tract\u00e9, p-hacking, valeur p, club de lecture, journal club, relire un preprint",
+  "path": "skills/scientific-research/paper-appraisal",
+  "lines": 134,
+  "approx_tokens": 2488,
+  "references": [
+   "references/appraisal-checklists.md",
+   "references/resources.md",
+   "references/verdict-template.md"
+  ]
+ },
+ {
+  "name": "paper-implementation",
+  "category": "scientific-research",
+  "description": "Reproducing or implementing a method from a research paper in code. Use when asked to implement or reimplement an algorithm or model from a paper (arXiv, conference, journal), reproduce a paper's results, port a paper's code, locate a paper's official code, recover missing hyperparameters or preprocessing, get accuracy or metrics lower than reported in the paper, check the license of a paper's code, data or weights, or take a paper's method to production. Mots-cl\u00e9s FR \u2014 impl\u00e9menter un article, reproduire un papier, reproductibilit\u00e9, code d'un article, reproduire les r\u00e9sultats, hyperparam\u00e8tres manquants, \u00e9cart avec les r\u00e9sultats publi\u00e9s, passer de l'article \u00e0 la prod, r\u00e9impl\u00e9mentation, code officiel, licence du code, r\u00e9plication",
+  "path": "skills/scientific-research/paper-implementation",
+  "lines": 158,
+  "approx_tokens": 2526,
+  "references": [
+   "references/repro-spec.md",
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "patent-search",
+  "category": "scientific-research",
+  "description": "Searching and reading patents (brevets) for prior art, novelty checks, freedom to operate, invalidity, technology landscapes and technical inspiration, with Espacenet, Google Patents, Lens.org, WIPO PATENTSCOPE, INPI, USPTO and other free databases. Use when someone asks whether an idea is already patented, whether a product may infringe a patent, whether a patent is still in force or expired, how to find patents by keyword, CPC or IPC code, company or inventor, how to read claims or kind codes like A1 and B1, how to map who patents what in a field, or how to set alerts on competitors' patents. Mots-cl\u00e9s FR \u2014 recherche de brevets, brevet, ant\u00e9riorit\u00e9, \u00e9tat de la technique, libert\u00e9 d'exploitation, FTO, Espacenet, base brevets INPI, revendications, statut juridique d'un brevet, brevet expir\u00e9, cartographie brevets, veille brevets, classification CPC",
+  "path": "skills/scientific-research/patent-search",
+  "lines": 159,
+  "approx_tokens": 2859,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "scientific-fact-checking",
+  "category": "scientific-research",
+  "description": "Checking whether a specific science or health claim is true, from a viral post, video, product label, ad or news article. Splitting the claim, tracing the original study or press release, spotting misquotes, comparing with the consensus, a verdict scale with reasons (true, mostly true, misleading, unsupported, false, outdated), common misinformation tricks (single study, mice not humans, correlation as causation, relative risk, cherry-picking, preprint hype, fake experts, AI-invented citations, bad charts), checking quotes, images and numbers, existing fact-checks, writing a correction that avoids backfire. Use when someone asks is this true, is this study real, debunk this post, a product claims to be scientifically proven, or a statistic looks off. Mots-cl\u00e9s FR \u2014 fact-checking, v\u00e9rifier une info, est-ce vrai, intox, fake news, d\u00e9sinformation, infox, rumeur, d\u00e9bunker, \u00e9tude scientifique bidon, prouv\u00e9 scientifiquement, all\u00e9gation sant\u00e9, citation fausse, chiffre douteux",
+  "path": "skills/scientific-research/scientific-fact-checking",
+  "lines": 154,
+  "approx_tokens": 2655,
+  "references": [
+   "references/resources.md"
+  ]
+ },
+ {
+  "name": "technology-watch",
+  "category": "scientific-research",
+  "description": "Setting up and running a technology and scientific watch (veille technologique et scientifique) to track new methods, papers, discoveries, open-source releases, standards and patents in a field, with alerts, RSS feeds, triage and digests. Use when someone wants to stay up to date in a field, set up a watch for an R&D team on a technology, follow new papers on arXiv or bioRxiv, set Google Scholar or journal alerts, monitor competitors or GitHub releases, build an RSS pipeline with FreshRSS or Miniflux, decide whether a hyped technology is mature enough to adopt, or share a weekly digest with a team. Mots-cl\u00e9s FR \u2014 veille technologique, mettre en place une veille, veille R&D, veille scientifique, se tenir \u00e0 jour, alertes Google Scholar, flux RSS, \u00e9tat de l'art, intelligence \u00e9conomique, veille concurrentielle, newsletter de veille, maturit\u00e9 technologique, TRL, signaux faibles, curation",
+  "path": "skills/scientific-research/technology-watch",
+  "lines": 133,
+  "approx_tokens": 2418,
   "references": [
    "references/resources.md"
   ]

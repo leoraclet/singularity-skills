@@ -31,6 +31,8 @@ For an unfamiliar **codebase**, use `codebase-onboarding` instead.
 9. **Leave notes** (glossary, key commands, pitfalls, versions) in the task's notes file so
    neither you nor the next agent relearns it.
 
+Staying current after the initial ramp-up: `technology-watch`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

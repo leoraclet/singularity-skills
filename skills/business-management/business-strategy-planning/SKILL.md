@@ -72,6 +72,8 @@ After validation, ongoing discovery, prioritization and roadmaps: see `product-m
 
 Surveys, interviews, top-down vs bottom-up sizing and pricing research methods: `market-research`; pricing tiers, discounts and French price display: `pricing-strategy`.
 
+Competitor and technology monitoring within legal limits: `technology-watch`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Limits (legal, financial)

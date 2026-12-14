@@ -36,3 +36,6 @@ Advice cases (2026-11-30): each folder has `PROMPT.md` (the task) and `EXPECTED.
 | [`leaked-secret-git-en`](cases/leaked-secret-git-en/) | `git-advanced` |
 | [`standard-api-pagination-en`](cases/standard-api-pagination-en/) | `approach-triage` → `best-practice-first` |
 | [`novel-beehive-swarm-en`](cases/novel-beehive-swarm-en/) | `approach-triage` → `exploratory-innovation` |
+| [`factcheck-alkaline-fr`](cases/factcheck-alkaline-fr/) | `scientific-fact-checking` |
+| [`consensus-coffee-en`](cases/consensus-coffee-en/) | `evidence-synthesis-consensus` |
+| [`patent-check-fr`](cases/patent-check-fr/) | `patent-search` |

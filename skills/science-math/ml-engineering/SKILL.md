@@ -93,6 +93,8 @@ Serving and fine-tuning open-weight LLMs on your own GPUs or Mac: see `local-llm
 
 Data and legal limits: minimise personal data and check the legal basis (`gdpr-compliance`), test for bias across relevant groups, and check whether the use case is regulated (`ai-act-compliance`).
 
+Reimplementing or reproducing a method from a paper (official code, missing details, tolerance, licenses): `paper-implementation`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

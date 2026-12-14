@@ -131,6 +131,18 @@
   "fixes": "Apprentice aid: €5,000 up to bac for <250 staff is the permanent aide unique, not the décret 2026-168 aid, and not cumulable (service-public A18837; Lefebvre Dalloz). Verified OK: SMIC €12.31 (1 Jun 2026) and €12.51 announced for 1 Dec 2026, congé supplémentaire de naissance, RC contribution 40%, pay-transparency bill 10 Sept 2026.",
   "unverifiable": "SMIC 1 Dec 2026 decree not yet published at check time (announced +1.6%)."
  },
+ "evidence-synthesis-consensus": {
+  "claims_checked": 9,
+  "errors_found": 2,
+  "fixes": "AMSTAR 2 critical domains list omitted 'excluded studies with justification' (Shea BMJ 2017). Rapid-review screening rule omitted the second reviewer on all excluded abstracts (Cochrane RR guidance; Garritty BMJ 2024). Confirmed: 24 recommendations, I2 bands ch.10, Egger >=10 studies, Cook 2013 97%, Lynas 2021 >99%, OSC 2015 36%.",
+  "unverifiable": "Exact 2024 wording of screening recommendation (BMJ full text 403); based on 2020 guidance + training material."
+ },
+ "experimental-design": {
+  "claims_checked": 9,
+  "errors_found": 1,
+  "fixes": "Trial registration: WHO ICTRP is a portal, not a registry; ICMJE accepts ClinicalTrials.gov or any WHO ICTRP primary registry, at or before first enrolment (icmje.org).",
+  "unverifiable": "none material. Confirmed: CNIL MR-001/MR-003 updated May 2026 (cnil.fr), ESR-Projets/APAFiS (enseignementsup-recherche.gouv.fr), sample sizes 26/64/394, AsPredicted 9 questions, loi Jardé categories."
+ },
  "family-succession-france": {
   "claims_checked": 8,
   "errors_found": 1,
@@ -221,6 +233,12 @@
   "fixes": "none",
   "unverifiable": "Point-justice 3039 from memory"
  },
+ "literature-search": {
+  "claims_checked": 10,
+  "errors_found": 1,
+  "fixes": "OpenAlex syntax row said truncation and proximity unsupported; OpenAlex docs now support trailing wildcards via search.exact and \"a b\"~N proximity (help.openalex.org search-entities). Confirmed: Sci-Hub blocking 2019/Dec 2020/Oct 2022 (Next INpact, Legavox), OpenAlex key since 13 Feb 2026, Crossref pool limits, NCBI, arXiv, Unpaywall, LRN art. 30 embargoes, Cochrane 12-month rerun.",
+  "unverifiable": "Google Scholar 256-char limit (only secondary sources: Gusenbauer & Haddaway 2020; already marked verify current)."
+ },
  "llm-security": {
   "claims_checked": 3,
   "errors_found": 0,
@@ -256,6 +274,24 @@
   "errors_found": 0,
   "fixes": "none",
   "unverifiable": "Checked from memory, not fetched: loi Evin L3323-2, L222-16-1, TTPA date, Google/Meta EU political-ad stop, Sapin 93-122, the Google 2x/30.4 pacing rule, and the Meta, Google and TikTok thresholds. The UET 5 May 2025 date was confirmed by a web search (vendor pages and a Microsoft blog)."
+ },
+ "paper-appraisal": {
+  "claims_checked": 9,
+  "errors_found": 0,
+  "fixes": "none",
+  "unverifiable": "ROBINS-I V2 launch date (Nov 2024 per developers vs '2025' per Cochrane); skill hedges with verify current. QUADAS-3 Ann Intern Med Feb 2026, STARD 2015 still current, PROBAST+AI 2025, CONSORT 2025 30 items confirmed."
+ },
+ "paper-implementation": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "none",
+  "unverifiable": "Papers with Code shutdown July 2025 confirmed only by secondary sources (no official Meta notice found)."
+ },
+ "patent-search": {
+  "claims_checked": 9,
+  "errors_found": 0,
+  "fixes": "none",
+  "unverifiable": "Effect of decree 2026-576 (INPI procedures) on opposition; 9-month INPI opposition window confirmed on inpi.fr. Kind codes (EP/US/FR), art. 54/63/99 EPC, 35 USC 102(b)(1), SPC 5y+6m confirmed."
  },
  "pentest-methodology": {
   "claims_checked": 6,
@@ -323,6 +359,12 @@
   "fixes": "none; strings -el, readelf/rabin2 flags, capa/floss, qemu-arm -g, entropy ~7.2 heuristic (Lyda & Hamrock) consistent",
   "unverifiable": "checksec syntax differs between checksec.sh (--file=) and Go checksec v3"
  },
+ "scientific-fact-checking": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "none",
+  "unverifiable": "Sumner BMJ 2014 percentages checked from memory only (40/33/36%)."
+ },
  "secure-code-review": {
   "claims_checked": 8,
   "errors_found": 0,
@@ -358,6 +400,12 @@
   "errors_found": 1,
   "fixes": "Missing critical warning: TPM2 auto-unlock bound to PCR 7 only, no PIN, is bypassable with physical access (initrd/filesystem-swap attack); added --tpm2-with-pin=yes. Sources: systemd-cryptenroll(1), news.opensuse.org 2025-07-18. Verified OK: OpenSSH 10 mlkem768x25519 default and DSA removal, Secure Boot 2011 CA expiries Jun-Oct 2026, Win10 consumer ESU Oct 2026, native Sysmon feature name (learn.microsoft.com), ASR 1121/1122.",
   "unverifiable": "KB 5062710 number not re-fetched"
+ },
+ "technology-watch": {
+  "claims_checked": 7,
+  "errors_found": 0,
+  "fixes": "none",
+  "unverifiable": "none. Confirmed DIAGSECO/SISSE (entreprises.gouv.fr), Code de commerce L151-1/L151-3, H2020 TRL definitions, FreshRSS/Miniflux licences."
  },
  "threat-modeling": {
   "claims_checked": 5,

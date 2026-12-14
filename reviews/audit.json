@@ -1890,6 +1890,66 @@
   "fixes": "",
   "open_issues": "Show dates and venues not fixed (marked verify); 1,500-person declaration threshold stated as 'often' without primary text check; SPRE collection via SACEM not verified; stand-cost share and staffing ratios are practitioner rules of thumb without a primary source."
  },
+ "evidence-synthesis-consensus": {
+  "date": "2026-12-14",
+  "references": [
+   "Cochrane: Handbook v6.5 (2024, 6.5.1 2025) ch. 10, 13, 14",
+   "Garritty et al.: Cochrane rapid review methods guidance, BMJ 2024;384:e076335",
+   "GRADE Working Group: Core GRADE series, BMJ 2025",
+   "Shea et al.: AMSTAR 2, BMJ 2017",
+   "riskofbias.info: RoB 2, ROBINS-I v2 (2025)",
+   "PRISMA 2020",
+   "SWiM (BMJ 2020)",
+   "Lynas et al. 2021 ERL",
+   "Open Science Collaboration, Science 2015",
+   "Ioannidis, Milbank Q 2016"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "Description trimmed under 1000 chars; AMSTAR link replaced by the BMJ 2017 DOI (amstar.ca pages 404 to scripts).",
+  "open_issues": "Rapid-review minimums (20% second screening, 2 databases) paraphrased from the Garritty 2024 recommendations from secondary summaries, not re-read in full. Cook 2013 cited in body but not linked in resources. Several resources (IPCC, Cochrane Library, NAP, EFSA Journal) bot-block scripts; confirmed only via Wayback snapshots. Non-health fields (ecology, physics) covered thinly beyond IPCC.",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 9,
+   "errors_found_and_fixed": 2
+  }
+ },
+ "experimental-design": {
+  "date": "2026-12-14",
+  "references": [
+   "NIST/SEMATECH e-Handbook ch. 5",
+   "JCGM 100 (GUM)",
+   "CONSORT 2025 and SPIRIT 2025",
+   "ARRIVE 2.0",
+   "EQUATOR Network",
+   "Code de la santé publique L1121-1 (loi Jardé)",
+   "CNIL MR-001/MR-003 (updated May 2026), MR-004",
+   "Directive 2010/63/EU; Code rural R214-87 ff.; MESR project authorisation page",
+   "ICMJE trial registration",
+   "Lakens, Collabra 2022"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 1,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "pyDOE3 repo found archived; switched to the maintained pydoe/pydoe (BSD-3-Clause). Animal project filing updated to ESR-Projets after the ministry page; CNIL MR update date added.",
+  "open_issues": "Power benchmarks (26/64/394 per group) and the statsmodels snippet not executed here (statsmodels and scipy not installed); they match standard Cohen tables. RIPH category obligations and CNIL MR scopes marked verify current; ministry and CNIL pages not read in full. AsPredicted question count and OSF 4-year embargo from memory.",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 9,
+   "errors_found_and_fixed": 1
+  }
+ },
  "explaining-concepts": {
   "date": "2026-11-30",
   "references": [
@@ -2899,6 +2959,36 @@
   "fixes": "None needed | 2026-11-30 open-issue pass: Fetched and verified: Netflix 60s checklist (Gregg PDF copy), iostat(1) %util/aqu-sz/await/-z, kernel PSI doc (some/full, windows, cgroup files, system CPU full=0). Labelled st>~5% and PSI memory some>~10% as rules of thumb; added note that system-wide CPU full is always 0; 'Claims verified' section in resources.md.",
   "open_issues": ""
  },
+ "literature-search": {
+  "date": "2026-12-14",
+  "references": [
+   "Cochrane Handbook ch. 4",
+   "PRISMA-S 2021",
+   "PRESS 2015",
+   "PubMed User Guide",
+   "OpenAlex docs (API key since 13 Feb 2026)",
+   "Crossref REST API access docs (limits July 2026)",
+   "Crossref Retraction Watch docs",
+   "NCBI E-utilities",
+   "Unpaywall API docs",
+   "Loi pour une République numérique art. 30"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "OpenAlex keyless email-param pattern replaced by required API key; Crossref limits updated to per-request-type values",
+  "open_issues": "OpenAlex daily allowance unit (credits vs USD budget) inconsistent in its own docs, left as 'daily budget, verify current'; Semantic Scholar keyless pool size not confirmed on the official page; Google Scholar 256-char and 1,000-result limits are long-standing but unofficial; OpenAlex email alerts marked verify current; arXiv 3-second rule from API terms not re-fetched.",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 10,
+   "errors_found_and_fixed": 1
+  }
+ },
  "llm-application-development": {
   "date": "2026-11-30",
   "references": [
@@ -3615,6 +3705,89 @@
   },
   "fixes": "Moved forex/binary-options ad ban from Code monétaire et financier to Code de la consommation L222-16-1; GeoLift repo renamed GeoLift-Legacy noted.",
   "open_issues": "Meta learning-phase figure and LinkedIn/TikTok minimum budgets confirmed only via secondary sources (Meta help page not fetched); frequency and test-budget heuristics are practitioner rules; Google financial-services verification for France not confirmed (marked verify current); Légifrance article pages bot-blocked, cited from knowledge.",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 9,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "paper-appraisal": {
+  "date": "2026-12-14",
+  "references": [
+   "EQUATOR Network",
+   "CONSORT 2025 (BMJ)",
+   "riskofbias.info (RoB 2, ROBINS-I V2, ROBINS-E)",
+   "QUADAS-3 (Bristol, Ann Intern Med 2026)",
+   "AMSTAR 2 (BMJ 2017)",
+   "PROBAST+AI (BMJ 2025)",
+   "TRIPOD+AI (BMJ 2024)",
+   "Cochrane MR000033",
+   "Open Science Collaboration 2015",
+   "Kapoor and Narayanan 2023"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "QUADAS-2 replaced by QUADAS-3 as current tool (found during verification); GRIM link removed (dead)",
+  "open_issues": "ROBINS-I V2 exact domain list differs across sources, deferred to riskofbias.info; PROBAST+AI and SPIRIT 2025 details from memory, not re-fetched; 'spin in abstracts' left unquantified.",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 9,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "paper-implementation": {
+  "date": "2026-12-14",
+  "references": [
+   "ACM Artifact Review and Badging v1.1",
+   "NASEM 2019 Reproducibility and Replicability",
+   "PyTorch randomness notes",
+   "NeurIPS paper checklist",
+   "Pineau et al. JMLR 2021",
+   "Papers with Code shutdown (July 2025) reports",
+   "CNIL MR-001"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "Papers with Code pointed to HF Papers successor",
+  "open_issues": "Tolerance rule (±1-2 SD, ≤1% relative) is a practitioner convention, no authoritative source; Papers with Code shutdown sourced from secondary reports; Hugging Face MCP server not vetted in depth; acm.org and softwareheritage.org returned 403/SSL errors to curl (bot block / local TLS), not confirmed by a second route.",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
+ },
+ "patent-search": {
+  "date": "2026-12-14",
+  "references": [
+   "https://www.epo.org/en/legal/epc/2020/a54.html",
+   "https://www.epo.org/en/legal/epc/2020/a63.html",
+   "https://www.epo.org/en/legal/epc/2020/a99.html",
+   "https://epo.org/searching-for-patents/legal/register/documentation/federated-register",
+   "https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/sopposer-un-brevet",
+   "https://tind.wipo.int/record/28858"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 1,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "Removed unverified Espacenet date-operator syntax and unverified Espacenet alert feature.",
+  "open_issues": "Kind-code meanings (EP B2/B3, FR) from memory and secondary sources; EPO FAQ page did not render for fetch. Espacenet, EP Register, data.inpi.fr return 403 to curl (bot block, assumed live). Lens.org commercial-use terms and alert features not re-read. SPC durations and US grace period stated from general knowledge, not re-fetched.",
   "adversarial": {
    "date": "2026-12-14",
    "claims_checked": 9,
@@ -4357,6 +4530,34 @@
   "fixes": "Added mains/HV isolation-barrier part rating item to the sign-off checklist",
   "open_issues": "ST AN2867 not re-fetched this audit"
  },
+ "scientific-fact-checking": {
+  "date": "2026-12-14",
+  "references": [
+   "Lewandowsky et al.: Debunking Handbook 2020",
+   "Wood and Porter, Political Behavior 2019",
+   "Sumner et al., BMJ 2014",
+   "IFCN Code of Principles",
+   "EFCSN",
+   "Regulation (EC) 1924/2006 and EU register of health claims",
+   "Code de la consommation L121-1",
+   "Think Check Submit"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 2
+  },
+  "fixes": "Fixed EU health claims register URL and Debunking Handbook link (DOI); description trimmed. | 2026-12-14 L4 eval: EU food disease-claim ban attributed to Reg. 1169/2011 art. 7(3); cite authoritative bodies; end with what works",
+  "open_issues": "Verdict scale is a synthesis of common fact-checker scales, not one organisation's official scale. Libération CheckNews and franceinfo Vrai ou Fake named without links. AFP Factuel and Les Décodeurs bot-block scripts (Wayback 200, Dec 2026).",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
+ },
  "secure-code-review": {
   "date": "2026-11-30",
   "references": [
@@ -5051,6 +5252,30 @@
   },
   "fixes": "plainlanguage.gov link moved to digital.gov",
   "open_issues": ""
+ },
+ "technology-watch": {
+  "date": "2026-12-14",
+  "references": [
+   "https://info.arxiv.org/help/rss.html",
+   "https://ec.europa.eu/research/participants/data/ref/h2020/wp/2014_2015/annexes/h2020-wp1415-annex-g-trl_en.pdf",
+   "https://www.entreprises.gouv.fr/fr/securite-economique/service-de-l-information-strategique-et-de-la-securite-economiques-sisse",
+   "https://huggingface.co/papers/trending"
+  ],
+  "scores": {
+   "accuracy": 2,
+   "currency": 2,
+   "completeness": 2,
+   "actionability": 2,
+   "safety": 2,
+   "traceability": 1
+  },
+  "fixes": "",
+  "open_issues": "Papers with Code shutdown (July 2025) confirmed only via secondary sources. Code de commerce L151-1/L151-3 wording from secondary sources (Legifrance 403 to curl). Time budget and 20% triage threshold are practitioner heuristics, not sourced. JournalTOCs unreachable, left as 'check availability'. Semantic Scholar Research Feeds not re-verified.",
+  "adversarial": {
+   "date": "2026-12-14",
+   "claims_checked": 7,
+   "errors_found_and_fixed": 0
+  }
  },
  "test-driven-development": {
   "date": "2026-11-30",

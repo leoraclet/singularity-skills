@@ -21,13 +21,13 @@ holdout drops, the descriptions are overfitted.
 
 | Check | Result |
 |---|---|
-| L0 | 277 skills, 0 errors; tooling self-tests pass (2026-12-14) |
+| L0 | 288 skills, 0 errors; tooling self-tests pass (2026-12-14) |
 | L1 links | ~6,400 unique links: 94% OK to scripts; 298 bot-blocked but confirmed (Wayback 200 snapshot, Crossref/Stack Exchange API, WebFetch or search); 32 stale-but-stable and 4 archived-kept justified; 13 placeholders; **37 still unconfirmed** (listed in `reviews/link-exceptions.tsv`); 0 dead |
 | L2 dev (tuned) | hit@3 100% EN / 100% FR (522 queries) |
 | L2 holdout (BM25 proxy) | hit@3 90.0% EN / 88.5% FR (before description tuning: 85.1% / 83.9%); hit@1 81% / 76%; hit@5 93% / 92%. Marketing batch (2026-12-14): 28/32 |
 | L2 holdout (LLM routing) | Sonnet reading INDEX.md only, 522 unseen queries: hit@1 98.1% EN / 98.1% FR, hit@3 100% / 100%. Marketing batch: 32/32 at hit@1 |
-| L3 audit | 277/277 audited (marketing batch self-audited at creation) against field references; all ≥ 10/12; mean 11.9; 20 skills with open issues (`python3 tools/verify.py report`) |
-| L3b red-team | 64 high-risk skills (law, tax, personal admin, physical safety, security, marketing law): 429 risky claims checked, **23 errors found and fixed** (`reviews/adversarial.json`) |
+| L3 audit | 288/288 audited (marketing batch self-audited at creation) against field references; all ≥ 10/12; mean 11.9; 20 skills with open issues (`python3 tools/verify.py report`) |
+| L3b red-team | 72 high-risk skills (law, tax, personal admin, physical safety, security, marketing law, scientific research): 496 risky claims checked, **27 errors found and fixed** (plus 1 found by a behaviour eval) (`reviews/adversarial.json`) |
 | L4 behaviour | 10 cases; on 8 blind-graded advice cases: baseline 39/44 (89%) vs with skill 43/44 (98%) (`evals/RESULTS.md`) |
 | Human review | Packet for qualified reviewers: `reviews/HUMAN-REVIEW.md` (not yet signed off) |
 

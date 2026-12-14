@@ -154,6 +154,9 @@ first use; same term for the same thing throughout; quantify ("3.2× faster", no
 | Citing unread or AI-suggested references | Open and verify every reference |
 | Predatory invitation accepted | Think. Check. Submit. and index verification |
 
+Building the literature search behind the related-work section: `literature-search`; reproducing a method you build on: `paper-implementation`.
+- Before claiming "the literature shows", check the state of agreement and certainty with `evidence-synthesis-consensus`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

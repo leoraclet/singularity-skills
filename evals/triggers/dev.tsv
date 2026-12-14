@@ -559,3 +559,19 @@ What do top teams consider the right way to structure API error responses?	best-
 Quelles sont les règles de l'art pour rédiger une notice utilisateur conforme ?	best-practice-first	fr
 Nothing on the market does this, help me come up with a genuinely new mechanism and test it cheaply	exploratory-innovation	en
 Aucune solution n'existe, aide-moi à trouver une idée de rupture en fouillant brevets et thèses	exploratory-innovation	fr
+how do I find all the studies on intermittent fasting and blood pressure in PubMed	literature-search	en
+je cherche des articles sur l'effet du télétravail sur la productivité, quelles bases utiliser	literature-search	fr
+is this RCT on vitamin D trustworthy or is it badly designed	paper-appraisal	en
+peux-tu faire une lecture critique de cette étude de cohorte pour mon club de lecture	paper-appraisal	fr
+I'm trying to reimplement the model from this arXiv paper but my accuracy is 4 points lower	paper-implementation	en
+je dois reproduire les résultats de ce papier de deep learning, par où commencer	paper-implementation	fr
+is there actually a scientific consensus that intermittent fasting works, or do studies disagree?	evidence-synthesis-consensus	en
+que disent vraiment les études sur la nocivité des ondes 5G, est-ce que les scientifiques sont d'accord ?	evidence-synthesis-consensus	fr
+my aunt shared a post saying a Harvard study proves turmeric cures cancer, is that real?	scientific-fact-checking	en
+un article dit que le café augmente le risque de cancer de 50 %, est-ce que c'est vrai ou c'est une intox ?	scientific-fact-checking	fr
+how many test samples do I need to show my new coating lasts longer than the old one?	experimental-design	en
+je prépare une étude avec des volontaires, comment organiser les groupes et faut-il passer devant un comité ?	experimental-design	fr
+Is there already a patent on a foldable bike helmet with an inflatable liner? How do I check?	patent-search	en
+Comment savoir si un brevet est encore en vigueur en France et si je peux fabriquer le produit ?	patent-search	fr
+I want a weekly feed of new papers and GitHub releases on speech recognition, how should I set it up?	technology-watch	en
+Je dois mettre en place une veille sur les batteries sodium-ion pour mon équipe R&D, par où commencer ?	technology-watch	fr

@@ -181,6 +181,8 @@ protective orders in court.
 
 Choosing a name before clearance (naming process, domain and handle checks): `brand-strategy-identity`.
 
+Running the prior-art or FTO search itself (databases, CPC codes, claim charts, legal status): `patent-search`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

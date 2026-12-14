@@ -11,6 +11,9 @@ the library uses date-based releases.
   (security policy, code of conduct, issue and PR templates, Dependabot), presentation README.
 
 ### Added
+- Scientific research category (8 skills): `literature-search`, `paper-appraisal`,
+  `paper-implementation`, `evidence-synthesis-consensus`, `scientific-fact-checking`,
+  `experimental-design`, `patent-search`, `technology-watch`.
 - Reproducible dev environment: Nix flake (pinned nixpkgs 26.11) with `nix develop`,
   `nix flake check` and `nix fmt`; automatic activation with direnv (`.envrc`).
 - `CLAUDE.md` importing `AGENTS.md` for Claude Code.

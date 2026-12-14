@@ -81,6 +81,10 @@ Turning research into a publishable paper: see `academic-writing`.
 
 For finding and applying the established practice use `best-practice-first`; for weak-signal exploration and invention where little prior art exists use `exploratory-innovation` (triage with `approach-triage`).
 
+Finding papers, building Boolean/MeSH queries, legal full text and scholarly APIs: see `literature-search`; judging one paper in depth: `paper-appraisal`.
+- What the whole body of science says (consensus, GRADE, meta-analysis reading, rapid reviews): `evidence-synthesis-consensus`; verdict on one viral or media claim: `scientific-fact-checking`.
+Ongoing monitoring of a field (alerts, RSS, digests): `technology-watch`; patents as sources: `patent-search`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

@@ -152,6 +152,8 @@ rules: verify its status before relying on it.
 | Fake countdown "to boost urgency" | Only true deadlines and stock levels |
 | Winner declared on clicks, revenue fell | Primary metric = value metric; guardrails |
 
+- Lab, field or user experiments beyond web A/B tests (controls, blinding, factorial designs, ethics approval): `experimental-design`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

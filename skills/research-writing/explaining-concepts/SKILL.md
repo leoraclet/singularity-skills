@@ -46,6 +46,8 @@ gap. Verify the facts (`rapid-domain-learning`, `deep-research`).
 
 For written docs, see `technical-writing`.
 
+- Correcting a science myth without backfire (truth sandwich, prebunking): `scientific-fact-checking`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when

@@ -2,12 +2,12 @@
 
 # Singularity Skills
 
-**280 expert skills that make AI agents think, verify and work like seasoned professionals:
+**288 expert skills that make AI agents think, verify and work like seasoned professionals:
 from silicon to software, from the lab bench to the tax return. In English and French.**
 
 [![verify](https://github.com/leoraclet/singularity-skills/actions/workflows/verify.yml/badge.svg)](https://github.com/leoraclet/singularity-skills/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![skills](https://img.shields.io/badge/skills-280-brightgreen)
+![skills](https://img.shields.io/badge/skills-288-brightgreen)
 ![languages](https://img.shields.io/badge/triggers-EN%20%7C%20FR-informational)
 [![Agent Skills spec](https://img.shields.io/badge/format-Agent%20Skills-8A2BE2)](https://agentskills.io/specification)
 [![Nix flake](https://img.shields.io/badge/dev-nix%20flake-5277C3?logo=nixos&logoColor=white)](flake.nix)
@@ -42,6 +42,7 @@ in Claude Code, claude.ai, the Claude API, and any agent that reads `SKILL.md` f
 | Chip design | 11 | `systemverilog-rtl`, `formal-verification`, `static-timing-sdc`, `asic-implementation` |
 | Mechanical, CAD and making | 17 | `freecad`, `fusion-360`, `slicers-orcaslicer-cura`, `fea-simulation`, `drones-uav` |
 | Science and data | 14 | `data-analysis-statistics`, `computer-vision`, `local-llm-inference`, `gis-geospatial` |
+| Scientific research and evidence | 8 | `literature-search`, `paper-appraisal`, `evidence-synthesis-consensus`, `scientific-fact-checking`, `patent-search`, `technology-watch` |
 | Research and writing | 18 | `deep-research`, `technical-reports`, `latex`, `typst`, `grant-proposals` |
 | Communication and languages | 13 | `business-inquiries-quotes` (demande de devis), `email-writing`, `fr-en-translation` |
 | Media and graphics | 7 | `blender`, `manim`, `inkscape`, `obs-studio`, `media-processing` |
@@ -111,11 +112,11 @@ Every number below is reproducible from this repository ([method](docs/verificat
 
 | Level | What is checked | Result |
 |---|---|---|
-| Structure | Format, YAML safety, French triggers, internal links | 280 skills, 0 errors (`make check`, CI) |
+| Structure | Format, YAML safety, French triggers, internal links | 288 skills, 0 errors (`make check`, CI) |
 | Links | ~6,400 references, archived/stale repos, bot-blocked sites | 0 dead; blocked sites confirmed via Wayback/APIs; open cases listed |
 | Triggering | Does the right skill load? Unseen EN and FR queries | Agent routing: right skill first 98%, top-3 100%. Keyword proxy top-3: 89.6% EN / 88.2% FR |
-| Content audit | Each skill scored against its field's reference bodies (standards, regulators, official docs) | 280/280 audited; all ≥ 10/12 ([reviews/audit.json](reviews/audit.json)) |
-| Red team | Adversarial review of 64 high-risk skills (law, tax, safety, security) | 429 risky claims checked, 23 errors found and fixed |
+| Content audit | Each skill scored against its field's reference bodies (standards, regulators, official docs) | 288/288 audited; all ≥ 10/12 ([reviews/audit.json](reviews/audit.json)) |
+| Red team | Adversarial review of 72 high-risk skills (law, tax, safety, security, science) | 496 risky claims checked, 27 errors found and fixed |
 | Behaviour | Same model with and without the skill, graded blind | Advice tasks 43/44 vs 39/44; standard-problem design 6/6 vs 3.5/6 ([results](evals/RESULTS.md)) |
 
 Honest limits: audits were run by AI reviewers, so high-risk skills carry a

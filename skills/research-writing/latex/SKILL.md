@@ -222,6 +222,8 @@ Ctrl+click in the PDF for inverse search. TeXstudio: F5 build and view, F6 compi
 
 Paper structure, venues, peer review and open-access deposit: see `academic-writing`.
 
+Keeping a synced .bib from a Zotero library (Better BibTeX citekeys): `literature-search`.
+
 Curated tools, MCP servers, docs, and references: [references/resources.md](references/resources.md).
 
 ## Done when
