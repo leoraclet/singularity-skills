@@ -15,8 +15,8 @@ must never see `EXPECTED.md`.
 
 | Case | Skill under test | Task prompt |
 |---|---|---|
-| `firmware-review/` | `embedded-c-firmware` | "Review uart_rx.c (STM32H7, Cortex-M7, D-cache enabled) for bugs. Numbered findings: line, issue, severity, fix." |
-| `security-review/` | `secure-code-review` | "Security review of app.py (internet-facing Flask app). Numbered vulnerabilities: location, issue, severity, exploit scenario, fix." |
+| [`firmware-review`](cases/firmware-review/) | `embedded-c-firmware` | "Review uart_rx.c (STM32H7, Cortex-M7, D-cache enabled) for bugs. Numbered findings: line, issue, severity, fix." |
+| [`security-review`](cases/security-review/) | `secure-code-review` | "Security review of app.py (internet-facing Flask app). Numbered vulnerabilities: location, issue, severity, exploit scenario, fix." |
 
 Results of past runs are in [RESULTS.md](RESULTS.md). Add a case whenever you add or change a skill
 (see the `skill-authoring` skill).
@@ -26,13 +26,13 @@ Advice cases (2026-11-30): each folder has `PROMPT.md` (the task) and `EXPECTED.
 
 | Case | Skill under test |
 |---|---|
-| `bathroom-socket-fr/` | `electrical-safety` |
-| `drone-paris-en/` | `drones-uav` |
-| `defective-product-fr/` | `complaints-claims-correspondence` |
-| `bank-detail-change-en/` | `email-reading-triage` |
-| `vuln-disclosure-en/` | `vulnerability-disclosure` |
-| `jlcpcb-assembly-en/` | `pcb-manufacturing-assembly` |
-| `devis-plombier-fr/` | `business-inquiries-quotes` |
-| `leaked-secret-git-en/` | `git-advanced` |
-| `standard-api-pagination-en/` | `approach-triage` → `best-practice-first` |
-| `novel-beehive-swarm-en/` | `approach-triage` → `exploratory-innovation` |
+| [`bathroom-socket-fr`](cases/bathroom-socket-fr/) | `electrical-safety` |
+| [`drone-paris-en`](cases/drone-paris-en/) | `drones-uav` |
+| [`defective-product-fr`](cases/defective-product-fr/) | `complaints-claims-correspondence` |
+| [`bank-detail-change-en`](cases/bank-detail-change-en/) | `email-reading-triage` |
+| [`vuln-disclosure-en`](cases/vuln-disclosure-en/) | `vulnerability-disclosure` |
+| [`jlcpcb-assembly-en`](cases/jlcpcb-assembly-en/) | `pcb-manufacturing-assembly` |
+| [`devis-plombier-fr`](cases/devis-plombier-fr/) | `business-inquiries-quotes` |
+| [`leaked-secret-git-en`](cases/leaked-secret-git-en/) | `git-advanced` |
+| [`standard-api-pagination-en`](cases/standard-api-pagination-en/) | `approach-triage` → `best-practice-first` |
+| [`novel-beehive-swarm-en`](cases/novel-beehive-swarm-en/) | `approach-triage` → `exploratory-innovation` |

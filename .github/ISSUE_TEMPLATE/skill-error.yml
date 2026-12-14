@@ -1,0 +1,28 @@
+name: Wrong or outdated content
+description: A skill states something wrong, outdated, unsafe or illegal
+labels: [content-error]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill name
+      placeholder: e.g. personal-tax-france
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: What the skill says (quote the line)
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What is correct, with an authoritative source (law, standard, official doc)
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Impact if an agent follows it
+      options: [Could cause harm, money loss or legal trouble, Wrong but low impact, Outdated only]

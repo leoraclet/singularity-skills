@@ -1,3 +1,8 @@
 __pycache__/
 *.pyc
 dist/
+# local caches: link-check results, direnv/nix
+.cache/
+.direnv/
+result
+result-*

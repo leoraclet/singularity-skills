@@ -3,20 +3,27 @@ on:
   push:
   pull_request:
   schedule:
-    - cron: "0 6 * * 1"   # weekly link check
+    - cron: "0 6 * * 1" # weekly link check
 permissions:
   contents: read
 jobs:
   checks:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: L0 structure
-        run: python3 tools/skills.py validate && python3 tools/skills.py test
-      - name: L2 triggering (EN/FR)
-        run: python3 tools/verify.py test && python3 tools/verify.py triggers
-      - name: L1 links (weekly)
+      - uses: actions/checkout@v7
+      - name: Structure, tooling self-tests, EN/FR triggers (L0 + L2)
+        run: make check
+      - name: Index is up to date
+        run: python3 tools/skills.py index && git diff --exit-code INDEX.md index.json
+      - name: Links (weekly, L1)
         if: github.event_name == 'schedule'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 tools/verify.py links
+        run: make links
+  nix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: cachix/install-nix-action@v32
+      - name: nix flake check (same checks in the pinned dev environment)
+        run: nix flake check -L

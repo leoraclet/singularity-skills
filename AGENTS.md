@@ -24,5 +24,5 @@ Always-relevant for non-trivial work: `approach-triage` (first minutes of any no
 - Follow [CONTRIBUTING.md](CONTRIBUTING.md) and the `skill-authoring` skill.
 - After any change under `skills/`: `python3 tools/skills.py validate && python3 tools/skills.py index`.
 - Self-test of the tooling: `python3 tools/skills.py test` and `python3 tools/verify.py test`.
-- Verification & validation: see [REVIEW.md](REVIEW.md) (`tools/verify.py triggers|links|freshness|report`).
-- Record any third-party source and its license in [SOURCES.md](SOURCES.md).
+- Verification & validation: see [docs/verification.md](docs/verification.md) (`tools/verify.py triggers|links|freshness|report`).
+- Record any third-party source and its license in [docs/sources.md](docs/sources.md).

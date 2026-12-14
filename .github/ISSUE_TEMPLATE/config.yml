@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security issue or harmful content
+    url: https://github.com/leoraclet/singularity-skills/security/advisories/new
+    about: Report privately (see SECURITY.md)

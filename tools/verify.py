@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Verification & validation of the skill library (see REVIEW.md). Stdlib only.
+"""Verification & validation of the skill library (see docs/verification.md). Stdlib only.
 
-  python3 tools/verify.py triggers [--k 3] [--min 0.85] [--file evals/triggers-holdout.tsv] [--all]  # L2: EN/FR queries -> expected skill (BM25)
+  python3 tools/verify.py triggers [--k 3] [--min 0.85] [--file evals/triggers/holdout.tsv] [--all]  # L2: EN/FR queries -> expected skill (BM25)
   python3 tools/verify.py links [--category c] [--refresh] [--unverified]  # L1: dead/archived/stale; exceptions in reviews/link-exceptions.tsv
   python3 tools/verify.py freshness [--days 365]           # L1: 'verify current' markers, overdue audits
   python3 tools/verify.py report                           # L3: audit scores from reviews/audit.json
@@ -23,7 +23,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS = ROOT / "skills"
-TRIGGERS = ROOT / "evals" / "triggers.tsv"
+TRIGGERS = ROOT / "evals" / "triggers" / "dev.tsv"
 AUDIT = ROOT / "reviews" / "audit.json"
 CACHE = ROOT / ".cache" / "links.json"
 EXCEPTIONS = ROOT / "reviews" / "link-exceptions.tsv"  # url<TAB>kind<TAB>reason<TAB>date

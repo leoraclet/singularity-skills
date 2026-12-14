@@ -4,6 +4,22 @@ Every skill here must earn its tokens. A skill is loaded into an agent's context
 costs on every use. The bar: **an expert agent following this skill does measurably better work
 than the same agent without it.**
 
+## Development setup
+
+With Nix (recommended): `nix develop`, or install [direnv](https://direnv.net/) with
+[nix-direnv](https://github.com/nix-community/nix-direnv) and run `direnv allow` once; the shell
+then activates automatically in this folder with every tool pinned (Python, make, git, gh, curl,
+jq, ripgrep). Without Nix you only need Python 3.11+ and make (`gh` for `make links`).
+
+```bash
+make            # list tasks
+make check      # what CI runs: validate, tool self-tests, EN/FR trigger test
+make index      # regenerate INDEX.md and index.json after any change under skills/
+make holdout    # measure triggering on the holdout set (never tune against it)
+make links      # network link check (weekly in CI)
+nix flake check # the same checks in the pinned sandbox
+```
+
 ## Contract (enforced by `python3 tools/skills.py validate`)
 
 ```
@@ -48,13 +64,13 @@ skill by name instead.
 
 - Original writing is MIT (see `LICENSE`).
 - Adapting third-party skills: only from permissive licenses (MIT, Apache-2.0, BSD, CC-BY). Keep the
-  attribution in `SOURCES.md` and set `license:` in frontmatter. Ideas and methods aren't
+  attribution in `docs/sources.md` and set `license:` in frontmatter. Ideas and methods aren't
   copyrightable; text is. When in doubt, re-express the ideas in your own words and cite them.
-- Never vendor content with no license or a proprietary one. Link to it in `SOURCES.md` instead.
+- Never vendor content with no license or a proprietary one. Link to it in `docs/sources.md` instead.
 
 ## Checklist before merging
 
 - [ ] `python3 tools/skills.py validate` passes; `python3 tools/skills.py index` regenerated
 - [ ] No overlap with an existing skill (search `INDEX.md`); extend that skill instead
 - [ ] Technical claims checked (numbers, standards, tool flags)
-- [ ] Sources recorded in `SOURCES.md`
+- [ ] Sources recorded in `docs/sources.md`

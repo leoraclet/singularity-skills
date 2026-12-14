@@ -7,14 +7,14 @@ expert audit against the reference bodies of each field, recorded in `reviews/au
 |---|---|---|---|
 | L0 Structure | Is each skill well-formed? | `python3 tools/skills.py validate` (frontmatter, YAML safety, FR triggers, links resolve, Contents) and `test` | Every change (CI) |
 | L1 Freshness | Are its sources alive and current? | `python3 tools/verify.py links` (dead URLs, archived/stale repos) and `freshness` ("verify current" markers, overdue audits) | Weekly / before release |
-| L2 Triggering | Does the right skill load, in EN and FR? | `python3 tools/verify.py triggers` (offline BM25 over descriptions, queries in `evals/triggers.tsv`, target hit@3 ≥ 85% per language) | Every change (CI) |
+| L2 Triggering | Does the right skill load, in EN and FR? | `python3 tools/verify.py triggers` (offline BM25 over descriptions, queries in `evals/triggers/dev.tsv`, target hit@3 ≥ 85% per language) | Every change (CI) |
 | L3 Content | Is it correct, current, complete and safe against the field's best references? | Audit with the rubric below against the registry below; fix verified errors; record scores | Each skill yearly, or when a reference standard or law changes |
 | L4 Behaviour | Does an agent do better with the skill than without? | Task evals with expected outcomes (`evals/*/EXPECTED.md`), with and without the skill | High-risk skills (security, safety, legal/tax) |
 
 L2 is a proxy: lexical retrieval is harsher than an LLM choosing skills, so a pass is a good sign
 and a miss points at a description missing the words users type. Two query sets: tune
-descriptions only against `evals/triggers.tsv` (dev); `evals/triggers-holdout.tsv` was written
-independently and is used only to measure (`--file evals/triggers-holdout.tsv`). If dev passes and
+descriptions only against `evals/triggers/dev.tsv` (dev); `evals/triggers/holdout.tsv` was written
+independently and is used only to measure (`--file evals/triggers/holdout.tsv`). If dev passes and
 holdout drops, the descriptions are overfitted.
 
 ## Latest results (2026-11-30)
@@ -36,7 +36,7 @@ red-team found ≈5% of risky claims wrong in skills L3 had scored 12/12, so L3 
 optimistic; treat them as "checked", not "certified". Skills outside the 55 red-teamed ones have
 had only L3. Human sign-off of high-risk skills: `reviews/HUMAN-REVIEW.md`.
 
-How the LLM routing check is run: shuffle `evals/triggers-holdout.tsv` into batches of query ids
+How the LLM routing check is run: shuffle `evals/triggers/holdout.tsv` into batches of query ids
 (no labels), give each batch to a fresh agent that may read only INDEX.md and must return 3 skill
 names per query, then score against the labels.
 
@@ -88,5 +88,5 @@ regulator guidance that paraphrases it.
 2. Fetch them (official pages first) and compare claim by claim: numbers, rules, versions, steps.
 3. Fix verified errors in place; add missing essentials only if they change what an agent does.
 4. Score the rubric honestly; write what still falls short in `open_issues`.
-5. Add one EN and one FR query to `evals/triggers.tsv` that should load the skill.
+5. Add one EN and one FR query to `evals/triggers/dev.tsv` that should load the skill.
 6. Run L0 and L2; record the entry in `reviews/audit.json`.

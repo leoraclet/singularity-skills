@@ -1,107 +1,166 @@
-# Agent Skills
+<div align="center">
 
-A curated library of 280 [Agent Skills](https://agentskills.io/specification) that make AI agents
-think, verify, and engineer better. It covers general agent discipline, software engineering,
-electrical engineering, embedded systems, chip design, mechanical design and robotics, cybersecurity, and business, law, and administration (France focus).
+# Singularity Skills
 
-Each skill is a folder with a `SKILL.md`: YAML frontmatter (`name`, `description`) plus dense,
-procedural instructions. Agents see only the one-line descriptions until a task matches. Then
-they load that one skill, and optional `references/` files only when the skill points to them.
-Cost stays proportional to the task.
+**280 expert skills that make AI agents think, verify and work like seasoned professionals:
+from silicon to software, from the lab bench to the tax return. In English and French.**
 
-**Browse:** [INDEX.md](INDEX.md) (by category, with triggers and token cost) ·
-machine-readable [index.json](index.json).
+[![verify](https://github.com/leoraclet/singularity-skills/actions/workflows/verify.yml/badge.svg)](https://github.com/leoraclet/singularity-skills/actions/workflows/verify.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![skills](https://img.shields.io/badge/skills-280-brightgreen)
+![languages](https://img.shields.io/badge/triggers-EN%20%7C%20FR-informational)
+[![Agent Skills spec](https://img.shields.io/badge/format-Agent%20Skills-8A2BE2)](https://agentskills.io/specification)
+[![Nix flake](https://img.shields.io/badge/dev-nix%20flake-5277C3?logo=nixos&logoColor=white)](flake.nix)
+
+[Catalog](INDEX.md) · [Install](#install) · [How it works](#how-it-works) · [Quality](#quality-you-can-check) · [Contribute](CONTRIBUTING.md)
+
+</div>
+
+---
+
+## Why
+
+Capable models still make the same expensive mistakes: they invent APIs, skip the check that
+would have caught the bug, apply a US rule to a French contract, route a 2.4 GHz trace like a
+GPIO, or reinvent a standard that already exists. Each skill here is a compact, field-tested
+procedure that fixes one class of those mistakes: what an expert does, in which order, with the
+real numbers, traps and stop conditions, and where to look things up.
+
+Skills follow the open [Agent Skills](https://agentskills.io/specification) format, so they work
+in Claude Code, claude.ai, the Claude API, and any agent that reads `SKILL.md` folders.
+
+## What's inside
+
+| Domain | Skills | Examples |
+|---|---:|---|
+| Agent core: thinking, planning, verification | 19 | `approach-triage`, `best-practice-first`, `exploratory-innovation`, `verification-before-completion`, `mcp-servers` |
+| Software engineering | 51 | 18 languages with ecosystem maps, `systematic-debugging`, `api-design`, `payments-integration` |
+| Infrastructure and DevOps | 13 | `containers-kubernetes`, `network-engineering`, `web-servers-reverse-proxy`, `wireshark` |
+| Cybersecurity (defensive) | 18 | `secure-code-review`, `threat-modeling`, `llm-security`, `security-compliance` |
+| Electrical engineering | 28 | `pcb-layout`, `kicad`, `ltspice`, `emc-compliance`, `functional-safety`, `solar-energy-systems` |
+| Embedded systems | 19 | `stm32cube-tools`, `esp32-development`, `embedded-rust`, `bootloaders-ota` |
+| Chip design | 11 | `systemverilog-rtl`, `formal-verification`, `static-timing-sdc`, `asic-implementation` |
+| Mechanical, CAD and making | 17 | `freecad`, `fusion-360`, `slicers-orcaslicer-cura`, `fea-simulation`, `drones-uav` |
+| Science and data | 14 | `data-analysis-statistics`, `computer-vision`, `local-llm-inference`, `gis-geospatial` |
+| Research and writing | 18 | `deep-research`, `technical-reports`, `latex`, `typst`, `grant-proposals` |
+| Communication and languages | 13 | `business-inquiries-quotes` (demande de devis), `email-writing`, `fr-en-translation` |
+| Media and graphics | 7 | `blender`, `manim`, `inkscape`, `obs-studio`, `media-processing` |
+| Marketing | 15 | `paid-advertising`, `email-marketing`, `marketing-analytics`, `brand-strategy-identity` |
+| Business (France focus) | 20 | `company-creation-france`, `accounting-tax-france`, `freelancing-france` |
+| Law and administration (France, EU) | 9 | `contracts-france`, `gdpr-compliance`, `ai-act-compliance`, `marketing-law-france` |
+| Personal admin (France) | 8 | `personal-tax-france`, `real-estate-housing-france`, `immigration-france` |
+
+Browse everything with triggers and token cost in **[INDEX.md](INDEX.md)**
+(machine-readable: [index.json](index.json)).
 
 ## Install
 
 ```bash
-# Claude Code: all skills, user-wide (symlinks; `git pull` updates them)
-python3 tools/skills.py install ~/.claude/skills
+git clone https://github.com/leoraclet/singularity-skills && cd singularity-skills
 
-# Only one domain, or a project-local install
+# Claude Code, all skills, user-wide (symlinks: `git pull` updates them)
+python3 tools/skills.py install ~/.claude/skills        # or: make install
+
+# One domain, or a few skills, into a project
 python3 tools/skills.py install .claude/skills --category embedded-systems
 python3 tools/skills.py install .claude/skills --only systematic-debugging,code-review
 
-# Copy instead of symlink (e.g. to zip and upload to claude.ai or the Skills API)
+# Copies instead of symlinks (to zip and upload to claude.ai or the Skills API)
 python3 tools/skills.py install ./dist --copy
 ```
 
-Other agents (Codex, Cursor, Gemini CLI, custom agents using the same SKILL.md format) install
-the same way into their skills directory. For agents without native skill support, point them
-to [AGENTS.md](AGENTS.md), which tells them how to use `INDEX.md` to find and read skills on demand.
+Other agents (Codex, Cursor, Gemini CLI, custom agents) install the same way into their skills
+folder. Agents without native skill support can be pointed at [AGENTS.md](AGENTS.md), which
+tells them how to find and load skills from the index on demand. The installer never overwrites
+a real directory of the same name.
 
-The installer never overwrites a non-symlink directory of the same name.
+## How it works
 
-## What's inside
+```
+skills/<category>/<skill>/
+├── SKILL.md              # frontmatter (name, "Use when ...", Mots-clés FR) + the procedure
+└── references/
+    ├── resources.md      # vetted docs, standards, tools, MCP servers, communities
+    └── <topic>.md        # deep detail, opened only when the skill says so
+```
 
-| Category | Skills |
-|---|---|
-| Agent core | approach-triage, best-practice-first, exploratory-innovation, verification-before-completion, concise-communication, asking-clarifying-questions, decision-briefs, solution-exploration, collaborative-checkpoints, tool-selection, mcp-servers, multilingual-interaction, shell-for-agents, source-driven-development, context-efficiency, structured-reasoning, task-planning, subagent-orchestration, skill-authoring |
-| Software engineering | systematic-debugging, test-driven-development, code-review, refactoring, codebase-migration, software-architecture, writing-specs, codebase-onboarding, performance-optimization, git-workflow, git-advanced, branching-and-versioning, testing-strategy, databases-sql, api-design, distributed-systems, release-and-dependencies, web-accessibility, concurrency-programming, python-engineering, javascript-engineering, typescript-engineering, html-authoring, css-engineering, c-programming, cpp-engineering, rust-engineering, zig-engineering, go-engineering, java-engineering, kotlin-engineering, csharp-dotnet, swift-engineering, shell-scripting, frontend-engineering, llm-application-development, lua-engineering, vscode-and-zed, build-systems, data-engineering, mobile-app-development, desktop-gui-development, game-development, ux-ui-design, software-internationalization, php-engineering, r-programming, regular-expressions, wordpress-cms, payments-integration, message-queues-streaming |
-| Research, learning & writing | deep-research, technical-writing, explaining-concepts, tutoring, rapid-domain-learning, technical-reports, application-notes, integration-guides, educational-writing, user-manuals-procedures, technical-diagrams, technical-editing, docs-as-code, seo-optimization, latex, typst, grant-proposals, academic-writing |
-| Electrical engineering | schematic-review, pcb-layout, power-supply-design, analog-circuit-design, datasheet-component-selection, hardware-debugging, signal-processing, rf-design, emc-compliance, signal-integrity, motor-control-drives, battery-systems, kicad, altium-designer, ltspice, logic-analyzers, digital-logic-design, sensors-instrumentation, thermal-management, electrical-safety, pcb-manufacturing-assembly, hardware-product-development, software-defined-radio, solar-energy-systems, functional-safety, reliability-fmea, industrial-automation-plc, automotive-electronics |
-| Embedded systems | embedded-c-firmware, mcu-bringup-debug, rtos-concurrency, embedded-protocols, low-power-embedded, embedded-linux, firmware-testing, stm32cube-tools, platformio, arduino-development, serial-terminals, esp32-development, raspberry-pi-sbc, iot-connectivity, home-automation, bootloaders-ota, embedded-rust, edge-ai-tinyml, linux-kernel-development |
-| Chip design | systemverilog-rtl, cdc-reset-design, design-verification, formal-verification, static-timing-sdc, fpga-development, asic-implementation, processor-architecture-riscv, analog-ic-design, low-power-ic-design, high-level-synthesis |
-| Mechanical, CAD, 3D printing & robotics hardware | mechanical-design, technical-drawing, cad-modeling, freecad, openscad, fusion-360, autocad, 3d-printing, slicers-orcaslicer-cura, laser-cutting-cnc, materials-selection, 3d-scanning-photogrammetry, drones-uav, fea-simulation, cfd-simulation, design-for-manufacturing, robotics-mechatronics |
-| Security | secure-code-review, threat-modeling, crypto-review, reverse-engineering, firmware-security, fuzzing, incident-response, detection-engineering, pentest-methodology, vulnerability-disclosure, cloud-security-review, web-app-security-testing, mobile-app-security, smart-contract-auditing, authentication-authorization, system-hardening, security-compliance, llm-security |
-| Math, physics & controls | mathematical-reasoning, numerical-computing, physical-modeling, data-analysis-statistics, control-systems, robotics-ros2, ml-engineering, data-visualization, computer-vision, optimization-operations-research, gis-geospatial, time-series-forecasting, matlab-octave, local-llm-inference |
-| Business & management (France) | business-strategy-planning, company-creation-france, accounting-tax-france, employment-hr-france, fundraising-france, go-to-market-sales, management-leadership, financial-planning-analysis, project-management, operations-supply-chain, spreadsheets-modeling, association-france, public-procurement-france, e-commerce-store, product-management, digital-marketing, negotiation, presentations-slides, hiring-interviewing, freelancing-france |
-| Law, administration & citizen rights (France) | legal-research-france, contracts-france, gdpr-compliance, administrative-procedures-france, citizen-rights-france, intellectual-property-france, product-compliance-eu, ai-act-compliance, marketing-law-france |
-| Communication, correspondence & languages (FR/EN) | email-writing, email-reading-triage, business-inquiries-quotes, cold-outreach-networking, complaints-claims-correspondence, career-correspondence, personal-letters-emails, email-tools-automation, translation-localization, fr-en-translation, french-language-variants, english-language-variants, cultural-adaptation |
-| Marketing, brand & growth | market-research, brand-strategy-identity, pricing-strategy, b2b-marketing-abm, copywriting, social-media-marketing, influencer-affiliate-marketing, public-relations, paid-advertising, email-marketing, marketing-analytics, conversion-optimization, local-marketing, events-trade-shows, customer-retention-loyalty (hub: digital-marketing) |
-| Personal finance, tax, housing & family (France) | personal-tax-france, personal-finance-france, real-estate-housing-france, family-succession-france, social-benefits-france, personal-cybersecurity, immigration-france, vehicle-admin-france |
-| Infrastructure | linux-troubleshooting, containers-kubernetes, infrastructure-as-code, ci-cd-pipelines, observability-incident-response, virtual-machines, network-debugging, wireshark, network-engineering, windows-powershell, cloud-architecture-finops, web-servers-reverse-proxy, backup-disaster-recovery |
-| Graphics, media & visualization | blender, manim, inkscape, svg-vector-graphics, obs-studio, audacity, media-processing |
+1. **Discover.** The agent sees only names and one-line descriptions (about 100 tokens each).
+2. **Load.** When a request matches, in English or French, it reads that one `SKILL.md`.
+3. **Deepen.** Reference files load only at the step that needs them, so cost stays
+   proportional to the task.
 
-## Design principles
+Design rules every skill follows:
 
-- **Only the non-obvious.** Skills contain what capable models get wrong without being told:
-  pitfalls, thresholds, ordering, failure modes, real numbers. Generic advice is cut.
-- **Procedures with stop conditions.** Steps either change an action or are checks that can fail.
-  Each skill ends in a verifiable "done when".
-- **Evidence over confidence.** Recurring gates: fresh verification before claims, verified
-  findings before reports, datasheet/doc lookup instead of memory for facts.
-- **Portable.** Only spec-standard frontmatter keys, so skills work in Claude Code, claude.ai,
-  the Skills API, and other SKILL.md-compatible agents.
-- **Curated resources per skill.** Every skill has `references/resources.md`: official docs and
-  standards, the best tools (free/open source first, paid industry standards marked), learning
-  material, MCP servers that drive those tools (vetted: maintainer, license, activity), and
-  communities. Loaded only when needed. Links were checked live (Nov 2026). See `mcp-servers`.
-- **Language ecosystems.** Each language skill has `references/ecosystem.md`: default and
-  alternative libraries/frameworks per domain (web, GUI, graphics/games, simulation, data, AI,
-  networking, security, databases, testing, embedded), with licenses and "poor fit" notes.
-- **Tool mastery.** Skills for the tools used daily (KiCad, Altium, LTspice, logic analyzers,
-  STM32Cube, PlatformIO, Arduino, serial terminals, FreeCAD, OpenSCAD, Fusion, AutoCAD,
-  slicers, Blender, Manim, Inkscape, OBS, Audacity, LaTeX, Typst, VS Code/Zed, Git, Wireshark):
-  versions, pro setup, automation/CLI/scripting APIs, cross-tool workflows, traps. Domain
-  skills (what good engineering is) route to tool skills (how to do it in the tool).
-- **Bilingual triggering (EN/FR).** Skills are written in English; every description ends with
-  French trigger terms (`Mots-clés FR — ...`), so French requests find the right skill. Agents
-  answer in the user's language and apply its conventions (`multilingual-interaction`).
-- **Verified and validated.** [REVIEW.md](REVIEW.md): structure checks, link/freshness checks,
-  EN/FR trigger tests with a holdout set, and a recorded expert audit of every skill against the
-  reference bodies of its field (`reviews/audit.json`, `python3 tools/verify.py report`).
-- **Composable.** Skills reference each other by name instead of duplicating content.
+- **Only the non-obvious**: pitfalls, thresholds, ordering, failure modes and real numbers that
+  capable models get wrong. Generic advice is cut.
+- **Procedures with stop conditions**: every skill ends in a checkable "Done when".
+- **Evidence over confidence**: verify before claiming, look facts up instead of recalling them,
+  mark time-sensitive figures "verify current" with the official source.
+- **Standards first, invention when needed**: `approach-triage` sends known problems to the
+  established practice and genuinely new ones to structured exploration.
+- **Composable**: skills route to each other by name instead of repeating content; domain skills
+  (what good looks like) route to tool skills (how to do it in KiCad, FreeCAD, Blender...).
+- **Bilingual triggering**: written in English, every description ends with French trigger
+  terms, and agents answer in the user's language and conventions.
+- **Safe by default**: security content is defensive and authorized-only; legal, tax, electrical,
+  RF and drone content states its limits and when a professional is required.
+
+## Quality you can check
+
+Every number below is reproducible from this repository ([method](docs/verification.md)).
+
+| Level | What is checked | Result |
+|---|---|---|
+| Structure | Format, YAML safety, French triggers, internal links | 280 skills, 0 errors (`make check`, CI) |
+| Links | ~6,400 references, archived/stale repos, bot-blocked sites | 0 dead; blocked sites confirmed via Wayback/APIs; open cases listed |
+| Triggering | Does the right skill load? Unseen EN and FR queries | Agent routing: right skill first 98%, top-3 100%. Keyword proxy top-3: 89.6% EN / 88.2% FR |
+| Content audit | Each skill scored against its field's reference bodies (standards, regulators, official docs) | 280/280 audited; all ≥ 10/12 ([reviews/audit.json](reviews/audit.json)) |
+| Red team | Adversarial review of 64 high-risk skills (law, tax, safety, security) | 429 risky claims checked, 23 errors found and fixed |
+| Behaviour | Same model with and without the skill, graded blind | Advice tasks 43/44 vs 39/44; standard-problem design 6/6 vs 3.5/6 ([results](evals/RESULTS.md)) |
+
+Honest limits: audits were run by AI reviewers, so high-risk skills carry a
+[human review packet](reviews/HUMAN-REVIEW.md) awaiting sign-off by qualified professionals;
+French and EU figures change every year and are marked for re-checking.
+
+## Development
+
+```bash
+direnv allow      # once: the pinned Nix dev shell then activates automatically in this folder
+make              # list tasks
+make check        # validate + tool self-tests + EN/FR trigger test (what CI runs)
+make index        # regenerate INDEX.md / index.json after editing skills
+nix flake check   # the same checks in a sandbox
+```
+
+No Nix? Python 3.11+ and make are enough (`gh` for `make links`). Details in
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Repository layout
 
 ```
-skills/<category>/<skill-name>/SKILL.md   # the skills
-skills/<category>/<skill-name>/references # deep detail + resources.md, loaded on demand
-skills/categories.json                    # category display names
-tools/skills.py                           # validate | index | install | test (stdlib only)
-INDEX.md, index.json                      # generated catalog
-AGENTS.md                                 # how an agent should use this repo
-CONTRIBUTING.md                           # authoring standard (the quality bar)
-SOURCES.md                                # research sources, licenses, attribution
+.
+├── skills/                 # the library: <category>/<skill>/SKILL.md (+ references/)
+│   └── categories.json     # category display names
+├── INDEX.md, index.json    # generated catalog (make index)
+├── AGENTS.md, CLAUDE.md    # how an agent should use this repository
+├── tools/                  # skills.py (validate, index, install), verify.py (links, triggers, audit)
+├── evals/                  # behaviour cases (cases/), trigger test sets (triggers/dev, holdout), results
+├── reviews/                # audit scores, red-team log, link exceptions, human review packet
+├── docs/                   # verification method, research sources and licenses
+├── flake.nix, .envrc       # reproducible dev environment (Nix + direnv)
+└── Makefile                # task runner
 ```
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) and use the `skill-authoring` skill. Every change must
-pass `python3 tools/skills.py validate`, then run `python3 tools/skills.py index`.
+Contributions are welcome: new skills, corrections with a source, more eval cases, human expert
+review of high-risk skills. Start with [CONTRIBUTING.md](CONTRIBUTING.md) and the
+`skill-authoring` skill. Report wrong facts with the issue template, and unsafe content
+privately ([SECURITY.md](SECURITY.md)). Please follow the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## License
 
-Original content is MIT ([LICENSE](LICENSE)). Third-party influences and their licenses are
-recorded in [SOURCES.md](SOURCES.md); no third-party text was copied verbatim.
+Original content is [MIT](LICENSE). Research sources and their licenses are listed in
+[docs/sources.md](docs/sources.md); third-party text was paraphrased, not copied. Skills give
+information, not legal, tax, medical or safety certification: check the cited official source
+before acting on anything with consequences.
